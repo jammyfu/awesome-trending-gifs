@@ -52,6 +52,7 @@ REQUIRED = [
     "docs/readme-localization.json",
     "playbooks/timed-collection-prompt.md",
     "data/entries.json",
+    "data/excluded.json",
     "data/public-media-rights.json",
     "data/locales/en.json",
     "data/locales/zh.json",
@@ -68,7 +69,7 @@ REQUIRED = [
     ".github/workflows/ci.yml",
 ]
 
-EXPECTED_INCLUDE_COUNT = 83
+EXPECTED_INCLUDE_COUNT = 82
 
 
 def sha256_file(path: Path) -> str:

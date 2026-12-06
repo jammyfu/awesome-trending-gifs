@@ -6,7 +6,7 @@
 
 ## 当前阶段
 
-Phase 2: Daily collection loop（首轮 73 条加量已进入 PR #1，不合 main）
+Phase 2: Daily collection loop（首轮加量已进入 PR #1，`include=true` 82 条，不合 main）
 
 ## 阶段路线
 

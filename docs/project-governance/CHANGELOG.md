@@ -2,7 +2,8 @@
 
 ## 2026-12-07
 
-- 加量 73 条（1 条 Commons CC0 托管 + 72 条只留出处）；目录合计 83 条
+- 加量后剔除 11 秒视频 `x-oluwayeml-upright-alley-rats-sticker`（写入 `data/excluded.json`）；`include=true` 合计 82（5 hosted + 77 source_link_only）
+- 加量 72 条新收录（1 条 Commons CC0 托管 + 71 条只留出处）+ 原 10 条；头图已接入
 - 接入原创 README 头图 `docs/images/hero-trending-gifs.webp` 与提示词出处
 - 托管压缩后的 67 meme performance GIF；猫小队热度按已核 467,234 浏览
 

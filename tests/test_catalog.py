@@ -16,7 +16,17 @@ from common import NEVER_HOST_IDS, catalog_entries, load_entries, load_rights  #
 
 class CatalogTests(unittest.TestCase):
     def test_included_row_count(self) -> None:
-        self.assertEqual(len(catalog_entries()), 83)
+        self.assertEqual(len(catalog_entries()), 82)
+
+    def test_oluwayeml_11s_video_is_excluded(self) -> None:
+        ids = {e["id"] for e in catalog_entries()}
+        self.assertNotIn("x-oluwayeml-upright-alley-rats-sticker", ids)
+        self.assertIn("x-judith-orange-flipflop-cat", ids)
+        excluded = json.loads((ROOT / "data" / "excluded.json").read_text(encoding="utf-8"))
+        item = next(i for i in excluded["items"] if i["id"] == "x-oluwayeml-upright-alley-rats-sticker")
+        self.assertEqual(item["source_url"], "https://x.com/oluwayeml/status/2120394283538899167")
+        self.assertEqual(item["reason"], "11-second video, not a GIF")
+        self.assertEqual(item["duration_ms"], 11033)
 
     def test_denylist_is_source_link_only(self) -> None:
         by_id = {e["id"]: e for e in catalog_entries()}

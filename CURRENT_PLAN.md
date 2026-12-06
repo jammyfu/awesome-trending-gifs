@@ -6,7 +6,7 @@ PLAN-002
 
 ## Goal
 
-把已核验的 73 条加量与 README 原创头图并入现有目录（仍走 PR #1，不合 main）。
+把已核验加量与 README 原创头图并入现有目录，并剔除 11 秒视频行（仍走 PR #1，不合 main）。
 
 ## Current Focus
 
@@ -14,7 +14,7 @@ Catalog expansion + original hero identity art
 
 ## In Scope
 
-- 合并 parent-verified `merged-include.json` 的 73 条（1 hosted + 72 source_link_only）
+- 合并 parent-verified 加量后 `include=true` 为 82（原 10 + 72 新收录；1 hosted + 71 source_link_only 新增）
 - 保留原 10 条；禁下种子 / 听证 / 拖鞋猫成片；不收 denylist 与本波 rejected
 - 仅托管 Commons CC0 `File:67_Meme_Performance_(6-7,_6_7).gif`（压缩、署名、源仍为 Commons 文件页）
 - 头图 `docs/images/hero-trending-gifs.webp` 写入五语 README；提示词入库
@@ -29,9 +29,10 @@ Catalog expansion + original hero identity art
 
 ## Tasks
 
-- [x] 按现有 schema 导入 73 条；奶龙 / 双橘猫优先媒体源；猫小队热度 467,234
+- [x] 按现有 schema 导入加量；奶龙 / 双橘猫优先媒体源；猫小队热度 467,234
 - [x] 托管并压缩 67 meme CC0 GIF，写入 `public-media-rights.json`
 - [x] 接入原创头图与 Codex CLI 0.162.1 / gpt-6.1-sol / 2026-12-07 提示词出处
+- [x] 剔除 `x-oluwayeml-upright-alley-rats-sticker`（~11s video），记入 `data/excluded.json`
 - [x] `render_readme.py` 生成五语 README / catalog；`verify.py` 通过
 
 ## Verification

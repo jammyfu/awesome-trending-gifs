@@ -21,3 +21,5 @@
 与游戏素材仓的破解镜像名单不同，首版没有 GitHub 恶意软件/盗版仓库行。上表是**收条目政策**。
 
 种子帖下无新 GIF 的文字回复（[@Linsen437](https://x.com/Linsen437/status/2129597306928599492)、[@DuaAIstuff](https://x.com/DuaAIstuff/status/2129601157786210770)）已看过，不作条目。
+
+[@oluwayeml/status/2120394283538899167](https://x.com/oluwayeml/status/2120394283538899167) 为约 11 秒视频（`media_key` 13_2120394184460775424，`duration_ms=11033`），已记入 `data/excluded.json`，**不是**收录行。

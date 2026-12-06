@@ -1,0 +1,18 @@
+{
+  "reviewed_at": "2026-12-07",
+  "timezone_label": "北京时间",
+  "policy": "Do not treat 10s+ short videos as GIFs. Rows here stay out of README / catalog tables.",
+  "items": [
+    {
+      "id": "x-oluwayeml-upright-alley-rats-sticker",
+      "title": "巷子双鼠站立（WhatsApp 贴纸教程帖）",
+      "source_url": "https://x.com/oluwayeml/status/2120394283538899167",
+      "media_type": "video",
+      "media_key": "13_2120394184460775424",
+      "duration_ms": 11033,
+      "reason": "11-second video, not a GIF",
+      "verified_at": "2026-12-07",
+      "evidence": "X API independently confirmed type=video, duration_ms=11033 (~11s)."
+    }
+  ]
+}
