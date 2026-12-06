@@ -1,0 +1,66 @@
+{
+  "reviewed_at": "2026-12-07",
+  "policy": "Default deny. Host only when license_status=clear and redistribution is allowed. Record exact path, SHA-256, license, and source. Not a legal determination of all underlying rights.",
+  "assets": [
+    {
+      "id": "commons-xcopy-right-click-save-as-guy",
+      "path": "assets/gifs/right-click-and-save-as-guy.gif",
+      "sha256": "f0d97053ada99f99053db6a83f15adb0078571e4c743326c430e25d1342b3487",
+      "credit": "Xcopy",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Right-Click_and_Save_as_Guy.gif",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:Right-Click_and_Save_as_Guy.gif",
+      "reviewed_at": "2026-12-06",
+      "changes": "Unmodified GIF bytes from Wikimedia Commons."
+    },
+    {
+      "id": "commons-open-access-meme",
+      "path": "assets/gifs/open-access-meme.gif",
+      "sha256": "0d88d9cd4af9ca9ad2fbb17f1f0665006766db824e88e797871e41959ec4bda8",
+      "credit": "Georg Reimer; minor improvements Thomas Shafee",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Open_access_meme.gif",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:Open_access_meme.gif",
+      "reviewed_at": "2026-12-06",
+      "changes": "Unmodified GIF bytes from Wikimedia Commons."
+    },
+    {
+      "id": "commons-animated-awesome-face",
+      "path": "assets/gifs/animated-awesome-face-smiley.gif",
+      "sha256": "6a2bb419e290dcf82e39c3c07c1208a4fe05043d07c01b7b530c2b998913fb6a",
+      "credit": "Oneillge2029 after East718 / 718smiley",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Animated_Awesome_Face_smiley.gif",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:Animated_Awesome_Face_smiley.gif",
+      "reviewed_at": "2026-12-06",
+      "changes": "Unmodified GIF bytes from Wikimedia Commons. Share-alike applies to adaptations."
+    },
+    {
+      "id": "commons-pierpao-asd-laugh-icon-4",
+      "path": "assets/gifs/animated-asd-laugh-icon-4.gif",
+      "sha256": "3c0273052e8b722dbb08ebaa2133120ef64ad066e4400e2b123864f732938b52",
+      "credit": "Pierpao",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Animated_asd_laugh_icon_4.gif",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:Animated_asd_laugh_icon_4.gif",
+      "reviewed_at": "2026-12-06",
+      "changes": "Unmodified GIF bytes from Wikimedia Commons (22×23, 308 bytes)."
+    },
+    {
+      "id": "commons-67-meme-performance",
+      "path": "assets/gifs/67-meme-performance.gif",
+      "sha256": "d781c5f47f4506ee4b3624cb5fb1a8167a6b69ba8b0341efe04a392e18d9de64",
+      "credit": "Kpubkalanami (upload conversion: JPlot)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:67_Meme_Performance_(6-7,_6_7).gif",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:67_Meme_Performance_(6-7,_6_7).gif",
+      "reviewed_at": "2026-12-07",
+      "changes": "Live Commons file page 2026-12-07: {{Cc-zero}} / CC0 1.0 Universal Public Domain Dedication. Original upload 360×640, 3.01 MB, 47 frames, ~3.1 s, SHA-1 795101b9226889e728199bbb3cf9c0e8a3900e24. Catalog copy compressed with gifsicle -O3 --lossy=80 --colors 64 --scale 0.75 to 270×480 / 47 frames / 939 KB for size. Source of truth remains the Commons file page."
+    }
+  ]
+}

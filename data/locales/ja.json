@@ -1,0 +1,467 @@
+{
+  "ui": {
+    "title": "# Awesome Trending GIFs",
+    "pitch": "トレンド／リアクション GIF の厳選カタログ。出典リンク、時点つき熱量、再配布の境界を明示します。ディレクトリ本文は CC0。第三者メディアはそれぞれのライセンスのままです。",
+    "badge_line": "公開カタログ · {n} 件 · 5 言語 · 既定は **出典リンクのみ**。",
+    "split_notice": "> リスト本文は [CC0-1.0](LICENSE) です。ホスティングまたはリンクされた GIF は**各作品のライセンス**です。[MEDIA_RIGHTS.md](MEDIA_RIGHTS.md) を見てください。バズった X 投稿は再配布許諾ではありません。",
+    "rights_h": "## 著作権と収録についての告知",
+    "rights_body": "このリポジトリは**公開情報カタログ**です。題名、出典リンク、日付つき熱量、ライセンス状態を載せます。GIF の一括配布場所ではなく、再配布許諾でもありません。\n\n- 第三者 GIF／クリップの**著作権**は、原作者・アップロード者・権利者に残ります。\n- カタログ**本文**（題名、表、この README）は [CC0-1.0](LICENSE) です。第三者メディアは**対象外**です。\n- 無許諾・不明・制限的なメディアは `source_link_only` のまま、ファイル本体はリポジトリに**置きません**。免責はライセンスではなく、再配布を許可しません。\n- **再配布が確認できた明確なライセンス**がある場合に限り `assets/` へホスティングし、表にファイルを出し、クレジットとライセンスリンクを残します。[MEDIA_RIGHTS.md](MEDIA_RIGHTS.md) を参照。",
+    "contents_h": "## 目次",
+    "contents_body": "- [著作権と収録についての告知](#著作権と収録についての告知)\n- [いまの熱量（出典リンクのみ）](#いまの熱量出典リンクのみ)\n- [再配布可能なライセンス明確な例](#再配布可能なライセンス明確な例)\n- [完全カタログ](docs/catalog.ja.md) · [貢献](CONTRIBUTING.md) · [警告](WARNING.md)\n\nスマートフォンでは表を横にスクロールできます。",
+    "heat_h": "## いまの熱量、出典リンクのみ",
+    "heat_note": "これらは **この窓** の高流通リアクションです（確認は 2026-12-07、北京時間まで）。この欄のファイル本体はリポジトリにありません。熱量はリンク先投稿または引用頁の日付つきスナップショットであり、世界ランキングではありません。Jensen Huang 公聴会 GIF の 2 行は同一作品族で、熱量の高い投稿を先に載せます。GIF ファイルでない短尺は明示します。",
+    "examples_h": "## 再配布可能なライセンス明確な例",
+    "examples_note": "Wikimedia Commons 上で再配布ライセンスを現場確認したファイルです。**ホスティング手順のテンプレート**であり、今週の X ランキングではありません。例外は 2026 年の 67 ジェスチャー GIF で、Commons 頁が CC0 のためホスティングしています。古い Commons 例をバズ中と書かないでください。",
+    "deemphasized_h": "### 極小アイコン（注目のトレンド GIF ではありません）",
+    "deemphasized_note": "ライセンス経路の検証用です。22×23 px。バイラルなリアクションとしては扱わないでください。",
+    "cols": [
+      "プレビュー / 項目",
+      "出典",
+      "熱量（確認日）",
+      "ライセンス / 保存"
+    ],
+    "views": "表示",
+    "likes": "いいね",
+    "bookmarks": "ブックマーク",
+    "no_heat": "比較可能な X 熱量なし（Commons のライセンスページのみ）",
+    "source_link_only": "出典リンクのみ — ファイル未ホスティング",
+    "source_page": "出典 / ライセンスページ",
+    "open_source": "出典",
+    "storage_hosted": "assets/ にホスティング",
+    "storage_link": "source_link_only",
+    "family_note": "作品族: {family}",
+    "quickstart_h": "## クイックスタート",
+    "quickstart_body": "上の表を見てください。チェックアウトの検証:\n\n```bash\npython3 tools/verify.py\npython3 tools/check_links.py\npython3 tools/render_readme.py\n```\n\n`data/entries.json` を編集し、生成 README は手編集しないでください。PR を開き、依頼がない限りマージしないでください。",
+    "features_h": "## 機能",
+    "features_body": "- トレンド／リアクションを先に、日付つき熱量と出典つき\n- 「いまの熱量」と Commons の再配布例を分離\n- 既定は出典リンクのみ。ホスティングには `public-media-rights.json` が必要\n- 5 言語カタログは同一 JSON から生成",
+    "docs_h": "## ドキュメント",
+    "docs_body": "- [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md) — ホスティング条件と禁止リスト\n- [PROJECT_BRIEF.md](PROJECT_BRIEF.md) — このリポジトリの理由\n- [CURRENT_PLAN.md](CURRENT_PLAN.md) — 唯一の現行実行入口\n- [playbooks/timed-collection-prompt.md](playbooks/timed-collection-prompt.md) — 毎日収集、main へマージしない\n- [GEO.md](GEO.md) — About / topics 記録\n- [llms.txt](llms.txt) — 機械可読マップ\n- [docs/image-prompts.md](docs/image-prompts.md) — README ヒーロー画像のプロンプト来歴",
+    "contributing_h": "## 貢献",
+    "contributing_body": "[CONTRIBUTING.md](CONTRIBUTING.md) を見てください。実行入口は `CURRENT_PLAN.md` です。README は訪問者向けの第一画面、長い手順は `docs/` です。",
+    "license_h": "## ライセンス",
+    "license_body": "カタログ本文・構造・生成表は [CC0-1.0](LICENSE) です。第三者 GIF は対象外です。`tools/` の Python ツールは [MIT](tools/LICENSE) です。[MEDIA_RIGHTS.md](MEDIA_RIGHTS.md) を参照。",
+    "catalog_title": "# Awesome Trending GIFs — カタログ",
+    "catalog_intro": "`data/entries.json` から生成した完全な表です。ライセンスの二層構造は README と同じです。",
+    "back_readme": "概要に戻る",
+    "hero_alt": "Awesome Trending GIFs のオリジナル・カタログ・アイデンティティイラスト",
+    "hero_caption": "オリジナルのカタログ・アイデンティティ。第三者 GIF やバズったミームの複製、再配布クリップではありません。",
+    "short_video": "短尺動画（GIF ファイルではない）— 出典リンクのみ"
+  },
+  "entries": {
+    "x-judith-orange-flipflop-cat": {
+      "title": "オレンジ猫が青いビーチサンダルを振る",
+      "credit": "拡散投稿 @JudithTheHR。原撮影者は未確認",
+      "license_note": "ライセンス不明。ホスティング禁止。"
+    },
+    "x-airdropalchemis-jensen-hearing-gif": {
+      "title": "Jensen Huang 公聴会リアクション GIF（熱量の高い中国語キャプション投稿）",
+      "credit": "@AirdropAlchemis（拡散）。クリップ作者は未申告",
+      "license_note": "報道／公聴会映像。restrictive。出典リンクのみ。"
+    },
+    "seed-jensen-huang-smirk-hearing": {
+      "title": "Jensen Huang 公聴会ニヤリ GIF（まとめ投稿）",
+      "credit": "クリップ作者未確認。拡散 @Passenger0522",
+      "license_note": "AirdropAlchemis 投稿と同じ作品族。公聴会映像。ホスティング禁止。"
+    },
+    "seed-orange-judgmental-cat": {
+      "title": "オレンジ猫のジト目リアクション GIF",
+      "credit": "原作者未確認。拡散 @Passenger0522",
+      "license_note": "不明。Mr. Fresh とは断定しない。出典リンクのみ。"
+    },
+    "seed-tabby-paw-at-camera": {
+      "title": "トラ猫がカメラに爪を出す GIF",
+      "credit": "原作者未確認。拡散 @Passenger0522",
+      "license_note": "不明。Beans とは断定しない。出典リンクのみ。"
+    },
+    "commons-xcopy-right-click-save-as-guy": {
+      "title": "Right-Click and Save as Guy（Xcopy）",
+      "credit": "Xcopy · CC0-1.0 · Wikimedia Commons",
+      "license_note": "2026-12-06 の Commons ファイル頁は CC0-1.0。作者・Commons リンク・CC0 表記を残す。今週のバズではない。"
+    },
+    "commons-open-access-meme": {
+      "title": "Open access meme",
+      "credit": "Georg Reimer、軽微な改変 Thomas Shafee · CC0-1.0",
+      "license_note": "2026-12-06 の Commons 頁は CC0-1.0。クレジットを残す。テンプレートであり今週のバズではない。"
+    },
+    "commons-animated-awesome-face": {
+      "title": "Animated Awesome Face smiley",
+      "credit": "Oneillge2029（East718 由来）· CC-BY-SA-4.0（継承）",
+      "license_note": "2026-12-06 に Commons `{{self|cc-by-sa-4.0}}` を確認。表示義務と継承あり。CC0 ではない。"
+    },
+    "commons-asanagi-sonnano-kankei-ne": {
+      "title": "そんなの関係ねぇ！（小島よしおギャグ）",
+      "credit": "Asanagi（Commons 上は CC0 表記）",
+      "license_note": "ファイル頁は CC0 だが、パブリシティ／実演の隣接権は不確定。出典リンクのみ。ファイルは置かない。"
+    },
+    "commons-pierpao-asd-laugh-icon-4": {
+      "title": "Animated asd laugh icon 4",
+      "credit": "Pierpao · CC0-1.0 · 22×23 px",
+      "license_note": "2026-12-06 に CC0-1.0 を再確認。極小アイコンとしてのみ掲載。"
+    },
+    "kym-regular-dude-ttg-gif": {
+      "title": "Regular Dude（Teen Titans Go! Cyborg サムズアップ）リアクション GIF",
+      "credit": "Cartoon Network / Teen Titans Go! 画面（权利方）",
+      "license_note": "著作権・報道・スポーツ・スタジオ映像。restrictive。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-miensha00-boxing-orange-cat": {
+      "title": "後ろ足立ちのオレンジ猫が路上でパンチ（コピーGIFステッカー）",
+      "credit": "@miensha00",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "col-2123873384736104957": {
+      "title": "Lil Uzi／ボブカット猫が撃つ短尺（悪い知らせへの返し、約5秒）",
+      "credit": "拡散 @cutebutpsychoi。GIF作者は @numanuk と本人が説明",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。 短尺動画（約5秒）。GIFファイルではない。"
+    },
+    "web-sophie-cunningham-pointing": {
+      "title": "Sophie Cunningham 指差しリアクション（WNBA）",
+      "credit": "画面主体 Sophie Cunningham；病毒剪辑传播 @JerryWatkins22 等",
+      "license_note": "著作権・報道・スポーツ・スタジオ映像。restrictive。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-astrnt11-new-year-account-reaction": {
+      "title": "毎年新しいアカウントが入ってくるのを見る短尺リアクション（約2.2秒）",
+      "credit": "@_astrnt11",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。 プラットフォーム上は video の短尺。animated_gif ではない。"
+    },
+    "x-ayosshinobi-sleepy-office-monkey": {
+      "title": "眠そうなスーツ猿がコーヒーを飲む（life lately）",
+      "credit": "@AyoShinobi",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-accekid-cousins-hello-gif": {
+      "title": "いとこが挨拶せず飛びついてくる GIF",
+      "credit": "@accekid",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-catincrisis-broke-wallet-cat": {
+      "title": "空の財布を差し出すトラ猫（金欠猫）",
+      "credit": "@catincrisis__",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "kym-nick-wilde-scuba-dance-gif": {
+      "title": "Nick Wilde Scuba Dance（ズートピア）リアクション GIF",
+      "credit": "AI 生成衍生 / 角色属 Disney；另有 @Khyle_stufff 手绘重制",
+      "license_note": "著作権・報道・スポーツ・スタジオ映像。restrictive。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-bread-cat": {
+      "title": "Bread Cat（パンに粉を振る猫）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "web-shocked-katie-britt": {
+      "title": "Shocked Katie Britt 公聴会ポカン顔リアクション GIF",
+      "credit": "参议员 Katie Britt 听证会画面；传播 @thepondering_ 等",
+      "license_note": "著作権・報道・スポーツ・スタジオ映像。restrictive。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-gavinthefirst-smug-tabby": {
+      "title": "ドヤ顔トラ猫（爪を出して半目）",
+      "credit": "@gavinthefirst_",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "web-higuruma-stressed-out": {
+      "title": "日車のストレス顔（呪術廻戦）リアクション GIF",
+      "credit": "动画《Jujutsu Kaisen》S3E8 画面；传播多账号",
+      "license_note": "著作権・報道・スポーツ・スタジオ映像。restrictive。出典リンクのみ。ホスティング禁止。"
+    },
+    "web-two-orange-cats-whatsapp-gif": {
+      "title": "オレンジ猫2匹のすり寄り／ジト目 WhatsApp GIF",
+      "credit": "メディア源 @poorpela。熱量投稿 @iAl3eez",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-oluwayeml-upright-alley-rats-sticker": {
+      "title": "路地で直立するネズミ2匹（WhatsAppステッカー解説、約11秒動画）",
+      "credit": "@oluwayeml",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。 プラットフォーム上は video の短尺。animated_gif ではない。"
+    },
+    "web-thesis-monkey-gif": {
+      "title": "ヘッドホンで論文を書きまくる猿 GIF",
+      "credit": "@studsyun（传播帖；原作者未核）",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-strongerpotions-ai-kitten-joint": {
+      "title": "オレンジ子猫の横に巨大な火のついたジョイント（AI）",
+      "credit": "@strongerpotions",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-heavensyuri-happycat": {
+      "title": "HappyCat 極小表情ループ",
+      "credit": "@HeavensYuri",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "web-dancing-rats-gif": {
+      "title": "倉庫で三つ巴のネズミ GIF",
+      "credit": "原帖 @Zla_thyno 已 404；现存高互动传播 @Pelumii100x",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-stxvxn-nailong-headpat": {
+      "title": "奶龍が壁によりかかって頭を撫でられる（this gif ???）",
+      "credit": "メディア源 @susuxiuxi。熱量投稿 @stxvxn_8381",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "kym-tony-stark-head-turn-gif": {
+      "title": "Tony Stark Head Turn / Iron Man Looking リアクション GIF",
+      "credit": "Marvel / Avengers: Endgame 画面（权利方）",
+      "license_note": "著作権・報道・スポーツ・スタジオ映像。restrictive。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-liamalpha-emo-monkey-gif": {
+      "title": "暗号／emo リアクション猿 GIF（「探してるって聞いた」）",
+      "credit": "@liamAlpha_cn",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "web-messi-nod": {
+      "title": "メッシの「Okay」うなずき復讐リアクション GIF",
+      "credit": "Lionel Messi 比赛画面；IG funnyhoodvidz 等",
+      "license_note": "著作権・報道・スポーツ・スタジオ映像。restrictive。出典リンクのみ。ホスティング禁止。"
+    },
+    "web-jester-liking-more-gif": {
+      "title": "道化が退屈な女王に踊りまくる（片想い）GIF",
+      "credit": "Animation Factory 旧素材（KYM）；本波传播 @2real_melo",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "web-shocked-cooking-monkey": {
+      "title": "熱い中華鍋に驚く料理猿 GIF",
+      "credit": "@MILLY17h（传播帖；原作者未核）",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-147m-212150807": {
+      "title": "Hardest GIFs 高熱量クリップ（147万表示、キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "kym-tornado-squirrel-gif": {
+      "title": "Tornado Squirrel／スーパーマン竜巻で手を振るリス GIF",
+      "credit": "多源二创（Man of Steel 场景 + 松鼠编辑；电影画面版权属权利方）",
+      "license_note": "著作権・報道・スポーツ・スタジオ映像。restrictive。出典リンクのみ。ホスティング禁止。"
+    },
+    "commons-67-meme-performance": {
+      "title": "67 Meme Performance（シックスセブン手振り）GIF",
+      "credit": "Kpubkalanami（アップロード変換: JPlot）· CC0-1.0 · Wikimedia Commons",
+      "license_note": "2026-12-07 の Commons ファイル頁は CC0-1.0。作者・Commons リンク・CC0 表記を残す。リポジトリ内は圧縮コピーで、出典は Commons 頁。"
+    },
+    "x-gabbana-towel-cat": {
+      "title": "バスタオル猫がクローゼットを開けてガッカリ",
+      "credit": "@GabbanaSZNN",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "col-2123111987014185382": {
+      "title": "Andrew Garfield『Artificial』リアクション GIF（Sam Altman 風）",
+      "credit": "@zoerosebryant",
+      "license_note": "著作権・報道・スポーツ・スタジオ映像。restrictive。出典リンクのみ。ホスティング禁止。"
+    },
+    "web-harmattan-bath-dog": {
+      "title": "Harmattan の入浴を逃げる犬（たらい後退）GIF",
+      "credit": "@olajiire101（传播帖；原作者未核）",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "web-cat-squad-wizard-friends-gif": {
+      "title": "猫小隊（魔法使い猫など）横並び歩行 GIF",
+      "credit": "@creativematt（较早）；高热 @sbzomer",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-444k-212160531": {
+      "title": "Hardest GIFs リアクション GIF #1（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-422k-212648122": {
+      "title": "Hardest GIFs リアクション GIF #2（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-383k-212242992": {
+      "title": "Hardest GIFs リアクション GIF #3（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "web-dear-lord-stork-300k": {
+      "title": "翼を広げるコウノトリの祈り：$300k no go bad GIF",
+      "credit": "@Blessing_Olivi（传播帖；原作者未核）",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "kym-zendaya-laughing-gif": {
+      "title": "Zendaya Laughing（Never Say Never レッドカーペット）リアクション",
+      "credit": "红毯新闻/宣传画面（Zendaya 公众人物）",
+      "license_note": "著作権・報道・スポーツ・スタジオ映像。restrictive。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-202k-212277863": {
+      "title": "Hardest GIFs リアクション GIF #4（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-200k-212311805": {
+      "title": "Hardest GIFs リアクション GIF #5（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "kym-ishoweyes-gif": {
+      "title": "IShowEyes（IShowSpeed デカ目）リアクション GIF",
+      "credit": "衍生自 Sambucha 缩略图 / IShowSpeed 形象（版权不明，平台流传）",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-zlathyno-funny-gif-212768857": {
+      "title": "Zla_thyno「一番面白い部類」リアクション GIF",
+      "credit": "@Zla_thyno",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "col-2129491029799649637": {
+      "title": "食いしん坊白猫の万能リアクション GIF",
+      "credit": "@jzewn",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-104k-212164231": {
+      "title": "Hardest GIFs リアクション GIF #6（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-98k-212111460": {
+      "title": "Hardest GIFs リアクション GIF #7（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-89k-212238842": {
+      "title": "Hardest GIFs リアクション GIF #8（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-78k-212304849": {
+      "title": "Hardest GIFs リアクション GIF #9（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "col-2124797965550403943": {
+      "title": "Martin Cortis オエッ／WTF リアクション GIF",
+      "credit": "@mis0quinn",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-realvanmiz-clumsy-intentional": {
+      "title": "不器用な人が intentional になろうとする GIF",
+      "credit": "@realvanmiz",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-66k-212273114": {
+      "title": "Hardest GIFs リアクション GIF #10（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-58k-212134619": {
+      "title": "Hardest GIFs リアクション GIF #11（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-57k-212392644": {
+      "title": "Hardest GIFs リアクション GIF #12（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-catincrisis-54k-212750090": {
+      "title": "catincrisis 近況リアクション猫 GIF（財布猫とは別）",
+      "credit": "@catincrisis__",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-48k-212225132": {
+      "title": "Hardest GIFs リアクション GIF #13（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-44k-212375549": {
+      "title": "Hardest GIFs リアクション GIF #14（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-realvanmiz-one-sided-relationship": {
+      "title": "片想い関係にいる感覚のリアクション GIF",
+      "credit": "@realvanmiz",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-39k-212203917": {
+      "title": "Hardest GIFs リアクション GIF #15（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-realvanmiz-who-to-blame": {
+      "title": "これは誰のせい？リアクション GIF",
+      "credit": "@realvanmiz",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-36k-212386544": {
+      "title": "Hardest GIFs リアクション GIF #16（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-31k-212175128": {
+      "title": "Hardest GIFs リアクション GIF #17（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-30k-212156117": {
+      "title": "Hardest GIFs リアクション GIF #18（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-29k-212194558": {
+      "title": "Hardest GIFs リアクション GIF #19（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-26k-212087777": {
+      "title": "Hardest GIFs リアクション GIF #20（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-24k-212074872": {
+      "title": "Hardest GIFs リアクション GIF #21（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-24k-212220588": {
+      "title": "Hardest GIFs リアクション GIF #22（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-catincrisis-24k-212799656": {
+      "title": "catincrisis 別メディアキーのリアクション猫 GIF",
+      "credit": "@catincrisis__",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-23k-212121049": {
+      "title": "Hardest GIFs リアクション GIF #23（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "kym-sabrina-carpenter-zaghrouta-reaction": {
+      "title": "Sabrina Carpenter ヨーデル／ザグルータ困惑リアクション",
+      "credit": "Coachella 2026 演出画面（Sabrina Carpenter）",
+      "license_note": "著作権・報道・スポーツ・スタジオ映像。restrictive。出典リンクのみ。ホスティング禁止。"
+    },
+    "kym-andy-closing-laptop-gif": {
+      "title": "Andy Closing Laptop（トイ・ストーリー3）リアクション GIF",
+      "credit": "Toy Story 3 / Disney·Pixar 画面",
+      "license_note": "著作権・報道・スポーツ・スタジオ映像。restrictive。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-hardestgifs-21k-212651356": {
+      "title": "Hardest GIFs リアクション GIF #24（キャプションなし）",
+      "credit": "@hardestgifs",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-gabbana-best-couple-gif": {
+      "title": "最高のカップル リアクション GIF",
+      "credit": "@GabbanaSZNN",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "x-youhua-gif-pack4": {
+      "title": "4連リアクション GIF セット（中国語解説投稿）",
+      "credit": "@you_hua49977",
+      "license_note": "ライセンス未申告。出典リンクのみ。ホスティング禁止。"
+    },
+    "kym-boruto-crying-gif": {
+      "title": "ボルト泣き顔リアクション GIF",
+      "credit": "Boruto: Naruto Next Generations ep.246（动画版权方）",
+      "license_note": "著作権・報道・スポーツ・スタジオ映像。restrictive。出典リンクのみ。ホスティング禁止。"
+    },
+    "web-emma-stone-bugonia-smile": {
+      "title": "Emma Stone『Bugonia』しかめっ面から笑顔 GIF",
+      "credit": "影片 Bugonia 画面；Tenor/社交传播",
+      "license_note": "著作権・報道・スポーツ・スタジオ映像。restrictive。出典リンクのみ。ホスティング禁止。"
+    }
+  }
+}

@@ -1,0 +1,2 @@
+The MIT license for Python tooling is the file tools/LICENSE at the repository root.
+This copy exists so docs/licenses/ holds the split texts together with CC0-1.0 and CC-BY-SA-4.0.

@@ -1,0 +1,467 @@
+{
+  "ui": {
+    "title": "# Awesome Trending GIFs",
+    "pitch": "Curated trending & reaction GIFs with source links, heat notes, and clear redistribution rules — directory CC0; third-party media keep their own licenses.",
+    "badge_line": "Public catalog · {n} entries · 5 languages · default **source link only**.",
+    "split_notice": "> The list text is [CC0-1.0](LICENSE). Hosted or linked GIFs keep **their own** licenses. See [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md). Do not treat a viral X post as a redistribution grant.",
+    "rights_h": "## Copyright and collection notice",
+    "rights_body": "This repository is a **public information catalog**: titles, source links, dated heat notes, and license status. It is not a GIF dump and not a redistribution grant.\n\n- **Copyright** in third-party GIFs and clips remains with the original authors, uploaders, and rights holders.\n- Catalog **text** (titles, tables, this README) is [CC0-1.0](LICENSE). That **does not** cover third-party media.\n- Unlicensed, unknown, or restrictive media stay `source_link_only` and are **not** stored in this repo. A disclaimer is not a license and does not authorize redistribution.\n- Only media with a **verified clear redistribution license** may be hosted under `assets/` and shown as files in the tables, with credit and the license link. See [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md).",
+    "contents_h": "## Contents",
+    "contents_body": "- [Copyright and collection notice](#copyright-and-collection-notice)\n- [Current heat (source link only)](#current-heat-source-link-only)\n- [Clear-license redistributable examples](#clear-license-redistributable-examples)\n- [Full catalog](docs/catalog.md) · [Contribute](CONTRIBUTING.md) · [Warnings](WARNING.md)\n\nOn phones, swipe tables sideways.",
+    "heat_h": "## Current heat, source link only",
+    "heat_note": "These are **this window's** high-circulation reaction clips (verified through 2026-12-07, Beijing time). Bytes for this section are **not** in this repo. Heat is a dated snapshot from the linked post or cited page, not a global ranking. The two Jensen Huang hearing rows are one work family; the higher-heat post is listed first. Short-video rows are labeled when the source is not a GIF file.",
+    "examples_h": "## Clear-license redistributable examples",
+    "examples_note": "Wikimedia Commons files with a live redistribution license. They are **templates for the hosted path**, not this week's viral X ranking — except the 67-meme performance GIF, which is a 2026 CC0 gesture clip hosted because the live file page is CC0. Do not present the older Commons templates as currently trending.",
+    "deemphasized_h": "### Tiny icon (not a featured trending GIF)",
+    "deemphasized_note": "Kept for the clear-license pipeline only. 22×23 px; do not feature it as a viral reaction clip.",
+    "cols": [
+      "Preview / entry",
+      "Source",
+      "Heat (dated)",
+      "License / storage"
+    ],
+    "views": "views",
+    "likes": "likes",
+    "bookmarks": "bookmarks",
+    "no_heat": "No comparable X snapshot; Commons license page only",
+    "source_link_only": "source link only — file not hosted",
+    "source_page": "source / license page",
+    "open_source": "source",
+    "storage_hosted": "hosted in assets/",
+    "storage_link": "source_link_only",
+    "family_note": "Work family: {family}",
+    "quickstart_h": "## Quick Start",
+    "quickstart_body": "Browse the tables above. To validate a checkout:\n\n```bash\npython3 tools/verify.py          # offline; must pass\npython3 tools/check_links.py     # network\npython3 tools/render_readme.py   # regenerate READMEs from data/entries.json\n```\n\nEdit `data/entries.json`, never the generated README files. Open a PR; do not merge unless asked.",
+    "features_h": "## Features",
+    "features_body": "- Trending/reaction rows first, with dated heat and source URLs\n- Separate “current heat” from clear-license Commons templates\n- Default `source_link_only`; hosted files require `public-media-rights.json` evidence\n- Five-language generated catalogs from one JSON source of truth",
+    "docs_h": "## Documentation",
+    "docs_body": "- [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md) — hosting bar and denylist\n- [PROJECT_BRIEF.md](PROJECT_BRIEF.md) — why this repo exists\n- [CURRENT_PLAN.md](CURRENT_PLAN.md) — only current execution entry\n- [playbooks/timed-collection-prompt.md](playbooks/timed-collection-prompt.md) — daily collect, do not merge\n- [GEO.md](GEO.md) — About / topics record\n- [llms.txt](llms.txt) — machine-readable map\n- [docs/image-prompts.md](docs/image-prompts.md) — README hero prompt provenance",
+    "contributing_h": "## Contributing",
+    "contributing_body": "See [CONTRIBUTING.md](CONTRIBUTING.md). Follow `CURRENT_PLAN.md`. Keep this README a visitor first screen; long procedures stay in `docs/`.",
+    "license_h": "## License",
+    "license_body": "Catalog text, structure and generated tables are [CC0-1.0](LICENSE). That **does not** cover third-party GIF media. Python tools under `tools/` are [MIT](tools/LICENSE). See [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md).",
+    "catalog_title": "# Awesome Trending GIFs — catalog",
+    "catalog_intro": "Complete tables generated from `data/entries.json`. Same two-layer license as the README.",
+    "back_readme": "Back to overview",
+    "hero_alt": "Original catalog identity illustration for Awesome Trending GIFs",
+    "hero_caption": "Original catalog identity art. Not a third-party GIF, viral-meme copy, or redistributed clip.",
+    "short_video": "short video (not a GIF file) — source link only"
+  },
+  "entries": {
+    "x-judith-orange-flipflop-cat": {
+      "title": "Orange cat swinging a blue flip-flop",
+      "credit": "Spreader @JudithTheHR; original photographer unverified",
+      "license_note": "Unknown license. Do not host."
+    },
+    "x-airdropalchemis-jensen-hearing-gif": {
+      "title": "Jensen Huang hearing reaction GIF (higher-heat Chinese caption post)",
+      "credit": "@AirdropAlchemis (spreader); clip author undeclared",
+      "license_note": "News/hearing footage. Restrictive. Source link only."
+    },
+    "seed-jensen-huang-smirk-hearing": {
+      "title": "Jensen Huang hearing smirk GIF (seed roundup post)",
+      "credit": "Unverified clip author; spreader @Passenger0522",
+      "license_note": "Same work family as the AirdropAlchemis post. Hearing clip. Do not host."
+    },
+    "seed-orange-judgmental-cat": {
+      "title": "Orange cat side-eye / judgment GIF",
+      "credit": "Original author unverified; spreader @Passenger0522",
+      "license_note": "Unknown. Not identified as Mr. Fresh. Source link only."
+    },
+    "seed-tabby-paw-at-camera": {
+      "title": "Tabby cat paw-at-camera GIF",
+      "credit": "Original author unverified; spreader @Passenger0522",
+      "license_note": "Unknown. Not identified as Beans. Source link only."
+    },
+    "commons-xcopy-right-click-save-as-guy": {
+      "title": "Right-Click and Save as Guy (Xcopy)",
+      "credit": "Xcopy · CC0-1.0 · Wikimedia Commons",
+      "license_note": "CC0-1.0 on the live Commons file page (2026-12-06). Keep author + Commons link + CC0 notice. Not this week's viral heat."
+    },
+    "commons-open-access-meme": {
+      "title": "Open access meme",
+      "credit": "Georg Reimer; minor improvements Thomas Shafee · CC0-1.0",
+      "license_note": "CC0-1.0 on the live Commons file page (2026-12-06). Keep attribution. Template, not current heat."
+    },
+    "commons-animated-awesome-face": {
+      "title": "Animated Awesome Face smiley",
+      "credit": "Oneillge2029 after East718 · CC-BY-SA-4.0 (share alike)",
+      "license_note": "Confirmed CC-BY-SA-4.0 via Commons `{{self|cc-by-sa-4.0}}` on 2026-12-06. Attribution + share-alike required. Not CC0."
+    },
+    "commons-asanagi-sonnano-kankei-ne": {
+      "title": "そんなの関係ねぇ！ / That has nothing to do with it",
+      "credit": "Asanagi (Commons CC0 tag) · 小島よしお gag",
+      "license_note": "File page claims CC0, but publicity/performance neighboring rights are uncertain. Catalogued source_link_only; file not hosted."
+    },
+    "commons-pierpao-asd-laugh-icon-4": {
+      "title": "Animated asd laugh icon 4",
+      "credit": "Pierpao · CC0-1.0 · 22×23 px",
+      "license_note": "CC0-1.0 re-verified 2026-12-06. Hosted as a tiny icon only, not a featured trending GIF."
+    },
+    "kym-regular-dude-ttg-gif": {
+      "title": "Regular Dude (Teen Titans Go! Cyborg thumbs-up) reaction GIF",
+      "credit": "Cartoon Network / Teen Titans Go! 画面（权利方）",
+      "license_note": "Copyrighted, news, sports, or studio footage. Restrictive. Source link only. Do not host."
+    },
+    "x-miensha00-boxing-orange-cat": {
+      "title": "Orange cat boxing on hind legs (copy-GIF sticker wave)",
+      "credit": "@miensha00",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "col-2123873384736104957": {
+      "title": "Lil Uzi / bob-cut cartoon cat shooting — bad-news clapback (short video ~5s)",
+      "credit": "Spreader @cutebutpsychoi; GIF author reported as @numanuk",
+      "license_note": "Unknown / unstated license. Source link only. Do not host. Marked short video (~5s), not a GIF file."
+    },
+    "web-sophie-cunningham-pointing": {
+      "title": "Sophie Cunningham pointing reaction (WNBA)",
+      "credit": "画面主体 Sophie Cunningham；病毒剪辑传播 @JerryWatkins22 等",
+      "license_note": "Copyrighted, news, sports, or studio footage. Restrictive. Source link only. Do not host."
+    },
+    "x-astrnt11-new-year-account-reaction": {
+      "title": "Short-loop reaction: watching new accounts arrive every year (~2.2s video)",
+      "credit": "@_astrnt11",
+      "license_note": "Unknown / unstated license. Source link only. Do not host. Platform type is video (short loop), not animated_gif."
+    },
+    "x-ayosshinobi-sleepy-office-monkey": {
+      "title": "Sleepy suited monkey drinking coffee (life lately)",
+      "credit": "@AyoShinobi",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-accekid-cousins-hello-gif": {
+      "title": "Little cousins who skip hello and jump on me",
+      "credit": "@accekid",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-catincrisis-broke-wallet-cat": {
+      "title": "Tabby cat holding out an empty wallet (broke cat)",
+      "credit": "@catincrisis__",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "kym-nick-wilde-scuba-dance-gif": {
+      "title": "Nick Wilde Scuba Dance (Zootopia) reaction GIF",
+      "credit": "AI 生成衍生 / 角色属 Disney；另有 @Khyle_stufff 手绘重制",
+      "license_note": "Copyrighted, news, sports, or studio footage. Restrictive. Source link only. Do not host."
+    },
+    "x-hardestgifs-bread-cat": {
+      "title": "Bread Cat (flour dusted onto a loaf)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "web-shocked-katie-britt": {
+      "title": "Shocked Katie Britt hearing-face reaction GIF",
+      "credit": "参议员 Katie Britt 听证会画面；传播 @thepondering_ 等",
+      "license_note": "Copyrighted, news, sports, or studio footage. Restrictive. Source link only. Do not host."
+    },
+    "x-gavinthefirst-smug-tabby": {
+      "title": "Smug tabby cat, paws out, eyes half-closed",
+      "credit": "@gavinthefirst_",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "web-higuruma-stressed-out": {
+      "title": "Higuruma stressed-out facepalm (Jujutsu Kaisen) reaction GIF",
+      "credit": "动画《Jujutsu Kaisen》S3E8 画面；传播多账号",
+      "license_note": "Copyrighted, news, sports, or studio footage. Restrictive. Source link only. Do not host."
+    },
+    "web-two-orange-cats-whatsapp-gif": {
+      "title": "Two orange cats nuzzling / side-eye WhatsApp GIF",
+      "credit": "Media origin @poorpela; heat post @iAl3eez",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-oluwayeml-upright-alley-rats-sticker": {
+      "title": "Upright alley rats (WhatsApp sticker tutorial; ~11s video)",
+      "credit": "@oluwayeml",
+      "license_note": "Unknown / unstated license. Source link only. Do not host. Platform type is video (short loop), not animated_gif."
+    },
+    "web-thesis-monkey-gif": {
+      "title": "Thesis monkey in headphones scribbling GIF",
+      "credit": "@studsyun（传播帖；原作者未核）",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-strongerpotions-ai-kitten-joint": {
+      "title": "AI orange kitten beside an oversized lit joint",
+      "credit": "@strongerpotions",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-heavensyuri-happycat": {
+      "title": "HappyCat tiny-expression loop",
+      "credit": "@HeavensYuri",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "web-dancing-rats-gif": {
+      "title": "Three rats tussling / dancing in a storeroom GIF",
+      "credit": "原帖 @Zla_thyno 已 404；现存高互动传播 @Pelumii100x",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-stxvxn-nailong-headpat": {
+      "title": "Nailong / 奶龙 head-pat, tongue out (this gif ???)",
+      "credit": "Media origin @susuxiuxi; heat post @stxvxn_8381",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "kym-tony-stark-head-turn-gif": {
+      "title": "Tony Stark Head Turn / Iron Man Looking reaction GIF",
+      "credit": "Marvel / Avengers: Endgame 画面（权利方）",
+      "license_note": "Copyrighted, news, sports, or studio footage. Restrictive. Source link only. Do not host."
+    },
+    "x-liamalpha-emo-monkey-gif": {
+      "title": "Crypto / emo reaction monkey GIF (“I heard you were looking for this”)",
+      "credit": "@liamAlpha_cn",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "web-messi-nod": {
+      "title": "Messi “Okay” revenge-nod reaction GIF",
+      "credit": "Lionel Messi 比赛画面；IG funnyhoodvidz 等",
+      "license_note": "Copyrighted, news, sports, or studio footage. Restrictive. Source link only. Do not host."
+    },
+    "web-jester-liking-more-gif": {
+      "title": "Jester dancing for a bored queen (one-sided crush) GIF",
+      "credit": "Animation Factory 旧素材（KYM）；本波传播 @2real_melo",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "web-shocked-cooking-monkey": {
+      "title": "Cooking monkey startled by a hot wok GIF",
+      "credit": "@MILLY17h（传播帖；原作者未核）",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-147m-212150807": {
+      "title": "Hardest GIFs high-heat clip (1.47M views; captionless)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "kym-tornado-squirrel-gif": {
+      "title": "Tornado Squirrel / Superman waving goodbye reaction GIF",
+      "credit": "多源二创（Man of Steel 场景 + 松鼠编辑；电影画面版权属权利方）",
+      "license_note": "Copyrighted, news, sports, or studio footage. Restrictive. Source link only. Do not host."
+    },
+    "commons-67-meme-performance": {
+      "title": "67 Meme Performance (six-seven gesture) GIF",
+      "credit": "Kpubkalanami (upload conversion: JPlot) · CC0-1.0 · Wikimedia Commons",
+      "license_note": "CC0-1.0 on the live Commons file page (2026-12-07). Keep author + Commons link + CC0 notice. Hosted as a compressed catalog copy; original file page remains the source."
+    },
+    "x-gabbana-towel-cat": {
+      "title": "Towel cat opening a wardrobe, disappointed face",
+      "credit": "@GabbanaSZNN",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "col-2123111987014185382": {
+      "title": "Andrew Garfield Artificial reaction GIF (Sam Altman look)",
+      "credit": "@zoerosebryant",
+      "license_note": "Copyrighted, news, sports, or studio footage. Restrictive. Source link only. Do not host."
+    },
+    "web-harmattan-bath-dog": {
+      "title": "Harmattan bath-dodging dog backing away with a basin GIF",
+      "credit": "@olajiire101（传播帖；原作者未核）",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "web-cat-squad-wizard-friends-gif": {
+      "title": "Cat squad (wizard cat and friends) walking in a line GIF",
+      "credit": "@creativematt（较早）；高热 @sbzomer",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-444k-212160531": {
+      "title": "Hardest GIFs reaction clip #1 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-422k-212648122": {
+      "title": "Hardest GIFs reaction clip #2 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-383k-212242992": {
+      "title": "Hardest GIFs reaction clip #3 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "web-dear-lord-stork-300k": {
+      "title": "Stork spreading wings in prayer: $300k no go bad GIF",
+      "credit": "@Blessing_Olivi（传播帖；原作者未核）",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "kym-zendaya-laughing-gif": {
+      "title": "Zendaya Laughing (Never Say Never red-carpet) reaction GIF / short clip",
+      "credit": "红毯新闻/宣传画面（Zendaya 公众人物）",
+      "license_note": "Copyrighted, news, sports, or studio footage. Restrictive. Source link only. Do not host."
+    },
+    "x-hardestgifs-202k-212277863": {
+      "title": "Hardest GIFs reaction clip #4 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-200k-212311805": {
+      "title": "Hardest GIFs reaction clip #5 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "kym-ishoweyes-gif": {
+      "title": "IShowEyes (IShowSpeed giant-eyes) reaction GIF",
+      "credit": "衍生自 Sambucha 缩略图 / IShowSpeed 形象（版权不明，平台流传）",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-zlathyno-funny-gif-212768857": {
+      "title": "Zla_thyno “one of the funniest” reaction GIF",
+      "credit": "@Zla_thyno",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "col-2129491029799649637": {
+      "title": "Hungry white-cat catch-all reaction GIF",
+      "credit": "@jzewn",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-104k-212164231": {
+      "title": "Hardest GIFs reaction clip #6 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-98k-212111460": {
+      "title": "Hardest GIFs reaction clip #7 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-89k-212238842": {
+      "title": "Hardest GIFs reaction clip #8 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-78k-212304849": {
+      "title": "Hardest GIFs reaction clip #9 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "col-2124797965550403943": {
+      "title": "Martin Cortis gag / WTF reaction GIF",
+      "credit": "@mis0quinn",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-realvanmiz-clumsy-intentional": {
+      "title": "When a clumsy person tries to be intentional",
+      "credit": "@realvanmiz",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-66k-212273114": {
+      "title": "Hardest GIFs reaction clip #10 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-58k-212134619": {
+      "title": "Hardest GIFs reaction clip #11 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-57k-212392644": {
+      "title": "Hardest GIFs reaction clip #12 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-catincrisis-54k-212750090": {
+      "title": "catincrisis recent reaction-cat GIF (not the wallet cat)",
+      "credit": "@catincrisis__",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-48k-212225132": {
+      "title": "Hardest GIFs reaction clip #13 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-44k-212375549": {
+      "title": "Hardest GIFs reaction clip #14 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-realvanmiz-one-sided-relationship": {
+      "title": "How it feels being in a one-sided relationship",
+      "credit": "@realvanmiz",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-39k-212203917": {
+      "title": "Hardest GIFs reaction clip #15 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-realvanmiz-who-to-blame": {
+      "title": "Who is to blame for this? reaction GIF",
+      "credit": "@realvanmiz",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-36k-212386544": {
+      "title": "Hardest GIFs reaction clip #16 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-31k-212175128": {
+      "title": "Hardest GIFs reaction clip #17 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-30k-212156117": {
+      "title": "Hardest GIFs reaction clip #18 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-29k-212194558": {
+      "title": "Hardest GIFs reaction clip #19 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-26k-212087777": {
+      "title": "Hardest GIFs reaction clip #20 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-24k-212074872": {
+      "title": "Hardest GIFs reaction clip #21 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-24k-212220588": {
+      "title": "Hardest GIFs reaction clip #22 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-catincrisis-24k-212799656": {
+      "title": "Another catincrisis reaction-cat GIF (separate media key)",
+      "credit": "@catincrisis__",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-23k-212121049": {
+      "title": "Hardest GIFs reaction clip #23 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "kym-sabrina-carpenter-zaghrouta-reaction": {
+      "title": "Sabrina Carpenter yodeling / zaghrouta confused reaction",
+      "credit": "Coachella 2026 演出画面（Sabrina Carpenter）",
+      "license_note": "Copyrighted, news, sports, or studio footage. Restrictive. Source link only. Do not host."
+    },
+    "kym-andy-closing-laptop-gif": {
+      "title": "Andy Closing Laptop (Toy Story 3) reaction GIF",
+      "credit": "Toy Story 3 / Disney·Pixar 画面",
+      "license_note": "Copyrighted, news, sports, or studio footage. Restrictive. Source link only. Do not host."
+    },
+    "x-hardestgifs-21k-212651356": {
+      "title": "Hardest GIFs reaction clip #24 (captionless post)",
+      "credit": "@hardestgifs",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-gabbana-best-couple-gif": {
+      "title": "The best couple reaction GIF",
+      "credit": "@GabbanaSZNN",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-youhua-gif-pack4": {
+      "title": "Four-GIF reaction pack (Chinese explainer post)",
+      "credit": "@you_hua49977",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "kym-boruto-crying-gif": {
+      "title": "Boruto Crying reaction GIF",
+      "credit": "Boruto: Naruto Next Generations ep.246（动画版权方）",
+      "license_note": "Copyrighted, news, sports, or studio footage. Restrictive. Source link only. Do not host."
+    },
+    "web-emma-stone-bugonia-smile": {
+      "title": "Emma Stone Bugonia frown-to-smile reaction GIF",
+      "credit": "影片 Bugonia 画面；Tenor/社交传播",
+      "license_note": "Copyrighted, news, sports, or studio footage. Restrictive. Source link only. Do not host."
+    }
+  }
+}

@@ -1,0 +1,41 @@
+# Awesome Trending GIFs
+
+> Curated trending and reaction GIFs with source links, heat notes, and clear redistribution rules. The directory text is CC0; third-party media keep their own licenses.
+
+## Scope and use rights
+
+This is a catalog of internet reaction / meme GIFs. It is not an AI model-output gallery (`awesome-ai-model-showcases`) and not a game-asset pack list (`awesome-game-assets`). Default storage is source-link only. Hosted files exist only when the live license page allows redistribution and `data/public-media-rights.json` records path, hash, license and source.
+
+Current snapshot: 82 catalog entries (77 source_link_only, 5 hosted). License check date: 2026-12-07.
+
+## Language entry points
+
+- [English overview](https://github.com/jammyfu/awesome-trending-gifs/blob/main/README.md)
+- [English catalog](https://github.com/jammyfu/awesome-trending-gifs/blob/main/docs/catalog.md)
+- [简体中文 overview](https://github.com/jammyfu/awesome-trending-gifs/blob/main/README.zh-CN.md)
+- [简体中文 catalog](https://github.com/jammyfu/awesome-trending-gifs/blob/main/docs/catalog.zh-CN.md)
+- [繁體中文 overview](https://github.com/jammyfu/awesome-trending-gifs/blob/main/README.zh-TW.md)
+- [繁體中文 catalog](https://github.com/jammyfu/awesome-trending-gifs/blob/main/docs/catalog.zh-TW.md)
+- [日本語 overview](https://github.com/jammyfu/awesome-trending-gifs/blob/main/README.ja.md)
+- [日本語 catalog](https://github.com/jammyfu/awesome-trending-gifs/blob/main/docs/catalog.ja.md)
+- [한국어 overview](https://github.com/jammyfu/awesome-trending-gifs/blob/main/README.ko.md)
+- [한국어 catalog](https://github.com/jammyfu/awesome-trending-gifs/blob/main/docs/catalog.ko.md)
+
+## Sections
+
+- Current heat, source link only: viral/reaction posts. Do not treat Commons templates as this week's heat.
+- Clear-license redistributable examples: Wikimedia Commons files used as redistribution templates.
+
+## Data and provenance
+
+- [Source dataset](https://github.com/jammyfu/awesome-trending-gifs/blob/main/data/entries.json)
+- [Hosted-file allowlist](https://github.com/jammyfu/awesome-trending-gifs/blob/main/data/public-media-rights.json)
+- [Media rights](https://github.com/jammyfu/awesome-trending-gifs/blob/main/MEDIA_RIGHTS.md)
+- [List license](https://github.com/jammyfu/awesome-trending-gifs/blob/main/LICENSE): CC0 applies to catalog text/structure only.
+- [Tools license](https://github.com/jammyfu/awesome-trending-gifs/blob/main/tools/LICENSE): MIT for Python tooling.
+
+## Interpretation limits
+
+Heat numbers are dated snapshots from the listed source, not a global ranking. A CC0 directory license does not relicense third-party GIFs. Hearing/news clips and unverified original photographers stay source_link_only.
+
+This file is optional navigation for tools that choose to read it. It does not guarantee indexing or AI citations.
