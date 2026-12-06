@@ -23,3 +23,9 @@
 
 - Escape `|` in generated table cells so Commons `{{self|cc-by-sa-4.0}}` notes stay in one column.
 - Catalog files under `docs/` now use `../` for repo-root assets, README, LICENSE, and MEDIA_RIGHTS; language nav stays in-directory (`catalog*.md`).
+
+## 2026-12-07 (Beijing) · Local ZIP reconciliation
+
+- Checked 67/82 exact catalog ID and source URL pairs; 15 entries had no ZIP member. No archive, private CSV, or additional media was committed.
+- Compared hosted bytes to the rights manifest. Four copies matched exactly; the fifth was the documented full-resolution 67 Meme source. The smaller public copy remains unchanged.
+- Added the offline matcher, an automated test and a maintainer command. Offline verification passed (19 tests); the network checker found no errors across 82 URLs.

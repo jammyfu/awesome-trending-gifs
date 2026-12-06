@@ -35,3 +35,14 @@ python3 tools/next_plan.py --check   # 只检查 CURRENT_PLAN.md 格式
 4. 更新 `docs/project-governance/` 记录
 5. 如果当前轮完成，运行 `python3 tools/next_plan.py`
 6. 改动走 PR，不要把收集提交推到 `main`
+
+## 本地 ZIP 对照 / Match a local media pack
+
+```bash
+python3 tools/match_local_pack.py ~/Downloads/trending-gifs-local-pack-2026-12-07.zip \
+  --csv ~/Downloads/trending-gifs-local-pack-2026-12-07-matched.csv
+```
+
+工具离线核对目录 ID、压缩包索引里的原始链接和文件签名，只生成仓库外的 CSV，不解包、不联网、不改托管名单。日期为 2026-12-07 的包匹配到 82 条目录中的 67 条，另有 15 条在包里无文件。62 条只做本地对照，公开目录保留来源链接。已有的 5 条托管 GIF 中，4 条字节一致；67 Meme 的包内原版 SHA-1 与版权记录相符，公开仓保留已有压缩版。
+
+The script matches each ZIP member by catalog ID and source URL, checks its file signature, and writes a CSV outside the checkout. It does not extract media, contact sources, or change which files are published. A match is not permission to redistribute.
