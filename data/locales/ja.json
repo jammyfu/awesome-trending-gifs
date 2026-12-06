@@ -1,0 +1,97 @@
+{
+  "ui": {
+    "title": "# Awesome Trending GIFs",
+    "pitch": "トレンド／リアクション GIF の厳選カタログ。出典リンク、時点つき熱量、再配布の境界を明示します。ディレクトリ本文は CC0。第三者メディアはそれぞれのライセンスのままです。",
+    "badge_line": "公開カタログ · 10 件 · 5 言語 · 既定は **出典リンクのみ**。",
+    "split_notice": "> リスト本文は [CC0-1.0](LICENSE) です。ホスティングまたはリンクされた GIF は**各作品のライセンス**です。[MEDIA_RIGHTS.md](MEDIA_RIGHTS.md) を見てください。バズった X 投稿は再配布許諾ではありません。",
+    "contents_h": "## 目次",
+    "contents_body": "- [いまの熱量（出典リンクのみ）](#いまの熱量出典リンクのみ)\n- [再配布可能なライセンス明確な例](#再配布可能なライセンス明確な例)\n- [完全カタログ](docs/catalog.ja.md) · [貢献](CONTRIBUTING.md) · [警告](WARNING.md)\n\nスマートフォンでは表を横にスクロールできます。",
+    "heat_h": "## いまの熱量、出典リンクのみ",
+    "heat_note": "これらは **この窓** の高流通リアクション（確認日 2026-12-06、北京時間）です。ファイル本体はリポジトリにありません。熱量はリンク先投稿の日付つきスナップショットであり、世界ランキングではありません。Jensen Huang 公聴会 GIF の 2 行は同一作品族で、熱量の高い投稿を先に載せます。",
+    "examples_h": "## 再配布可能なライセンス明確な例",
+    "examples_note": "Wikimedia Commons 上で再配布ライセンスを現場確認したファイルです。**ホスティング手順のテンプレート**であり、今週のバイラル投稿ではありません。",
+    "deemphasized_h": "### 極小アイコン（注目のトレンド GIF ではありません）",
+    "deemphasized_note": "ライセンス経路の検証用です。22×23 px。バイラルなリアクションとしては扱わないでください。",
+    "cols": [
+      "プレビュー / 項目",
+      "出典",
+      "熱量（確認日）",
+      "ライセンス / 保存"
+    ],
+    "views": "表示",
+    "likes": "いいね",
+    "bookmarks": "ブックマーク",
+    "no_heat": "比較可能な X 熱量なし（Commons のライセンスページのみ）",
+    "source_link_only": "出典リンクのみ — ファイル未ホスティング",
+    "source_page": "出典 / ライセンスページ",
+    "open_source": "出典",
+    "storage_hosted": "assets/ にホスティング",
+    "storage_link": "source_link_only",
+    "family_note": "作品族: {family}",
+    "quickstart_h": "## クイックスタート",
+    "quickstart_body": "上の表を見てください。チェックアウトの検証:\n\n```bash\npython3 tools/verify.py\npython3 tools/check_links.py\npython3 tools/render_readme.py\n```\n\n`data/entries.json` を編集し、生成 README は手編集しないでください。PR を開き、依頼がない限りマージしないでください。",
+    "features_h": "## 機能",
+    "features_body": "- トレンド／リアクションを先に、日付つき熱量と出典つき\n- 「いまの熱量」と Commons の再配布例を分離\n- 既定は出典リンクのみ。ホスティングには `public-media-rights.json` が必要\n- 5 言語カタログは同一 JSON から生成",
+    "docs_h": "## ドキュメント",
+    "docs_body": "- [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md) — ホスティング条件と禁止リスト\n- [PROJECT_BRIEF.md](PROJECT_BRIEF.md) — このリポジトリの理由\n- [CURRENT_PLAN.md](CURRENT_PLAN.md) — 唯一の現行実行入口\n- [playbooks/timed-collection-prompt.md](playbooks/timed-collection-prompt.md) — 毎日収集、main へマージしない\n- [GEO.md](GEO.md) — About / topics 記録\n- [llms.txt](llms.txt) — 機械可読マップ",
+    "contributing_h": "## 貢献",
+    "contributing_body": "[CONTRIBUTING.md](CONTRIBUTING.md) を見てください。実行入口は `CURRENT_PLAN.md` です。README は訪問者向けの第一画面、長い手順は `docs/` です。",
+    "license_h": "## ライセンス",
+    "license_body": "カタログ本文・構造・生成表は [CC0-1.0](LICENSE) です。第三者 GIF は対象外です。`tools/` の Python ツールは [MIT](tools/LICENSE) です。[MEDIA_RIGHTS.md](MEDIA_RIGHTS.md) を参照。",
+    "catalog_title": "# Awesome Trending GIFs — カタログ",
+    "catalog_intro": "`data/entries.json` から生成した完全な表です。ライセンスの二層構造は README と同じです。",
+    "back_readme": "概要に戻る"
+  },
+  "entries": {
+    "x-judith-orange-flipflop-cat": {
+      "title": "オレンジ猫が青いビーチサンダルを振る",
+      "credit": "拡散投稿 @JudithTheHR。原撮影者は未確認",
+      "license_note": "ライセンス不明。ホスティング禁止。"
+    },
+    "x-airdropalchemis-jensen-hearing-gif": {
+      "title": "Jensen Huang 公聴会リアクション GIF（熱量の高い中国語キャプション投稿）",
+      "credit": "@AirdropAlchemis（拡散）。クリップ作者は未申告",
+      "license_note": "報道／公聴会映像。restrictive。出典リンクのみ。"
+    },
+    "seed-jensen-huang-smirk-hearing": {
+      "title": "Jensen Huang 公聴会ニヤリ GIF（まとめ投稿）",
+      "credit": "クリップ作者未確認。拡散 @Passenger0522",
+      "license_note": "AirdropAlchemis 投稿と同じ作品族。公聴会映像。ホスティング禁止。"
+    },
+    "seed-orange-judgmental-cat": {
+      "title": "オレンジ猫のジト目リアクション GIF",
+      "credit": "原作者未確認。拡散 @Passenger0522",
+      "license_note": "不明。Mr. Fresh とは断定しない。出典リンクのみ。"
+    },
+    "seed-tabby-paw-at-camera": {
+      "title": "トラ猫がカメラに爪を出す GIF",
+      "credit": "原作者未確認。拡散 @Passenger0522",
+      "license_note": "不明。Beans とは断定しない。出典リンクのみ。"
+    },
+    "commons-xcopy-right-click-save-as-guy": {
+      "title": "Right-Click and Save as Guy（Xcopy）",
+      "credit": "Xcopy · CC0-1.0 · Wikimedia Commons",
+      "license_note": "2026-12-06 の Commons ファイル頁は CC0-1.0。作者・Commons リンク・CC0 表記を残す。今週のバズではない。"
+    },
+    "commons-open-access-meme": {
+      "title": "Open access meme",
+      "credit": "Georg Reimer、軽微な改変 Thomas Shafee · CC0-1.0",
+      "license_note": "2026-12-06 の Commons 頁は CC0-1.0。クレジットを残す。テンプレートであり今週のバズではない。"
+    },
+    "commons-animated-awesome-face": {
+      "title": "Animated Awesome Face smiley",
+      "credit": "Oneillge2029（East718 由来）· CC-BY-SA-4.0（継承）",
+      "license_note": "2026-12-06 に Commons `{{self|cc-by-sa-4.0}}` を確認。表示義務と継承あり。CC0 ではない。"
+    },
+    "commons-asanagi-sonnano-kankei-ne": {
+      "title": "そんなの関係ねぇ！（小島よしおギャグ）",
+      "credit": "Asanagi（Commons 上は CC0 表記）",
+      "license_note": "ファイル頁は CC0 だが、パブリシティ／実演の隣接権は不確定。出典リンクのみ。ファイルは置かない。"
+    },
+    "commons-pierpao-asd-laugh-icon-4": {
+      "title": "Animated asd laugh icon 4",
+      "credit": "Pierpao · CC0-1.0 · 22×23 px",
+      "license_note": "2026-12-06 に CC0-1.0 を再確認。極小アイコンとしてのみ掲載。"
+    }
+  }
+}

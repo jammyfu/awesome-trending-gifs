@@ -1,0 +1,360 @@
+{
+  "verified_on": "2026-12-06",
+  "timezone_label": "北京时间",
+  "repository": "jammyfu/awesome-trending-gifs",
+  "seed_post": "https://x.com/Passenger0522/status/2129551075770548240",
+  "hosting_rule": "license_status=clear 且授权范围覆盖再分发才可 hosted；否则 source_link_only",
+  "work_families": [
+    {
+      "id": "jensen-huang-hearing-smirk",
+      "label": "Jensen Huang hearing smirk GIF",
+      "lead_id": "x-airdropalchemis-jensen-hearing-gif",
+      "member_ids": [
+        "x-airdropalchemis-jensen-hearing-gif",
+        "seed-jensen-huang-smirk-hearing"
+      ],
+      "notes": "Same 2026-12-03 Senate hearing reaction-clip family; higher-heat AirdropAlchemis post listed first. Both source_link_only; no file."
+    }
+  ],
+  "entries": [
+    {
+      "id": "x-judith-orange-flipflop-cat",
+      "title": "橘色猫挥蓝拖鞋打人反应 GIF/短视频",
+      "source_url": "https://x.com/JudithTheHR/status/2125994363826389125",
+      "author": "传播帖 @JudithTheHR；成片原始拍摄者未确认（本人文案写 I found）",
+      "media_type": "video_short_loop",
+      "categories": [
+        "reaction",
+        "animal",
+        "cat",
+        "anger-reply",
+        "trending-2026-11"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/JudithTheHR/status/2125994363826389125",
+      "media_storage": "source_link_only",
+      "heat": {
+        "likes": 144325,
+        "bookmarks": 50738,
+        "views": 34160436,
+        "reposts": 15220,
+        "quotes": 1361,
+        "replies": 1784,
+        "source": "X public_metrics on JudithTheHR/2125994363826389125",
+        "observed_at": "2026-12-06T23:43+08:00"
+      },
+      "identified_as": "Orange Cat With a Flip-Flop；厨房橘色猫后腿站立挥蓝拖鞋。MemeStand 等二次报道将 @JudithTheHR 2026-11-26 帖记为主要传播源，原始拍摄者未核实。",
+      "verified_at": "2026-12-06",
+      "notes": "X 媒体类型为 video（非 animated_gif），但平台当反应短循环传播。禁止从 X/Giphy 扒成片入库。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 10,
+      "homepage_weight": "normal",
+      "work_family": null
+    },
+    {
+      "id": "x-airdropalchemis-jensen-hearing-gif",
+      "title": "黄仁勋听证反应 GIF（中文梗文案传播帖）",
+      "source_url": "https://x.com/AirdropAlchemis/status/2128660279655649577",
+      "author": "@AirdropAlchemis（炼金叔叔）；成片剪辑权属未声明",
+      "media_type": "animated_gif_mp4",
+      "categories": [
+        "reaction",
+        "celebrity",
+        "news-clip",
+        "trending-2026-12"
+      ],
+      "license": "Unstated",
+      "license_status": "restrictive",
+      "license_source": "https://x.com/AirdropAlchemis/status/2128660279655649577",
+      "media_storage": "source_link_only",
+      "heat": {
+        "likes": 925,
+        "bookmarks": 239,
+        "views": 108400,
+        "reposts": 49,
+        "quotes": 28,
+        "replies": 57,
+        "source": "X public_metrics on AirdropAlchemis/2128660279655649577",
+        "observed_at": "2026-12-06T23:42+08:00"
+      },
+      "identified_as": "同属 Jensen Huang 2026-12-03 听证反应剪辑家族；本帖媒体 480×510，与种子帖 324×344 版本尺寸不同，可能同源不同裁切。",
+      "verified_at": "2026-12-06",
+      "notes": "目录化时可与 seed-jensen-huang-smirk-hearing 归同一作品簇，星多/热度高的传播帖排前，但不重复托管。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 20,
+      "homepage_weight": "normal",
+      "work_family": "jensen-huang-hearing-smirk"
+    },
+    {
+      "id": "seed-jensen-huang-smirk-hearing",
+      "title": "黄仁勋（NVIDIA）听证得意/腊黄微笑反应 GIF",
+      "source_url": "https://x.com/Passenger0522/status/2129551075770548240",
+      "author": "无法核实剪辑者；画面主体为 Jensen Huang；传播帖 @Passenger0522",
+      "media_type": "animated_gif_mp4",
+      "categories": [
+        "reaction",
+        "celebrity",
+        "news-clip",
+        "seed"
+      ],
+      "license": "Unstated (news/congressional hearing clip)",
+      "license_status": "restrictive",
+      "license_source": "https://x.com/Passenger0522/status/2129551075770548240",
+      "media_storage": "source_link_only",
+      "heat": {
+        "likes": 142,
+        "bookmarks": 64,
+        "views": 55874,
+        "reposts": 8,
+        "replies": 2,
+        "source": "X public_metrics on Passenger0522/2129551075770548240（整帖三 GIF 合计热度，非单条拆分）",
+        "observed_at": "2026-12-06T23:42+08:00"
+      },
+      "identified_as": "Jensen Huang smirk / 听证得意笑；起源为 2026-12-03 美国参议院银行委员会 NVIDIA 相关听证电视画面（媒体报道多指向 Sen. Kennedy 质询段前后的反应剪辑）。通用称呼未统一，常见口称为「黄仁勋听证 GIF / Jensen Huang smirk」。",
+      "verified_at": "2026-12-06",
+      "notes": "媒体键 16_2129551017658437632，约 324×344、~7.25s。预览静帧已核对为人像听证机位。公开仓仅目录化出处，禁止托管成片。另见高互动单条传播例 https://x.com/AirdropAlchemis/status/2128660279655649577（2026-12-06 核：约 925 赞 / 10.8 万浏览 / 239 收藏）。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 21,
+      "homepage_weight": "normal",
+      "work_family": "jensen-huang-hearing-smirk"
+    },
+    {
+      "id": "seed-orange-judgmental-cat",
+      "title": "橘色猫审视/不屑反应 GIF",
+      "source_url": "https://x.com/Passenger0522/status/2129551075770548240",
+      "author": "无法核实原始作者；传播帖 @Passenger0522",
+      "media_type": "animated_gif_mp4",
+      "categories": [
+        "reaction",
+        "animal",
+        "cat",
+        "seed"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/Passenger0522/status/2129551075770548240",
+      "media_storage": "source_link_only",
+      "heat": {
+        "likes": 142,
+        "bookmarks": 64,
+        "views": 55874,
+        "reposts": 8,
+        "replies": 2,
+        "source": "X public_metrics on Passenger0522/2129551075770548240（整帖三 GIF 合计热度）",
+        "observed_at": "2026-12-06T23:42+08:00"
+      },
+      "identified_as": "无法核实原始作者。预览静帧为室内家居壁前橘色虎斑猫正面审视/眯眼，画面左下另有深色猫头顶入镜——与 Hello Street Cat「Mr. Fresh / Side Eye Cat」经典饲食器侧脸镜头不符，故不硬认 Mr. Fresh。",
+      "verified_at": "2026-12-06",
+      "notes": "媒体键 16_2129551017612394496，约 480×334、~3.9s。仅 source_link_only。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 30,
+      "homepage_weight": "normal",
+      "work_family": null
+    },
+    {
+      "id": "seed-tabby-paw-at-camera",
+      "title": "斑纹猫朝镜头打爪/打击镜头 GIF",
+      "source_url": "https://x.com/Passenger0522/status/2129551075770548240",
+      "author": "无法核实原始作者；传播帖 @Passenger0522",
+      "media_type": "animated_gif_mp4",
+      "categories": [
+        "reaction",
+        "animal",
+        "cat",
+        "seed"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/Passenger0522/status/2129551075770548240",
+      "media_storage": "source_link_only",
+      "heat": {
+        "likes": 142,
+        "bookmarks": 64,
+        "views": 55874,
+        "reposts": 8,
+        "replies": 2,
+        "source": "X public_metrics on Passenger0522/2129551075770548240（整帖三 GIF 合计热度）",
+        "observed_at": "2026-12-06T23:42+08:00"
+      },
+      "identified_as": "无法核实原始作者。预览静帧为床面/室内低机位棕黑斑纹猫抬爪似打镜头；与 2022 Reddit u/gigglebush88「Beans 发现 pet cam」走廊机位场景不完全对得上，故不硬认 Beans。",
+      "verified_at": "2026-12-06",
+      "notes": "媒体键 16_2129551017620746241，约 360×448、~8.12s。仅 source_link_only。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 40,
+      "homepage_weight": "normal",
+      "work_family": null
+    },
+    {
+      "id": "commons-xcopy-right-click-save-as-guy",
+      "title": "Right-Click and Save as Guy（XCOPY）",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Right-Click_and_Save_as_Guy.gif",
+      "author": "Xcopy",
+      "media_type": "gif",
+      "categories": [
+        "reaction",
+        "internet-art",
+        "cc0",
+        "redistributable"
+      ],
+      "license": "CC0-1.0",
+      "license_status": "clear",
+      "license_source": "https://commons.wikimedia.org/wiki/File:Right-Click_and_Save_as_Guy.gif",
+      "media_storage": "hosted",
+      "heat": {
+        "likes": null,
+        "bookmarks": null,
+        "views": null,
+        "source": "无可比 X 热度；Commons/艺术家页可核许可。原作页 https://xcopy.art/works/right-click-and-save-as-guy",
+        "observed_at": "2026-12-06"
+      },
+      "identified_as": "XCOPY「Right-Click and Save as Guy」九帧循环 GIF；作者作品普遍 CC0。",
+      "verified_at": "2026-12-06",
+      "notes": "可托管：Commons 文件页明示 CC0。入仓须保留作者、Commons 链与 CC0 声明；非 2026-12 热点，作「可再分发反应/梗图」样板条。 Re-verified 2026-12-06 live Commons file page: CC0 1.0 Universal Public Domain Dedication.",
+      "include": true,
+      "section": "redistributable-examples",
+      "sort": 10,
+      "homepage_weight": "featured",
+      "work_family": null,
+      "hosted_path": "assets/gifs/right-click-and-save-as-guy.gif"
+    },
+    {
+      "id": "commons-open-access-meme",
+      "title": "Open access meme GIF",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Open_access_meme.gif",
+      "author": "Georg Reimer；小改 Thomas Shafee",
+      "media_type": "gif",
+      "categories": [
+        "reaction",
+        "meme",
+        "open-access",
+        "cc0",
+        "redistributable"
+      ],
+      "license": "CC0-1.0",
+      "license_status": "clear",
+      "license_source": "https://commons.wikimedia.org/wiki/File:Open_access_meme.gif",
+      "media_storage": "hosted",
+      "heat": {
+        "likes": null,
+        "bookmarks": null,
+        "views": null,
+        "source": "Commons 文件页明示 CC0（2020-03-06）",
+        "observed_at": "2026-12-06"
+      },
+      "identified_as": "开放获取主题梗图 GIF；Commons 说明称其为少数在严格版权地区仍可合法分享的梗图例。",
+      "verified_at": "2026-12-06",
+      "notes": "可托管样板。热度非本波 X 热点，用于证明「clear → hosted」路径。 Re-verified 2026-12-06 live Commons file page: CC0 1.0 Universal Public Domain Dedication.",
+      "include": true,
+      "section": "redistributable-examples",
+      "sort": 20,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "hosted_path": "assets/gifs/open-access-meme.gif"
+    },
+    {
+      "id": "commons-animated-awesome-face",
+      "title": "Animated Awesome Face smiley",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Animated_Awesome_Face_smiley.gif",
+      "author": "Oneillge2029（衍生自 East718 / Awesome Face）",
+      "media_type": "gif",
+      "categories": [
+        "reaction",
+        "meme",
+        "cc-by-sa",
+        "redistributable"
+      ],
+      "license": "CC-BY-SA-4.0",
+      "license_status": "clear",
+      "license_source": "https://commons.wikimedia.org/wiki/File:Animated_Awesome_Face_smiley.gif",
+      "media_storage": "hosted",
+      "heat": {
+        "likes": null,
+        "bookmarks": null,
+        "views": null,
+        "source": "Commons 文件页；无本波 X 热度",
+        "observed_at": "2026-12-06"
+      },
+      "identified_as": "Awesome Face / 718smiley 动画衍生。",
+      "verified_at": "2026-12-06",
+      "notes": "可托管须署名+相同方式共享。不是 CC0；与目录 CC0 编排许可分开标注。 Re-verified 2026-12-06 Commons action=raw contains {{self|cc-by-sa-4.0}}.",
+      "include": true,
+      "section": "redistributable-examples",
+      "sort": 30,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "hosted_path": "assets/gifs/animated-awesome-face-smiley.gif"
+    },
+    {
+      "id": "commons-asanagi-sonnano-kankei-ne",
+      "title": "そんなの関係ねぇ！ / That has nothing to do with it（小島よしお梗）",
+      "source_url": "https://commons.wikimedia.org/wiki/File:That_has_nothing_to_do_with_it_2025-06-26.gif",
+      "author": "Asanagi",
+      "media_type": "gif",
+      "categories": [
+        "reaction",
+        "comedy-gag",
+        "japanese",
+        "cc0",
+        "source-link-only"
+      ],
+      "license": "CC0-1.0 (file page); neighboring rights uncertain",
+      "license_status": "restrictive",
+      "license_source": "https://commons.wikimedia.org/wiki/File:That_has_nothing_to_do_with_it_2025-06-26.gif",
+      "media_storage": "source_link_only",
+      "heat": {
+        "likes": null,
+        "bookmarks": null,
+        "views": null,
+        "source": "无 X 热度快照；Commons 文件页 2025-06-26 上传，明示 CC0",
+        "observed_at": "2026-12-06"
+      },
+      "identified_as": "小島よしお定番ギャグ「そんなの関係ねぇ！」二次创作 GIF（Commons 说明）。",
+      "verified_at": "2026-12-06",
+      "notes": "Commons file page claims CC0 (Asanagi, 2025-06-26). Kept source_link_only: publicity/performance neighboring rights around 小島よしお's trademark gag are uncertain. Do not host the file. Not this week's viral heat.",
+      "include": true,
+      "section": "redistributable-examples",
+      "sort": 40,
+      "homepage_weight": "normal",
+      "work_family": null
+    },
+    {
+      "id": "commons-pierpao-asd-laugh-icon-4",
+      "title": "Animated asd laugh icon 4",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Animated_asd_laugh_icon_4.gif",
+      "author": "Pierpao",
+      "media_type": "gif",
+      "categories": [
+        "reaction",
+        "emoji-icon",
+        "cc0",
+        "redistributable"
+      ],
+      "license": "CC0-1.0",
+      "license_status": "clear",
+      "license_source": "https://commons.wikimedia.org/wiki/File:Animated_asd_laugh_icon_4.gif",
+      "media_storage": "hosted",
+      "heat": {
+        "likes": null,
+        "bookmarks": null,
+        "views": null,
+        "source": "Commons 明示 CC0；体量极小（22×23，308 bytes）",
+        "observed_at": "2026-12-06"
+      },
+      "identified_as": "两帧笑脸图标 GIF。",
+      "verified_at": "2026-12-06",
+      "notes": "可托管但非「热门成片」主力；作校验/许可链路测试条。首页展示可降权。 Re-verified 2026-12-06 live Commons file page: {{self|cc-zero}} / CC0 1.0.",
+      "include": true,
+      "section": "redistributable-examples",
+      "sort": 50,
+      "homepage_weight": "deemphasized",
+      "work_family": null,
+      "hosted_path": "assets/gifs/animated-asd-laugh-icon-4.gif"
+    }
+  ]
+}

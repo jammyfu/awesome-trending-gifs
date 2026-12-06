@@ -1,0 +1,97 @@
+{
+  "ui": {
+    "title": "# Awesome Trending GIFs",
+    "pitch": "Curated trending & reaction GIFs with source links, heat notes, and clear redistribution rules — directory CC0; third-party media keep their own licenses.",
+    "badge_line": "Public catalog · 10 entries · 5 languages · default **source link only**.",
+    "split_notice": "> The list text is [CC0-1.0](LICENSE). Hosted or linked GIFs keep **their own** licenses. See [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md). Do not treat a viral X post as a redistribution grant.",
+    "contents_h": "## Contents",
+    "contents_body": "- [Current heat (source link only)](#current-heat-source-link-only)\n- [Clear-license redistributable examples](#clear-license-redistributable-examples)\n- [Full catalog](docs/catalog.md) · [Contribute](CONTRIBUTING.md) · [Warnings](WARNING.md)\n\nOn phones, swipe tables sideways.",
+    "heat_h": "## Current heat, source link only",
+    "heat_note": "These are **this window's** high-circulation reaction clips (verified 2026-12-06, Beijing time). Bytes are **not** in this repo. Heat is a dated snapshot from the linked post, not a global ranking. The two Jensen Huang hearing rows are one work family; the higher-heat post is listed first.",
+    "examples_h": "## Clear-license redistributable examples",
+    "examples_note": "Wikimedia Commons files with a live redistribution license. They are **templates for the hosted path**, not this week's viral heat. Do not present them as currently trending on X.",
+    "deemphasized_h": "### Tiny icon (not a featured trending GIF)",
+    "deemphasized_note": "Kept for the clear-license pipeline only. 22×23 px; do not feature it as a viral reaction clip.",
+    "cols": [
+      "Preview / entry",
+      "Source",
+      "Heat (dated)",
+      "License / storage"
+    ],
+    "views": "views",
+    "likes": "likes",
+    "bookmarks": "bookmarks",
+    "no_heat": "No comparable X snapshot; Commons license page only",
+    "source_link_only": "source link only — file not hosted",
+    "source_page": "source / license page",
+    "open_source": "source",
+    "storage_hosted": "hosted in assets/",
+    "storage_link": "source_link_only",
+    "family_note": "Work family: {family}",
+    "quickstart_h": "## Quick Start",
+    "quickstart_body": "Browse the tables above. To validate a checkout:\n\n```bash\npython3 tools/verify.py          # offline; must pass\npython3 tools/check_links.py     # network\npython3 tools/render_readme.py   # regenerate READMEs from data/entries.json\n```\n\nEdit `data/entries.json`, never the generated README files. Open a PR; do not merge unless asked.",
+    "features_h": "## Features",
+    "features_body": "- Trending/reaction rows first, with dated heat and source URLs\n- Separate “current heat” from clear-license Commons templates\n- Default `source_link_only`; hosted files require `public-media-rights.json` evidence\n- Five-language generated catalogs from one JSON source of truth",
+    "docs_h": "## Documentation",
+    "docs_body": "- [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md) — hosting bar and denylist\n- [PROJECT_BRIEF.md](PROJECT_BRIEF.md) — why this repo exists\n- [CURRENT_PLAN.md](CURRENT_PLAN.md) — only current execution entry\n- [playbooks/timed-collection-prompt.md](playbooks/timed-collection-prompt.md) — daily collect, do not merge\n- [GEO.md](GEO.md) — About / topics record\n- [llms.txt](llms.txt) — machine-readable map",
+    "contributing_h": "## Contributing",
+    "contributing_body": "See [CONTRIBUTING.md](CONTRIBUTING.md). Follow `CURRENT_PLAN.md`. Keep this README a visitor first screen; long procedures stay in `docs/`.",
+    "license_h": "## License",
+    "license_body": "Catalog text, structure and generated tables are [CC0-1.0](LICENSE). That **does not** cover third-party GIF media. Python tools under `tools/` are [MIT](tools/LICENSE). See [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md).",
+    "catalog_title": "# Awesome Trending GIFs — catalog",
+    "catalog_intro": "Complete tables generated from `data/entries.json`. Same two-layer license as the README.",
+    "back_readme": "Back to overview"
+  },
+  "entries": {
+    "x-judith-orange-flipflop-cat": {
+      "title": "Orange cat swinging a blue flip-flop",
+      "credit": "Spreader @JudithTheHR; original photographer unverified",
+      "license_note": "Unknown license. Do not host."
+    },
+    "x-airdropalchemis-jensen-hearing-gif": {
+      "title": "Jensen Huang hearing reaction GIF (higher-heat Chinese caption post)",
+      "credit": "@AirdropAlchemis (spreader); clip author undeclared",
+      "license_note": "News/hearing footage. Restrictive. Source link only."
+    },
+    "seed-jensen-huang-smirk-hearing": {
+      "title": "Jensen Huang hearing smirk GIF (seed roundup post)",
+      "credit": "Unverified clip author; spreader @Passenger0522",
+      "license_note": "Same work family as the AirdropAlchemis post. Hearing clip. Do not host."
+    },
+    "seed-orange-judgmental-cat": {
+      "title": "Orange cat side-eye / judgment GIF",
+      "credit": "Original author unverified; spreader @Passenger0522",
+      "license_note": "Unknown. Not identified as Mr. Fresh. Source link only."
+    },
+    "seed-tabby-paw-at-camera": {
+      "title": "Tabby cat paw-at-camera GIF",
+      "credit": "Original author unverified; spreader @Passenger0522",
+      "license_note": "Unknown. Not identified as Beans. Source link only."
+    },
+    "commons-xcopy-right-click-save-as-guy": {
+      "title": "Right-Click and Save as Guy (Xcopy)",
+      "credit": "Xcopy · CC0-1.0 · Wikimedia Commons",
+      "license_note": "CC0-1.0 on the live Commons file page (2026-12-06). Keep author + Commons link + CC0 notice. Not this week's viral heat."
+    },
+    "commons-open-access-meme": {
+      "title": "Open access meme",
+      "credit": "Georg Reimer; minor improvements Thomas Shafee · CC0-1.0",
+      "license_note": "CC0-1.0 on the live Commons file page (2026-12-06). Keep attribution. Template, not current heat."
+    },
+    "commons-animated-awesome-face": {
+      "title": "Animated Awesome Face smiley",
+      "credit": "Oneillge2029 after East718 · CC-BY-SA-4.0 (share alike)",
+      "license_note": "Confirmed CC-BY-SA-4.0 via Commons `{{self|cc-by-sa-4.0}}` on 2026-12-06. Attribution + share-alike required. Not CC0."
+    },
+    "commons-asanagi-sonnano-kankei-ne": {
+      "title": "そんなの関係ねぇ！ / That has nothing to do with it",
+      "credit": "Asanagi (Commons CC0 tag) · 小島よしお gag",
+      "license_note": "File page claims CC0, but publicity/performance neighboring rights are uncertain. Catalogued source_link_only; file not hosted."
+    },
+    "commons-pierpao-asd-laugh-icon-4": {
+      "title": "Animated asd laugh icon 4",
+      "credit": "Pierpao · CC0-1.0 · 22×23 px",
+      "license_note": "CC0-1.0 re-verified 2026-12-06. Hosted as a tiny icon only, not a featured trending GIF."
+    }
+  }
+}

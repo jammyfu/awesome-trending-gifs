@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "default_language": "en",
+  "languages": ["en", "zh-CN", "zh-TW", "ja", "ko"],
+  "source_description": "Curated trending & reaction GIFs with source links, heat notes, and clear redistribution rules — directory CC0; third-party media keep their own licenses.",
+  "source_language": "en",
+  "status": "draft",
+  "locales": {
+    "en": {
+      "file": "README.md",
+      "description_status": "provided_needs_review",
+      "template_status": "localized",
+      "body_status": "provided_needs_review",
+      "review_status": "pending"
+    },
+    "zh-CN": {
+      "file": "README.zh-CN.md",
+      "description_status": "provided_needs_review",
+      "template_status": "localized",
+      "body_status": "provided_needs_review",
+      "review_status": "pending"
+    },
+    "zh-TW": {
+      "file": "README.zh-TW.md",
+      "description_status": "provided_needs_review",
+      "template_status": "localized",
+      "body_status": "provided_needs_review",
+      "review_status": "pending"
+    },
+    "ja": {
+      "file": "README.ja.md",
+      "description_status": "provided_needs_review",
+      "template_status": "localized",
+      "body_status": "provided_needs_review",
+      "review_status": "pending"
+    },
+    "ko": {
+      "file": "README.ko.md",
+      "description_status": "provided_needs_review",
+      "template_status": "localized",
+      "body_status": "provided_needs_review",
+      "review_status": "pending"
+    }
+  },
+  "hero": {
+    "status": "pending_generation",
+    "path": null,
+    "brief": "docs/readme-hero-brief.md"
+  },
+  "note": "Structural scaffolding is not translation or publication completion. Hero is blocked until git-project-harness can generate a project-specific image. Do not invent screenshots."
+}

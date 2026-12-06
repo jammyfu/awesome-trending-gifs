@@ -1,0 +1,97 @@
+{
+  "ui": {
+    "title": "# Awesome Trending GIFs",
+    "pitch": "精選熱門／反應類 GIF：附出處連結、熱度備註與清楚的再散布規則。目錄文本為 CC0；第三方媒體保留各自授權條款。",
+    "badge_line": "公開目錄 · 10 筆 · 五語 · 預設 **只保留出處**。",
+    "split_notice": "> 目錄文本為 [CC0-1.0](LICENSE)。託管或外連的 GIF 仍是**它們自己的**授權。見 [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)。熱門 X 貼文不等於再散布授權。",
+    "contents_h": "## 目錄",
+    "contents_body": "- [目前熱度（只保留出處）](#目前熱度只保留出處)\n- [授權清楚的可再散布範例](#授權清楚的可再散布範例)\n- [完整目錄](docs/catalog.zh-TW.md) · [貢獻](CONTRIBUTING.md) · [警告](WARNING.md)\n\n手機上可橫向滑動表格。",
+    "heat_h": "## 目前熱度，只保留出處",
+    "heat_note": "這些是 **本時段** 高流通反應剪輯（2026-12-06，北京時間核實）。成片 **不在** 本儲存庫。熱度是連結貼文的日期快照，不是全球排名。兩則黃仁勳聽證 GIF 同屬一個作品簇，熱度較高者列前。",
+    "examples_h": "## 授權清楚的可再散布範例",
+    "examples_note": "Wikimedia Commons 上可現場核對、允許再散布的檔案。它們是 **託管路徑範本**，不是本週 X 熱點。不要寫成正在爆紅。",
+    "deemphasized_h": "### 極小圖示（不是精選熱門 GIF）",
+    "deemphasized_note": "只用於授權鏈結校驗。22×23 像素；不要當成病毒式反應 GIF 展示。",
+    "cols": [
+      "預覽／條目",
+      "來源",
+      "熱度（核實日）",
+      "授權／儲存"
+    ],
+    "views": "瀏覽",
+    "likes": "讚",
+    "bookmarks": "書籤",
+    "no_heat": "無同期 X 熱度快照；僅 Commons 授權頁",
+    "source_link_only": "只保留出處 — 未託管成片",
+    "source_page": "來源／授權頁",
+    "open_source": "來源",
+    "storage_hosted": "已託管於 assets/",
+    "storage_link": "source_link_only",
+    "family_note": "作品簇：{family}",
+    "quickstart_h": "## 快速開始",
+    "quickstart_body": "直接瀏覽上方表格。校驗一次工作複本：\n\n```bash\npython3 tools/verify.py\npython3 tools/check_links.py\npython3 tools/render_readme.py\n```\n\n請改 `data/entries.json`，不要手改產生的 README。開 PR，除非維護者要求否則不要合併。",
+    "features_h": "## 功能",
+    "features_body": "- 熱門／反應條目靠前，附核實日熱度與出處\n- 「目前熱度」與 Commons 可再散布範本分開\n- 預設只保留出處；託管必須寫入 `public-media-rights.json`\n- 五語目錄由同一份 JSON 產生",
+    "docs_h": "## 文件",
+    "docs_body": "- [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md) — 託管門檻與禁止清單\n- [PROJECT_BRIEF.md](PROJECT_BRIEF.md) — 專案定位\n- [CURRENT_PLAN.md](CURRENT_PLAN.md) — 唯一目前執行入口\n- [playbooks/timed-collection-prompt.md](playbooks/timed-collection-prompt.md) — 每日收集，不合 main\n- [GEO.md](GEO.md) — About / topics 紀錄\n- [llms.txt](llms.txt) — 機器可讀導覽",
+    "contributing_h": "## 貢獻",
+    "contributing_body": "見 [CONTRIBUTING.md](CONTRIBUTING.md)。執行入口是 `CURRENT_PLAN.md`。README 只做訪客首屏，長流程放 `docs/`。",
+    "license_h": "## 授權條款",
+    "license_body": "目錄文本、結構與產生表格為 [CC0-1.0](LICENSE)。**不涵蓋**第三方 GIF。`tools/` 下 Python 工具為 [MIT](tools/LICENSE)。詳見 [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)。",
+    "catalog_title": "# Awesome Trending GIFs — 完整目錄",
+    "catalog_intro": "由 `data/entries.json` 產生的完整表。授權分層與首頁相同。",
+    "back_readme": "返回概覽"
+  },
+  "entries": {
+    "x-judith-orange-flipflop-cat": {
+      "title": "橘色貓揮藍拖鞋",
+      "credit": "傳播貼文 @JudithTheHR；原始拍攝者未確認",
+      "license_note": "授權未聲明。禁止託管成片。"
+    },
+    "x-airdropalchemis-jensen-hearing-gif": {
+      "title": "黃仁勳聽證反應 GIF（中文梗文案高互動貼文）",
+      "credit": "@AirdropAlchemis（傳播）；剪輯者未聲明",
+      "license_note": "新聞／聽證畫面。restrictive。只保留出處。"
+    },
+    "seed-jensen-huang-smirk-hearing": {
+      "title": "黃仁勳聽證得意笑 GIF（種子合集貼文）",
+      "credit": "剪輯者未核實；傳播貼文 @Passenger0522",
+      "license_note": "與 AirdropAlchemis 貼文同作品簇。聽證剪輯。禁止託管。"
+    },
+    "seed-orange-judgmental-cat": {
+      "title": "橘色貓審視／不屑反應 GIF",
+      "credit": "原作者未核實；傳播貼文 @Passenger0522",
+      "license_note": "授權未知。不硬認 Mr. Fresh。只保留出處。"
+    },
+    "seed-tabby-paw-at-camera": {
+      "title": "斑紋貓朝鏡頭打爪 GIF",
+      "credit": "原作者未核實；傳播貼文 @Passenger0522",
+      "license_note": "授權未知。不硬認 Beans。只保留出處。"
+    },
+    "commons-xcopy-right-click-save-as-guy": {
+      "title": "Right-Click and Save as Guy（Xcopy）",
+      "credit": "Xcopy · CC0-1.0 · Wikimedia Commons",
+      "license_note": "2026-12-06 Commons 檔案頁為 CC0-1.0。保留作者、Commons 連結與 CC0 聲明。非本週熱點。"
+    },
+    "commons-open-access-meme": {
+      "title": "Open access meme（開放取用迷因）",
+      "credit": "Georg Reimer；小改 Thomas Shafee · CC0-1.0",
+      "license_note": "2026-12-06 Commons 檔案頁為 CC0-1.0。保留署名。範本，非本週熱點。"
+    },
+    "commons-animated-awesome-face": {
+      "title": "Animated Awesome Face smiley",
+      "credit": "Oneillge2029（衍生自 East718）· CC-BY-SA-4.0（相同方式分享）",
+      "license_note": "2026-12-06 Commons `{{self|cc-by-sa-4.0}}` 已確認。須署名 + 相同方式分享。不是 CC0。"
+    },
+    "commons-asanagi-sonnano-kankei-ne": {
+      "title": "そんなの関係ねぇ！（小島よしお梗）",
+      "credit": "Asanagi（Commons 標示 CC0）· 小島よしお梗",
+      "license_note": "檔案頁自稱 CC0，但肖像／表演鄰接權不確定。只保留出處，不託管成片。"
+    },
+    "commons-pierpao-asd-laugh-icon-4": {
+      "title": "Animated asd laugh icon 4",
+      "credit": "Pierpao · CC0-1.0 · 22×23 像素",
+      "license_note": "2026-12-06 複核 CC0-1.0。僅作極小圖示託管，不是精選熱門 GIF。"
+    }
+  }
+}
