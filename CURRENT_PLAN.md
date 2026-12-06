@@ -34,6 +34,7 @@ Catalog expansion + original hero identity art
 - [x] 接入原创头图与 Codex CLI 0.162.1 / gpt-6.1-sol / 2026-12-07 提示词出处
 - [x] 剔除 `x-oluwayeml-upright-alley-rats-sticker`（~11s video），记入 `data/excluded.json`
 - [x] `render_readme.py` 生成五语 README / catalog；`verify.py` 通过
+- [x] 五语版权／收录声明 + `tools/fetch_media.py`（本地缓存，不改 hosted 集合）
 
 ## Verification
 

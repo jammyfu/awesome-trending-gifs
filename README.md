@@ -12,8 +12,18 @@ Public catalog · 82 entries · 5 languages · default **source link only**.
 
 > The list text is [CC0-1.0](LICENSE). Hosted or linked GIFs keep **their own** licenses. See [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md). Do not treat a viral X post as a redistribution grant.
 
+## Copyright and collection notice
+
+This repository is a **public information catalog**: titles, source links, dated heat notes, and license status. It is not a GIF dump and not a redistribution grant.
+
+- **Copyright** in third-party GIFs and clips remains with the original authors, uploaders, and rights holders.
+- Catalog **text** (titles, tables, this README) is [CC0-1.0](LICENSE). That **does not** cover third-party media.
+- Unlicensed, unknown, or restrictive media stay `source_link_only` and are **not** stored in this repo. A disclaimer is not a license and does not authorize redistribution.
+- Only media with a **verified clear redistribution license** may be hosted under `assets/` and shown as files in the tables, with credit and the license link. See [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md).
+
 ## Contents
 
+- [Copyright and collection notice](#copyright-and-collection-notice)
 - [Current heat (source link only)](#current-heat-source-link-only)
 - [Clear-license redistributable examples](#clear-license-redistributable-examples)
 - [Full catalog](docs/catalog.md) · [Contribute](CONTRIBUTING.md) · [Warnings](WARNING.md)

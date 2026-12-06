@@ -6,6 +6,7 @@
 - Nailong source URL prefers `susuxiuxi/2126541847132880917` while keeping the heat post; two orange cats media origin is `poorpela/2124676619461931160`. Cat-squad views recorded as 467,234 (creativematt), not the unverified 5.84M.
 - Hosted Commons CC0 `67_Meme_Performance_(6-7,_6_7).gif` after live `{{Cc-zero}}` check; compressed 360×640 / 3.01 MB → 270×480 / 939 KB. Recorded hash in `data/public-media-rights.json`.
 - Added original hero `docs/images/hero-trending-gifs.webp` (1600×640 WebP) and prompt provenance (`Codex CLI 0.162.1`, `gpt-6.1-sol`, 2026-12-07). Wired through `tools/render_readme.py`.
+- Added bilingual copyright / collection notice to five README locales, MEDIA_RIGHTS.md, and `tools/fetch_media.py` (gitignored `_local_media/`; never promotes source_link_only to hosted). Asanagi row stays source_link_only; five Commons hosted files unchanged.
 - Dropped `x-oluwayeml-upright-alley-rats-sticker` from include tables: X API `media_key` 13_2120394184460775424, type=video, duration_ms=11033. Recorded in `data/excluded.json` with reason “11-second video, not a GIF”. Judith seed row left unchanged. Catalog now 82 include=true (5 hosted, 77 source_link_only).
 - Next: push to the existing PR branch; do not merge.
 

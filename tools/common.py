@@ -64,6 +64,8 @@ FORBIDDEN_BINARY_NEEDLES = (
 
 MEDIA_SUFFIXES = {".gif", ".mp4", ".webm", ".mov", ".webp", ".png", ".jpg", ".jpeg"}
 IDENTITY_MEDIA_PREFIXES = ("docs/images/",)
+LOCAL_MEDIA_PREFIXES = ("_local_media/",)
+SKIP_MEDIA_PREFIXES = IDENTITY_MEDIA_PREFIXES + LOCAL_MEDIA_PREFIXES
 
 
 def load_json(path: Path) -> dict:

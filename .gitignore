@@ -4,3 +4,4 @@ __pycache__/
 .venv/
 .codex-local/
 _site/
+_local_media/

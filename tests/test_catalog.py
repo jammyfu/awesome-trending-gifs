@@ -126,6 +126,35 @@ class CatalogTests(unittest.TestCase):
         )
         self.assertEqual(cats["heat"]["views"], 8529055)
 
+    def test_copyright_notice_in_all_readmes(self) -> None:
+        from render_readme import outputs
+
+        needles = {
+            "README.md": "Copyright and collection notice",
+            "README.zh-CN.md": "版权与收录声明",
+            "README.zh-TW.md": "著作權與收錄聲明",
+            "README.ja.md": "著作権と収録についての告知",
+            "README.ko.md": "저작권 및 수록 고지",
+        }
+        for name, heading in needles.items():
+            text = outputs()[name]
+            self.assertIn(heading, text, name)
+            self.assertIn("source_link_only", text)
+        en = outputs()["README.md"]
+        self.assertIn("third-party GIFs and clips remains with the original authors", en)
+        self.assertIn("A disclaimer is not a license", en)
+        zh = outputs()["README.zh-CN.md"]
+        self.assertIn("第三方 GIF / 剪辑的**版权**仍属于原作者", zh)
+        self.assertIn("免责声明不是许可", zh)
+
+    def test_asanagi_stays_source_link_only_and_hosted_count(self) -> None:
+        by_id = {e["id"]: e for e in catalog_entries()}
+        asanagi = by_id["commons-asanagi-sonnano-kankei-ne"]
+        self.assertEqual(asanagi["media_storage"], "source_link_only")
+        self.assertFalse(asanagi.get("hosted_path"))
+        hosted = [e for e in catalog_entries() if e["media_storage"] == "hosted"]
+        self.assertEqual(len(hosted), 5)
+
 
 if __name__ == "__main__":
     unittest.main()

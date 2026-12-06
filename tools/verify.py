@@ -12,8 +12,8 @@ from common import (
     FORBIDDEN_BINARY_NEEDLES,
     HOMEPAGE_WEIGHTS,
     HOSTABLE_STATUSES,
-    IDENTITY_MEDIA_PREFIXES,
     LICENSE_STATUSES,
+    SKIP_MEDIA_PREFIXES,
     MEDIA_SUFFIXES,
     NEVER_HOST_IDS,
     REQUIRED_ENTRY_FIELDS,
@@ -65,6 +65,7 @@ REQUIRED = [
     "tools/check_readme.py",
     "tools/render_readme.py",
     "tools/check_links.py",
+    "tools/fetch_media.py",
     "tools/LICENSE",
     ".github/workflows/ci.yml",
 ]
@@ -179,7 +180,7 @@ def validate_catalog() -> list[str]:
         rel = path.relative_to(ROOT).as_posix().lower()
         if path.suffix.lower() in MEDIA_SUFFIXES:
             catalog_rel = path.relative_to(ROOT).as_posix()
-            if catalog_rel.startswith(IDENTITY_MEDIA_PREFIXES):
+            if catalog_rel.startswith(SKIP_MEDIA_PREFIXES):
                 continue
             if catalog_rel not in rights_by_path:
                 errors.append(f"unlisted media file: {catalog_rel}")

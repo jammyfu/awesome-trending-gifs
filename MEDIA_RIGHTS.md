@@ -60,6 +60,19 @@ Live Wikimedia Commons file pages were fetched on 2026-12-06 before hosting:
 
 License texts retained: [CC0-1.0](docs/licenses/CC0-1.0.txt), [CC-BY-SA-4.0](docs/licenses/CC-BY-SA-4.0.txt).
 
+## Copyright / collection notice
+
+- Copyright in third-party GIFs and clips remains with the original authors, uploaders, and rights holders.
+- This repository is a **public information catalog**: titles, source links, dated heat notes, and license status. The directory text is [CC0-1.0](LICENSE); that **does not** cover third-party media.
+- Unlicensed / unknown / restrictive media stay `source_link_only` and are **not** stored in this repo. A disclaimer is not a license and does not authorize redistribution.
+- Only media with a **verified clear redistribution license** may be hosted under `assets/` and shown as files in the tables, with credit and the license link (`data/public-media-rights.json`).
+
+中文：第三方 GIF／剪辑的版权仍属于原作者、上传者和权利人。本仓是公开信息目录（标题、出处、热度备注、许可状态）。目录文本为 CC0，**不**覆盖第三方媒体。未授权／不明／限制性媒体只留出处，不把成片写入本仓。免责声明不是许可，也不构成再分发授权。只有核实过、允许再分发的清楚许可才可托管在 `assets/` 并在表中展示文件。
+
+## Maintainer-local fetch (`tools/fetch_media.py`)
+
+Maintainers may run `python3 tools/fetch_media.py` (see the module docstring) to copy **reachable direct media** into gitignored `_local_media/`. That cache is not a license, must not be committed, and must not be used to promote `source_link_only` rows to `hosted`. The tool refuses Giphy / Tenor / Weibo packs, X status pages, and the hard denylist (including Asanagi「そんなの関係ねぇ」). `--refresh-hosted` re-downloads already-hosted clear-license Commons files into the local cache; `--overwrite-hosted` is required before it may replace `assets/` bytes.
+
 ## Collection does not loosen this policy
 
 See [playbooks/timed-collection-prompt.md](playbooks/timed-collection-prompt.md).
