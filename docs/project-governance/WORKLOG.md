@@ -8,3 +8,8 @@
 - Imported 10 `include=true` inventory rows. Clustered Jensen Huang hearing posts (AirdropAlchemis first).
 - Verification: `python3 tools/verify.py` (recorded after the render pass in this same revision).
 - Next: open PR to `main`, do not merge.
+
+## 2026-12-06 (review follow-up)
+
+- Escape `|` in generated table cells so Commons `{{self|cc-by-sa-4.0}}` notes stay in one column.
+- Catalog files under `docs/` now use `../` for repo-root assets, README, LICENSE, and MEDIA_RIGHTS; language nav stays in-directory (`catalog*.md`).

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 import unittest
 from pathlib import Path
 
@@ -50,6 +51,33 @@ class CatalogTests(unittest.TestCase):
         blob = json.dumps(load_entries())
         self.assertNotIn("gpt-image-gifs", blob)
         self.assertNotIn("ailingqu", blob.lower())
+
+    def test_table_pipes_are_escaped(self) -> None:
+        from render_readme import outputs
+
+        found = False
+        for name, text in outputs().items():
+            if not name.endswith(".md"):
+                continue
+            for line in text.splitlines():
+                if "cc-by-sa-4.0" in line and line.startswith("|"):
+                    found = True
+                    self.assertIn(r"{{self\|cc-by-sa-4.0}}", line, name)
+                    unescaped = len(re.findall(r"(?<!\\)\|", line))
+                    self.assertEqual(unescaped, 5, name)
+        self.assertTrue(found)
+
+    def test_catalog_links_are_relative_to_docs(self) -> None:
+        from render_readme import outputs
+
+        catalog = outputs()["docs/catalog.md"]
+        self.assertIn("../assets/gifs/right-click-and-save-as-guy.gif", catalog)
+        self.assertNotIn('src="assets/gifs/', catalog)
+        self.assertIn("../README.md", catalog)
+        self.assertIn("../LICENSE", catalog)
+        self.assertIn("../MEDIA_RIGHTS.md", catalog)
+        self.assertIn("[简体中文](catalog.zh-CN.md)", catalog)
+        self.assertNotIn("](README.md)", catalog)
 
 
 if __name__ == "__main__":

@@ -8,6 +8,7 @@ Usage:
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -29,15 +30,53 @@ README_STEM = {
     "ko": "README.ko.md",
 }
 
+CATALOG_STEM = {
+    "en": "catalog.md",
+    "zh": "catalog.zh-CN.md",
+    "zh-TW": "catalog.zh-TW.md",
+    "ja": "catalog.ja.md",
+    "ko": "catalog.ko.md",
+}
 
-def language_nav(current: str) -> str:
+
+def language_nav(current: str, *, catalog: bool = False) -> str:
     parts = []
-    for code, label, filename, _catalog in LANGS:
+    for code, label, readme, catalog_path in LANGS:
+        target = CATALOG_STEM[code] if catalog else readme
         if code == current:
             parts.append(f"**{label}**")
         else:
-            parts.append(f"[{label}]({filename})")
+            parts.append(f"[{label}]({target})")
     return " · ".join(parts)
+
+
+def repo_href(path: str, from_docs: bool) -> str:
+    if path.startswith(("http://", "https://", "#", "mailto:", "/")):
+        return path
+    if from_docs and not path.startswith("../"):
+        return f"../{path}"
+    return path
+
+
+def relocate_markup(text: str, from_docs: bool) -> str:
+    """Rewrite root-relative Markdown links and img src for files under docs/."""
+    if not from_docs:
+        return text
+
+    def md_link(match: re.Match[str]) -> str:
+        return f"]({repo_href(match.group(1), True)})"
+
+    def img_src(match: re.Match[str]) -> str:
+        return f"{match.group(1)}{repo_href(match.group(2), True)}{match.group(3)}"
+
+    text = re.sub(r"\]\(([^)]+)\)", md_link, text)
+    text = re.sub(r'(src=["\'])([^"\']+)(["\'])', img_src, text)
+    return text
+
+
+def escape_cell(text: str) -> str:
+    """Keep literal pipes from splitting Markdown table cells (even inside backticks)."""
+    return text.replace("|", r"\|")
 
 
 def fmt_num(value) -> str | None:
@@ -69,7 +108,7 @@ def heat_cell(entry: dict, ui: dict) -> str:
     return "<br>".join(bits) + tail + note
 
 
-def preview_cell(entry: dict, loc_entry: dict, ui: dict) -> str:
+def preview_cell(entry: dict, loc_entry: dict, ui: dict, from_docs: bool = False) -> str:
     title = loc_entry["title"]
     source = entry["source_url"]
     weight = entry.get("homepage_weight") or "normal"
@@ -77,7 +116,7 @@ def preview_cell(entry: dict, loc_entry: dict, ui: dict) -> str:
         width = 48 if weight == "deemphasized" else 160
         alt = title.replace("|", " ").replace("\n", " ")
         img = (
-            f'<img src="{entry["hosted_path"]}" alt="{alt}" width="{width}">'
+            f'<img src="{repo_href(entry["hosted_path"], from_docs)}" alt="{alt}" width="{width}">'
         )
         credit = loc_entry.get("credit") or entry.get("author") or ""
         return (
@@ -116,7 +155,14 @@ def family_note(entry: dict, data: dict, ui: dict) -> str:
     return ""
 
 
-def table_for(entries: list[dict], data: dict, loc: dict, ui: dict, include_deemphasized: bool) -> str:
+def table_for(
+    entries: list[dict],
+    data: dict,
+    loc: dict,
+    ui: dict,
+    include_deemphasized: bool,
+    from_docs: bool = False,
+) -> tuple[str, list[dict]]:
     rows = ["| " + " | ".join(ui["cols"]) + " |", "| " + " | ".join("---" for _ in ui["cols"]) + " |"]
     shown = []
     for entry in entries:
@@ -124,19 +170,14 @@ def table_for(entries: list[dict], data: dict, loc: dict, ui: dict, include_deem
             continue
         shown.append(entry)
         loc_entry = loc["entries"][entry["id"]]
-        preview = preview_cell(entry, loc_entry, ui) + family_note(entry, data, ui)
-        rows.append(
-            "| "
-            + " | ".join(
-                [
-                    preview,
-                    f"[{ui['open_source']}]({entry['source_url']})",
-                    heat_cell(entry, ui),
-                    license_cell(entry, loc_entry, ui),
-                ]
-            )
-            + " |"
-        )
+        preview = preview_cell(entry, loc_entry, ui, from_docs=from_docs) + family_note(entry, data, ui)
+        cells = [
+            preview,
+            f"[{ui['open_source']}]({entry['source_url']})",
+            heat_cell(entry, ui),
+            license_cell(entry, loc_entry, ui),
+        ]
+        rows.append("| " + " | ".join(escape_cell(cell) for cell in cells) + " |")
     return "\n".join(rows), shown
 
 
@@ -152,13 +193,13 @@ def render_readme(lang: str) -> str:
     entries = catalog_entries(data)
     heat = section_entries(entries, "current-heat")
     examples = section_entries(entries, "redistributable-examples")
-    heat_table, _ = table_for(heat, data, loc, ui, include_deemphasized=True)
-    example_main, _ = table_for(examples, data, loc, ui, include_deemphasized=False)
-    example_tiny, tiny = table_for(examples, data, loc, ui, include_deemphasized=True)
+    heat_table, _ = table_for(heat, data, loc, ui, include_deemphasized=True, from_docs=False)
+    example_main, _ = table_for(examples, data, loc, ui, include_deemphasized=False, from_docs=False)
+    example_tiny, tiny = table_for(examples, data, loc, ui, include_deemphasized=True, from_docs=False)
     tiny_only = [e for e in tiny if e.get("homepage_weight") == "deemphasized"]
     tiny_block = ""
     if tiny_only:
-        tiny_table, _ = table_for(tiny_only, data, loc, ui, include_deemphasized=True)
+        tiny_table, _ = table_for(tiny_only, data, loc, ui, include_deemphasized=True, from_docs=False)
         tiny_block = "\n\n" + ui["deemphasized_h"] + "\n\n" + ui["deemphasized_note"] + "\n\n" + tiny_table
 
     lines = [
@@ -218,17 +259,21 @@ def render_catalog(lang: str) -> str:
     loc = load_locale(lang)
     ui = loc["ui"]
     entries = catalog_entries(data)
-    heat_table, _ = table_for(section_entries(entries, "current-heat"), data, loc, ui, True)
-    example_table, _ = table_for(section_entries(entries, "redistributable-examples"), data, loc, ui, True)
+    heat_table, _ = table_for(
+        section_entries(entries, "current-heat"), data, loc, ui, True, from_docs=True
+    )
+    example_table, _ = table_for(
+        section_entries(entries, "redistributable-examples"), data, loc, ui, True, from_docs=True
+    )
     return "\n".join(
         [
             ui["catalog_title"],
             "",
-            language_nav(lang),
+            language_nav(lang, catalog=True),
             "",
             ui["catalog_intro"],
             "",
-            f"[{ui['back_readme']}]({README_STEM[lang]})",
+            f"[{ui['back_readme']}]({repo_href(README_STEM[lang], True)})",
             "",
             ui["heat_h"],
             "",
@@ -240,7 +285,7 @@ def render_catalog(lang: str) -> str:
             "",
             ui["license_h"],
             "",
-            ui["license_body"],
+            relocate_markup(ui["license_body"], True),
             "",
         ]
     )
