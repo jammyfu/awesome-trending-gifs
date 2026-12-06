@@ -15,8 +15,8 @@ from common import NEVER_HOST_IDS, catalog_entries, load_entries, load_rights  #
 
 
 class CatalogTests(unittest.TestCase):
-    def test_ten_included_rows(self) -> None:
-        self.assertEqual(len(catalog_entries()), 10)
+    def test_included_row_count(self) -> None:
+        self.assertEqual(len(catalog_entries()), 83)
 
     def test_denylist_is_source_link_only(self) -> None:
         by_id = {e["id"]: e for e in catalog_entries()}
@@ -45,7 +45,8 @@ class CatalogTests(unittest.TestCase):
         hosted = {e["hosted_path"] for e in catalog_entries() if e["media_storage"] == "hosted"}
         rights = {a["path"] for a in load_rights()["assets"]}
         self.assertEqual(hosted, rights)
-        self.assertEqual(len(hosted), 4)
+        self.assertEqual(len(hosted), 5)
+        self.assertIn("assets/gifs/67-meme-performance.gif", hosted)
 
     def test_no_showcases_mix_in(self) -> None:
         blob = json.dumps(load_entries())
@@ -78,6 +79,42 @@ class CatalogTests(unittest.TestCase):
         self.assertIn("../MEDIA_RIGHTS.md", catalog)
         self.assertIn("[简体中文](catalog.zh-CN.md)", catalog)
         self.assertNotIn("](README.md)", catalog)
+
+    def test_hero_is_wired_in_all_readmes(self) -> None:
+        from render_readme import outputs
+
+        hero = "docs/images/hero-trending-gifs.webp"
+        for name, text in outputs().items():
+            if name.startswith("README") and name.endswith(".md"):
+                self.assertIn(hero, text, name)
+                self.assertIn('<img src="docs/images/hero-trending-gifs.webp"', text)
+        self.assertNotIn(hero, outputs()["docs/catalog.md"])
+
+    def test_cat_squad_heat_is_verified_not_lane_rumour(self) -> None:
+        by_id = {e["id"]: e for e in catalog_entries()}
+        heat = by_id["web-cat-squad-wizard-friends-gif"]["heat"]
+        self.assertEqual(heat["views"], 467234)
+        self.assertNotIn("5840000", str(heat.get("views")))
+        self.assertIn("creativematt/2124795292654407845", heat["source"])
+
+    def test_media_origin_preferred_for_nailong_and_orange_cats(self) -> None:
+        by_id = {e["id"]: e for e in catalog_entries()}
+        nailong = by_id["x-stxvxn-nailong-headpat"]
+        self.assertEqual(
+            nailong["source_url"],
+            "https://x.com/stxvxn_8381/status/2126807138202698073",
+        )
+        self.assertEqual(
+            nailong.get("media_origin_url"),
+            "https://x.com/susuxiuxi/status/2126541847132880917",
+        )
+        self.assertEqual(nailong["heat"]["views"], 4561058)
+        cats = by_id["web-two-orange-cats-whatsapp-gif"]
+        self.assertEqual(
+            cats["source_url"],
+            "https://x.com/poorpela/status/2124676619461931160",
+        )
+        self.assertEqual(cats["heat"]["views"], 8529055)
 
 
 if __name__ == "__main__":

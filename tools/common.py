@@ -63,6 +63,7 @@ FORBIDDEN_BINARY_NEEDLES = (
 )
 
 MEDIA_SUFFIXES = {".gif", ".mp4", ".webm", ".mov", ".webp", ".png", ".jpg", ".jpeg"}
+IDENTITY_MEDIA_PREFIXES = ("docs/images/",)
 
 
 def load_json(path: Path) -> dict:
@@ -79,6 +80,10 @@ def load_rights() -> dict:
 
 def load_locale(lang: str) -> dict:
     return load_json(ROOT / "data" / "locales" / f"{lang}.json")
+
+
+def load_prompts() -> dict:
+    return load_json(ROOT / "data" / "image-prompts.json")
 
 
 def catalog_entries(data: dict | None = None) -> list[dict]:

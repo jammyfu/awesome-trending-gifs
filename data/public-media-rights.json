@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-06",
+  "reviewed_at": "2026-12-07",
   "policy": "Default deny. Host only when license_status=clear and redistribution is allowed. Record exact path, SHA-256, license, and source. Not a legal determination of all underlying rights.",
   "assets": [
     {
@@ -49,6 +49,18 @@
       "evidence_url": "https://commons.wikimedia.org/wiki/File:Animated_asd_laugh_icon_4.gif",
       "reviewed_at": "2026-12-06",
       "changes": "Unmodified GIF bytes from Wikimedia Commons (22×23, 308 bytes)."
+    },
+    {
+      "id": "commons-67-meme-performance",
+      "path": "assets/gifs/67-meme-performance.gif",
+      "sha256": "d781c5f47f4506ee4b3624cb5fb1a8167a6b69ba8b0341efe04a392e18d9de64",
+      "credit": "Kpubkalanami (upload conversion: JPlot)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:67_Meme_Performance_(6-7,_6_7).gif",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:67_Meme_Performance_(6-7,_6_7).gif",
+      "reviewed_at": "2026-12-07",
+      "changes": "Live Commons file page 2026-12-07: {{Cc-zero}} / CC0 1.0 Universal Public Domain Dedication. Original upload 360×640, 3.01 MB, 47 frames, ~3.1 s, SHA-1 795101b9226889e728199bbb3cf9c0e8a3900e24. Catalog copy compressed with gifsicle -O3 --lossy=80 --colors 64 --scale 0.75 to 270×480 / 47 frames / 939 KB for size. Source of truth remains the Commons file page."
     }
   ]
 }

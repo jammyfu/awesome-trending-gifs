@@ -1,5 +1,19 @@
 # DECISIONS.md
 
+## 2026-12-07
+
+### Expansion stays on PR #1
+
+- New rows land on `cursor/init-trending-gifs-catalog-bcd2`. Do not open a second PR. Do not merge.
+
+### Preferred media origin vs heat post
+
+- When the heat post has no attachment (奶龙) or is a sticker-spread post (two orange cats), `source_url` is the media origin; heat numbers stay on the verified heat post.
+
+### Cat-squad heat
+
+- Use the independently verified 467,234 views on `creativematt/2124795292654407845`. Do not copy the unverified 5.84M from a same-scene spreader post.
+
 ## 2026-12-06
 
 ### Public catalog, not a private archive

@@ -46,7 +46,7 @@ Wikimedia Commons file [That_has_nothing_to_do_with_it_2025-06-26.gif](https://c
 
 See the row notes in `data/entries.json`.
 
-## Hosted files in this revision (re-verified 2026-12-06)
+## Hosted files in this revision (re-verified 2026-12-06; 67-meme added 2026-12-07)
 
 Live Wikimedia Commons file pages were fetched on 2026-12-06 before hosting:
 
@@ -56,6 +56,7 @@ Live Wikimedia Commons file pages were fetched on 2026-12-06 before hosting:
 | `assets/gifs/open-access-meme.gif` | [Open_access_meme.gif](https://commons.wikimedia.org/wiki/File:Open_access_meme.gif) | **CC0-1.0** | Georg Reimer; minor improvements Thomas Shafee. Keep attribution. Template, not this week’s viral heat. |
 | `assets/gifs/animated-asd-laugh-icon-4.gif` | [Animated_asd_laugh_icon_4.gif](https://commons.wikimedia.org/wiki/File:Animated_asd_laugh_icon_4.gif) | **CC0-1.0** (`{{self\|cc-zero}}`) | Pierpao; 22×23 two-frame icon. May be hosted but **de-emphasized** on the homepage (not a featured trending GIF). |
 | `assets/gifs/animated-awesome-face-smiley.gif` | [Animated_Awesome_Face_smiley.gif](https://commons.wikimedia.org/wiki/File:Animated_Awesome_Face_smiley.gif) | **CC-BY-SA-4.0** (`{{self\|cc-by-sa-4.0}}` on `action=raw`) | Oneillge2029 after East718 / 718smiley. Host **only** with attribution and share-alike notice. Not CC0; not the directory’s CC0. |
+| `assets/gifs/67-meme-performance.gif` | [67_Meme_Performance_(6-7,_6_7).gif](https://commons.wikimedia.org/wiki/File:67_Meme_Performance_(6-7,_6_7).gif) | **CC0-1.0** (`{{Cc-zero}}` on `action=raw`, 2026-12-07) | Author Kpubkalanami; upload conversion JPlot. Original 360×640 / 3.01 MB; catalog copy compressed to 270×480 / 939 KB. Keep Commons file page as the source. 2026 67-meme gesture clip, listed with redistributable examples (not an X ranking). |
 
 License texts retained: [CC0-1.0](docs/licenses/CC0-1.0.txt), [CC-BY-SA-4.0](docs/licenses/CC-BY-SA-4.0.txt).
 

@@ -43,9 +43,10 @@
     }
   },
   "hero": {
-    "status": "pending_generation",
-    "path": null,
-    "brief": "docs/readme-hero-brief.md"
+    "status": "ready",
+    "path": "docs/images/hero-trending-gifs.webp",
+    "brief": "docs/readme-hero-brief.md",
+    "prompts": "docs/image-prompts.md"
   },
-  "note": "Structural scaffolding is not translation or publication completion. Hero is blocked until git-project-harness can generate a project-specific image. Do not invent screenshots."
+  "note": "Structural scaffolding is not translation or publication completion. Hero is original catalog identity art (Codex CLI 0.162.1 / gpt-6.1-sol, 2026-12-07); not a third-party GIF or viral-meme copy."
 }

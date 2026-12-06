@@ -12,7 +12,7 @@ import re
 import sys
 from pathlib import Path
 
-from common import ROOT, catalog_entries, load_entries, load_locale
+from common import ROOT, catalog_entries, load_entries, load_locale, load_prompts
 
 LANGS = (
     ("en", "English", "README.md", "docs/catalog.md"),
@@ -124,9 +124,13 @@ def preview_cell(entry: dict, loc_entry: dict, ui: dict, from_docs: bool = False
             f"<sub>{credit}</sub><br>"
             f"<sub>[{ui['source_page']}]({source})</sub>"
         )
+    extra = ""
+    if entry.get("media_type") in {"short_video", "video"}:
+        extra = f"<br><sub>{ui['short_video']}</sub>"
     return (
         f"**[{title}]({source})**<br>"
         f"<sub>{ui['source_link_only']}</sub>"
+        f"{extra}"
     )
 
 
@@ -202,14 +206,19 @@ def render_readme(lang: str) -> str:
         tiny_table, _ = table_for(tiny_only, data, loc, ui, include_deemphasized=True, from_docs=False)
         tiny_block = "\n\n" + ui["deemphasized_h"] + "\n\n" + ui["deemphasized_note"] + "\n\n" + tiny_table
 
+    hero_path = (data.get("hero") or {}).get("path") or "docs/images/hero-trending-gifs.webp"
     lines = [
         ui["title"],
         "",
         language_nav(lang),
         "",
+        f'<img src="{hero_path}" alt="{ui["hero_alt"]}" width="1200">',
+        "",
         ui["pitch"],
         "",
-        ui["badge_line"],
+        ui["hero_caption"],
+        "",
+        ui["badge_line"].format(n=len(entries)),
         "",
         ui["split_notice"],
         "",
@@ -339,12 +348,44 @@ def render_llms() -> str:
     return "\n".join(lines)
 
 
+def render_prompts() -> str:
+    p = load_prompts()
+    lines = [
+        "# Image prompts / 配图说明",
+        "",
+        "The hero in `docs/images/` is original catalog identity art for this list. Third-party GIF/video previews are not stored here except clear-license files recorded in `data/public-media-rights.json`. Display is not a redistribution license.",
+        "",
+        "`docs/images/` 里的头图是本目录原创标识。第三方 GIF/视频预览默认不入库；只有 `public-media-rights.json` 记录过的明确许可文件才会出现在 `assets/`。展示不等于再分发许可。",
+        "",
+        f"- Tool / 工具: {p['tool']}",
+        *([f"- Codex CLI: `{p['codex_version']}`"] if p.get("codex_version") else []),
+        *([f"- Model / 模型: {p['model']}"] if p.get("model") else []),
+        f"- Date / 日期: {p['date']}",
+        f"- Style / 风格: {p['style']}",
+        "",
+        "Constraints / 约束:",
+        "",
+    ]
+    for c in p.get("constraints") or []:
+        lines.append(f"- {c}")
+    lines += [
+        "",
+        "| File | Prompt |",
+        "| --- | --- |",
+    ]
+    for f, prompt in p["images"].items():
+        lines.append(f"| `{f}` | {prompt} |")
+    lines.append("")
+    return "\n".join(lines)
+
+
 def outputs() -> dict[str, str]:
     files = {}
     for lang, _label, readme, catalog in LANGS:
         files[readme] = render_readme(lang)
         files[catalog] = render_catalog(lang)
     files["llms.txt"] = render_llms()
+    files["docs/image-prompts.md"] = render_prompts()
     return files
 
 

@@ -12,6 +12,7 @@ from common import (
     FORBIDDEN_BINARY_NEEDLES,
     HOMEPAGE_WEIGHTS,
     HOSTABLE_STATUSES,
+    IDENTITY_MEDIA_PREFIXES,
     LICENSE_STATUSES,
     MEDIA_SUFFIXES,
     NEVER_HOST_IDS,
@@ -57,6 +58,9 @@ REQUIRED = [
     "data/locales/zh-TW.json",
     "data/locales/ja.json",
     "data/locales/ko.json",
+    "data/image-prompts.json",
+    "docs/image-prompts.md",
+    "docs/images/hero-trending-gifs.webp",
     "tools/check_readme.py",
     "tools/render_readme.py",
     "tools/check_links.py",
@@ -64,7 +68,7 @@ REQUIRED = [
     ".github/workflows/ci.yml",
 ]
 
-EXPECTED_INCLUDE_COUNT = 10
+EXPECTED_INCLUDE_COUNT = 83
 
 
 def sha256_file(path: Path) -> str:
@@ -174,6 +178,8 @@ def validate_catalog() -> list[str]:
         rel = path.relative_to(ROOT).as_posix().lower()
         if path.suffix.lower() in MEDIA_SUFFIXES:
             catalog_rel = path.relative_to(ROOT).as_posix()
+            if catalog_rel.startswith(IDENTITY_MEDIA_PREFIXES):
+                continue
             if catalog_rel not in rights_by_path:
                 errors.append(f"unlisted media file: {catalog_rel}")
             for needle in FORBIDDEN_BINARY_NEEDLES:

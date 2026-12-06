@@ -6,7 +6,7 @@
 
 ## 当前阶段
 
-Phase 1: Foundations（骨架 + 首批 10 条 + MEDIA_RIGHTS）
+Phase 2: Daily collection loop（首轮 73 条加量已进入 PR #1，不合 main）
 
 ## 阶段路线
 
@@ -28,13 +28,13 @@ Phase 1: Foundations（骨架 + 首批 10 条 + MEDIA_RIGHTS）
 
 ## 当前阶段重点
 
-- 公开仓骨架与分层许可
-- 导入 10 条并正确托管 / 只留出处
-- CI 绿、PR 开向 main
+- 合格新条目进入现有 PR，不合 main
+- 默认只留出处；新 hosted 必须有 `public-media-rights.json`
+- 头图与提示词出处保持可核
 
 ## 当前阶段的完成定义
 
-- PR 对 main 打开且不合入
+- PR #1 仍对 main 打开且不合入
 - `python3 tools/verify.py` 通过
 - 仓库保持 public
 

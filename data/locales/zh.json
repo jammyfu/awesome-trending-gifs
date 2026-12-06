@@ -2,14 +2,14 @@
   "ui": {
     "title": "# Awesome Trending GIFs",
     "pitch": "精选热门 / 反应类 GIF：带出处链接、热度备注和清楚的再分发规则。目录文本为 CC0；第三方媒体保留各自许可。",
-    "badge_line": "公开目录 · 10 条 · 五语 · 默认 **只留出处**。",
+    "badge_line": "公开目录 · {n} 条 · 五语 · 默认 **只留出处**。",
     "split_notice": "> 目录文本为 [CC0-1.0](LICENSE)。托管或外链的 GIF 仍是**它们自己的**许可。见 [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)。热门 X 帖不等于再分发授权。",
     "contents_h": "## 目录",
     "contents_body": "- [当前热度（只留出处）](#当前热度只留出处)\n- [许可清楚的可再分发样板](#许可清楚的可再分发样板)\n- [完整目录](docs/catalog.zh-CN.md) · [贡献](CONTRIBUTING.md) · [警告](WARNING.zh-CN.md)\n\n手机上可横向滑动表格。",
     "heat_h": "## 当前热度，只留出处",
-    "heat_note": "这些是 **本窗口** 高传播反应剪辑（2026-12-06，北京时间核实）。成片 **不在** 本仓。热度是链接帖的带日期快照，不是全球排名。两条黄仁勋听证 GIF 同属一个作品簇，热度更高的帖排前。",
+    "heat_note": "这些是 **本窗口** 高传播反应剪辑（核实至 2026-12-07，北京时间）。本栏成片 **不在** 本仓。热度是链接帖或引用页的带日期快照，不是全球排名。两条黄仁勋听证 GIF 同属一个作品簇，热度更高的帖排前。源不是 GIF 文件的短视频会单独标注。",
     "examples_h": "## 许可清楚的可再分发样板",
-    "examples_note": "Wikimedia Commons 上现场可核、允许再分发的文件。它们是 **托管路径样板**，不是本周 X 热点。不要写成正在爆红。",
+    "examples_note": "Wikimedia Commons 上现场可核、允许再分发的文件。它们是 **托管路径样板**，不是本周 X 排行——唯一例外是 2026 年「六七」手势 GIF：现场文件页为 CC0，故可托管。不要把更早的 Commons 样板写成正在爆红。",
     "deemphasized_h": "### 极小图标（不是精选热门 GIF）",
     "deemphasized_note": "只用于许可链路校验。22×23 像素；不要当病毒式反应 GIF 展示。",
     "cols": [
@@ -33,14 +33,17 @@
     "features_h": "## 特性",
     "features_body": "- 热门 / 反应条目靠前，带核实日热度与出处\n- 「当前热度」与 Commons 可再分发样板分开\n- 默认只留出处；托管必须写入 `public-media-rights.json`\n- 五语目录由同一份 JSON 生成",
     "docs_h": "## 文档",
-    "docs_body": "- [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md) — 托管门槛与禁下清单\n- [PROJECT_BRIEF.md](PROJECT_BRIEF.md) — 项目定位\n- [CURRENT_PLAN.md](CURRENT_PLAN.md) — 唯一当前执行入口\n- [playbooks/timed-collection-prompt.md](playbooks/timed-collection-prompt.md) — 每日收集，不合 main\n- [GEO.md](GEO.md) — About / topics 记录\n- [llms.txt](llms.txt) — 机器可读导航",
+    "docs_body": "- [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md) — 托管门槛与禁下清单\n- [PROJECT_BRIEF.md](PROJECT_BRIEF.md) — 项目定位\n- [CURRENT_PLAN.md](CURRENT_PLAN.md) — 唯一当前执行入口\n- [playbooks/timed-collection-prompt.md](playbooks/timed-collection-prompt.md) — 每日收集，不合 main\n- [GEO.md](GEO.md) — About / topics 记录\n- [llms.txt](llms.txt) — 机器可读导航\n- [docs/image-prompts.md](docs/image-prompts.md) — README 头图提示词出处",
     "contributing_h": "## 贡献",
     "contributing_body": "见 [CONTRIBUTING.md](CONTRIBUTING.md)。执行入口是 `CURRENT_PLAN.md`。README 只做访客首屏，长流程放 `docs/`。",
     "license_h": "## 许可证",
     "license_body": "目录文本、结构与生成表为 [CC0-1.0](LICENSE)。**不覆盖**第三方 GIF。`tools/` 下 Python 工具为 [MIT](tools/LICENSE)。详见 [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)。",
     "catalog_title": "# Awesome Trending GIFs — 完整目录",
     "catalog_intro": "由 `data/entries.json` 生成的完整表。许可分层与首页相同。",
-    "back_readme": "返回概览"
+    "back_readme": "返回概览",
+    "hero_alt": "Awesome Trending GIFs 原创目录形象插画",
+    "hero_caption": "原创目录形象图。不是第三方 GIF、病毒梗复制品，也不是再分发成片。",
+    "short_video": "短视频（不是 GIF 文件）— 只留出处"
   },
   "entries": {
     "x-judith-orange-flipflop-cat": {
@@ -92,6 +95,371 @@
       "title": "Animated asd laugh icon 4",
       "credit": "Pierpao · CC0-1.0 · 22×23 像素",
       "license_note": "2026-12-06 复核 CC0-1.0。仅作极小图标托管，不是精选热门 GIF。"
+    },
+    "kym-regular-dude-ttg-gif": {
+      "title": "Regular Dude（Teen Titans Go! Cyborg 竖拇指）反应 GIF",
+      "credit": "Cartoon Network / Teen Titans Go! 画面（权利方）",
+      "license_note": "版权 / 新闻 / 体育 / 影视画面。restrictive。只留出处，禁止托管。"
+    },
+    "x-miensha00-boxing-orange-cat": {
+      "title": "橘色猫后腿站立街头挥拳（复制GIF贴纸潮）",
+      "credit": "@miensha00",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "col-2123873384736104957": {
+      "title": "Lil Uzi / 鲍勃头卡通猫开枪短视频（坏消息回怼反应）",
+      "credit": "传播帖 @cutebutpsychoi；GIF 作者据其澄清为 @numanuk",
+      "license_note": "许可未声明。只留出处，禁止托管成片。 标注为短视频（约 5 秒），不是 GIF 文件。"
+    },
+    "web-sophie-cunningham-pointing": {
+      "title": "Sophie Cunningham 持续指人反应（WNBA）",
+      "credit": "画面主体 Sophie Cunningham；病毒剪辑传播 @JerryWatkins22 等",
+      "license_note": "版权 / 新闻 / 体育 / 影视画面。restrictive。只留出处，禁止托管。"
+    },
+    "x-astrnt11-new-year-account-reaction": {
+      "title": "短片反应：每年看新账号进场的推特人反应",
+      "credit": "@_astrnt11",
+      "license_note": "许可未声明。只留出处，禁止托管成片。 平台类型为 video 短循环，不是 animated_gif。"
+    },
+    "x-ayosshinobi-sleepy-office-monkey": {
+      "title": "困倦西装猴喝咖啡（life lately）",
+      "credit": "@AyoShinobi",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-accekid-cousins-hello-gif": {
+      "title": "表弟见我不打招呼直接扑上来",
+      "credit": "@accekid",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-catincrisis-broke-wallet-cat": {
+      "title": "斑纹猫伸空钱包要钱（要钱猫）",
+      "credit": "@catincrisis__",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "kym-nick-wilde-scuba-dance-gif": {
+      "title": "Nick Wilde Scuba Dance（Zootopia 狐尼克潜水舞）反应 GIF",
+      "credit": "AI 生成衍生 / 角色属 Disney；另有 @Khyle_stufff 手绘重制",
+      "license_note": "版权 / 新闻 / 体育 / 影视画面。restrictive。只留出处，禁止托管。"
+    },
+    "x-hardestgifs-bread-cat": {
+      "title": "面粉撒面包猫（Bread Cat）",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "web-shocked-katie-britt": {
+      "title": "Shocked Katie Britt 听证会呆脸反应 GIF",
+      "credit": "参议员 Katie Britt 听证会画面；传播 @thepondering_ 等",
+      "license_note": "版权 / 新闻 / 体育 / 影视画面。restrictive。只留出处，禁止托管。"
+    },
+    "x-gavinthefirst-smug-tabby": {
+      "title": "得意斑纹猫摊爪眯眼（silly text 反应）",
+      "credit": "@gavinthefirst_",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "web-higuruma-stressed-out": {
+      "title": "Higuruma 压力破防捂脸（咒术回战）反应 GIF",
+      "credit": "动画《Jujutsu Kaisen》S3E8 画面；传播多账号",
+      "license_note": "版权 / 新闻 / 体育 / 影视画面。restrictive。只留出处，禁止托管。"
+    },
+    "web-two-orange-cats-whatsapp-gif": {
+      "title": "两只橘猫贴贴/侧目 WhatsApp GIF",
+      "credit": "媒体源 @poorpela；热度帖 @iAl3eez",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-oluwayeml-upright-alley-rats-sticker": {
+      "title": "巷子双鼠站立（WhatsApp 贴纸教程帖）",
+      "credit": "@oluwayeml",
+      "license_note": "许可未声明。只留出处，禁止托管成片。 平台类型为 video 短循环，不是 animated_gif。"
+    },
+    "web-thesis-monkey-gif": {
+      "title": "戴耳机写论文猴狂写 GIF",
+      "credit": "@studsyun（传播帖；原作者未核）",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-strongerpotions-ai-kitten-joint": {
+      "title": "橘猫幼崽旁巨型点燃卷烟（AI 荒诞）",
+      "credit": "@strongerpotions",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-heavensyuri-happycat": {
+      "title": "HappyCat 极小表情循环（中国艺术系列）",
+      "credit": "@HeavensYuri",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "web-dancing-rats-gif": {
+      "title": "三只老鼠储藏室扭打/跳舞 GIF",
+      "credit": "原帖 @Zla_thyno 已 404；现存高互动传播 @Pelumii100x",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-stxvxn-nailong-headpat": {
+      "title": "奶龙靠墙被摸头吐舌（this gif ???）",
+      "credit": "媒体源 @susuxiuxi；热度帖 @stxvxn_8381",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "kym-tony-stark-head-turn-gif": {
+      "title": "Tony Stark Head Turn / Iron Man Looking 反应 GIF",
+      "credit": "Marvel / Avengers: Endgame 画面（权利方）",
+      "license_note": "版权 / 新闻 / 体育 / 影视画面。restrictive。只留出处，禁止托管。"
+    },
+    "x-liamalpha-emo-monkey-gif": {
+      "title": "币圈/emo 反应猴 GIF（听说你们都在找）",
+      "credit": "@liamAlpha_cn",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "web-messi-nod": {
+      "title": "梅西点头「Okay」报复感反应 GIF",
+      "credit": "Lionel Messi 比赛画面；IG funnyhoodvidz 等",
+      "license_note": "版权 / 新闻 / 体育 / 影视画面。restrictive。只留出处，禁止托管。"
+    },
+    "web-jester-liking-more-gif": {
+      "title": "弄臣对女王卖力跳舞（单相思）GIF",
+      "credit": "Animation Factory 旧素材（KYM）；本波传播 @2real_melo",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "web-shocked-cooking-monkey": {
+      "title": "炒菜猴被热锅吓到捂脸 GIF",
+      "credit": "@MILLY17h（传播帖；原作者未核）",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-147m-212150807": {
+      "title": "Hardest GIFs 高热条目（147万浏览）",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "kym-tornado-squirrel-gif": {
+      "title": "Tornado Squirrel / Superman 龙卷风松鼠挥手告别反应 GIF",
+      "credit": "多源二创（Man of Steel 场景 + 松鼠编辑；电影画面版权属权利方）",
+      "license_note": "版权 / 新闻 / 体育 / 影视画面。restrictive。只留出处，禁止托管。"
+    },
+    "commons-67-meme-performance": {
+      "title": "67 Meme Performance（六七手势表演）GIF",
+      "credit": "Kpubkalanami（上传转换：JPlot）· CC0-1.0 · Wikimedia Commons",
+      "license_note": "2026-12-07 Commons 文件页为 CC0-1.0。保留作者、Commons 链与 CC0 声明。仓内为压缩目录副本，源仍是 Commons 文件页。"
+    },
+    "x-gabbana-towel-cat": {
+      "title": "浴巾直立猫翻衣柜失望脸",
+      "credit": "@GabbanaSZNN",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "col-2123111987014185382": {
+      "title": "Andrew Garfield《Artificial》反应 GIF（Sam Altman 造型）",
+      "credit": "@zoerosebryant",
+      "license_note": "版权 / 新闻 / 体育 / 影视画面。restrictive。只留出处，禁止托管。"
+    },
+    "web-harmattan-bath-dog": {
+      "title": "Harmattan 避澡狗端盆后退 GIF",
+      "credit": "@olajiire101（传播帖；原作者未核）",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "web-cat-squad-wizard-friends-gif": {
+      "title": "猫小队（巫师猫等）并排走路 GIF",
+      "credit": "@creativematt（较早）；高热 @sbzomer",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-444k-212160531": {
+      "title": "Hardest GIFs 反应动图 #1",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-422k-212648122": {
+      "title": "Hardest GIFs 反应动图 #2",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-383k-212242992": {
+      "title": "Hardest GIFs 反应动图 #3",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "web-dear-lord-stork-300k": {
+      "title": "鹳展开翅膀祷告：$300k no go bad GIF",
+      "credit": "@Blessing_Olivi（传播帖；原作者未核）",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "kym-zendaya-laughing-gif": {
+      "title": "Zendaya Laughing（Never Say Never 红毯笑）反应 GIF/短视频",
+      "credit": "红毯新闻/宣传画面（Zendaya 公众人物）",
+      "license_note": "版权 / 新闻 / 体育 / 影视画面。restrictive。只留出处，禁止托管。"
+    },
+    "x-hardestgifs-202k-212277863": {
+      "title": "Hardest GIFs 反应动图 #4",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-200k-212311805": {
+      "title": "Hardest GIFs 反应动图 #5",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "kym-ishoweyes-gif": {
+      "title": "IShowEyes（IShowSpeed 大眼睛）反应 GIF",
+      "credit": "衍生自 Sambucha 缩略图 / IShowSpeed 形象（版权不明，平台流传）",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-zlathyno-funny-gif-212768857": {
+      "title": "Zla_thyno「最搞笑之一」反应 GIF",
+      "credit": "@Zla_thyno",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "col-2129491029799649637": {
+      "title": "贪吃万能表情 GIF（一只白猫）",
+      "credit": "@jzewn",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-104k-212164231": {
+      "title": "Hardest GIFs 反应动图 #6",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-98k-212111460": {
+      "title": "Hardest GIFs 反应动图 #7",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-89k-212238842": {
+      "title": "Hardest GIFs 反应动图 #8",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-78k-212304849": {
+      "title": "Hardest GIFs 反应动图 #9",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "col-2124797965550403943": {
+      "title": "Martin Cortis 干呕/WTF 反应 GIF",
+      "credit": "@mis0quinn",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-realvanmiz-clumsy-intentional": {
+      "title": "笨拙却想认真时的反应 GIF",
+      "credit": "@realvanmiz",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-66k-212273114": {
+      "title": "Hardest GIFs 反应动图 #10",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-58k-212134619": {
+      "title": "Hardest GIFs 反应动图 #11",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-57k-212392644": {
+      "title": "Hardest GIFs 反应动图 #12",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-catincrisis-54k-212750090": {
+      "title": "catincrisis 近期反应猫 GIF",
+      "credit": "@catincrisis__",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-48k-212225132": {
+      "title": "Hardest GIFs 反应动图 #13",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-44k-212375549": {
+      "title": "Hardest GIFs 反应动图 #14",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-realvanmiz-one-sided-relationship": {
+      "title": "单恋体感反应 GIF",
+      "credit": "@realvanmiz",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-39k-212203917": {
+      "title": "Hardest GIFs 反应动图 #15",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-realvanmiz-who-to-blame": {
+      "title": "这锅谁背反应 GIF",
+      "credit": "@realvanmiz",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-36k-212386544": {
+      "title": "Hardest GIFs 反应动图 #16",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-31k-212175128": {
+      "title": "Hardest GIFs 反应动图 #17",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-30k-212156117": {
+      "title": "Hardest GIFs 反应动图 #18",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-29k-212194558": {
+      "title": "Hardest GIFs 反应动图 #19",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-26k-212087777": {
+      "title": "Hardest GIFs 反应动图 #20",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-24k-212074872": {
+      "title": "Hardest GIFs 反应动图 #21",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-24k-212220588": {
+      "title": "Hardest GIFs 反应动图 #22",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-catincrisis-24k-212799656": {
+      "title": "catincrisis 另一反应猫 GIF",
+      "credit": "@catincrisis__",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-23k-212121049": {
+      "title": "Hardest GIFs 反应动图 #23",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "kym-sabrina-carpenter-zaghrouta-reaction": {
+      "title": "Sabrina Carpenter Yodeling / Zaghrouta 困惑反应（图像/GIF 模板）",
+      "credit": "Coachella 2026 演出画面（Sabrina Carpenter）",
+      "license_note": "版权 / 新闻 / 体育 / 影视画面。restrictive。只留出处，禁止托管。"
+    },
+    "kym-andy-closing-laptop-gif": {
+      "title": "Andy Closing Laptop（玩具总动员3 安迪合上笔记本）反应 GIF",
+      "credit": "Toy Story 3 / Disney·Pixar 画面",
+      "license_note": "版权 / 新闻 / 体育 / 影视画面。restrictive。只留出处，禁止托管。"
+    },
+    "x-hardestgifs-21k-212651356": {
+      "title": "Hardest GIFs 反应动图 #24",
+      "credit": "@hardestgifs",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-gabbana-best-couple-gif": {
+      "title": "最佳情侣反应 GIF",
+      "credit": "@GabbanaSZNN",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-youhua-gif-pack4": {
+      "title": "四联反应 GIF 套装（中文说明帖）",
+      "credit": "@you_hua49977",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "kym-boruto-crying-gif": {
+      "title": "Boruto Crying（博人哭脸）反应 GIF",
+      "credit": "Boruto: Naruto Next Generations ep.246（动画版权方）",
+      "license_note": "版权 / 新闻 / 体育 / 影视画面。restrictive。只留出处，禁止托管。"
+    },
+    "web-emma-stone-bugonia-smile": {
+      "title": "Emma Stone《Bugonia》皱眉转笑反应 GIF",
+      "credit": "影片 Bugonia 画面；Tenor/社交传播",
+      "license_note": "版权 / 新闻 / 体育 / 影视画面。restrictive。只留出处，禁止托管。"
     }
   }
 }

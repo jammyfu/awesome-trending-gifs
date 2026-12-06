@@ -14,3 +14,4 @@
 
 - 定时收集 playbook 可执行；合格内容以 PR 进入，不合 main
 - 新增 hosted 文件均有 `public-media-rights.json` 证据
+- 2026-12-07 加量：73 条新收录（1 hosted + 72 source_link_only），目录合计 83；头图已接入；仍不合 main

@@ -2,14 +2,14 @@
   "ui": {
     "title": "# Awesome Trending GIFs",
     "pitch": "유행/리액션 GIF를 출처 링크, 시점 있는 화제성, 재배포 규칙과 함께 정리합니다. 디렉터리 텍스트는 CC0이며, 제3자 미디어는 각 라이선스를 유지합니다.",
-    "badge_line": "공개 카탈로그 · 10항목 · 5개 언어 · 기본값은 **출처 링크만**.",
+    "badge_line": "공개 카탈로그 · {n}항목 · 5개 언어 · 기본값은 **출처 링크만**.",
     "split_notice": "> 목록 텍스트는 [CC0-1.0](LICENSE)입니다. 호스팅되거나 링크된 GIF는 **각 작품의 라이선스**입니다. [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)를 보세요. 바이럴 X 게시물은 재배포 허가가 아닙니다.",
     "contents_h": "## 목차",
     "contents_body": "- [현재 화제성 (출처 링크만)](#현재-화제성-출처-링크만)\n- [재배포 가능한 라이선스 명확 예시](#재배포-가능한-라이선스-명확-예시)\n- [전체 카탈로그](docs/catalog.ko.md) · [기여](CONTRIBUTING.md) · [경고](WARNING.md)\n\n휴대폰에서는 표를 옆으로 미세요.",
     "heat_h": "## 현재 화제성, 출처 링크만",
-    "heat_note": "이번 **시간창**의 고순환 리액션입니다 (확인일 2026-12-06, 베이징 시간). 파일 본문은 저장소에 없습니다. 화제성은 링크된 게시물의 날짜 스냅샷이며 세계 순위가 아닙니다. Jensen Huang 청문회 GIF 두 행은 한 작품 가족이며 화제성이 높은 게시물을 앞에 둡니다.",
+    "heat_note": "이번 **시간창**의 고순환 리액션입니다 (확인은 2026-12-07, 베이징 시간까지). 이 칸의 파일 본문은 저장소에 없습니다. 화제성은 링크된 게시물 또는 인용 페이지의 날짜 스냅샷이며 세계 순위가 아닙니다. Jensen Huang 청문회 GIF 두 행은 한 작품 가족이며 화제성이 높은 게시물을 앞에 둡니다. GIF 파일이 아닌 짧은 영상은 따로 표시합니다.",
     "examples_h": "## 재배포 가능한 라이선스 명확 예시",
-    "examples_note": "Wikimedia Commons에서 재배포 라이선스를 현장에서 확인한 파일입니다. **호스팅 경로 템플릿**이며 이번 주 바이럴 게시물이 아닙니다.",
+    "examples_note": "Wikimedia Commons에서 재배포 라이선스를 현장에서 확인한 파일입니다. **호스팅 경로 템플릿**이며 이번 주 X 순위가 아닙니다. 예외는 2026년 67 손동작 GIF로, Commons 페이지가 CC0이어서 호스팅합니다. 더 오래된 Commons 예시를 지금 유행 중이라고 쓰지 마세요.",
     "deemphasized_h": "### 아주 작은 아이콘 (대표 트렌딩 GIF 아님)",
     "deemphasized_note": "라이선스 파이프라인 검증용입니다. 22×23 px. 바이럴 리액션으로 내세우지 마세요.",
     "cols": [
@@ -33,14 +33,17 @@
     "features_h": "## 기능",
     "features_body": "- 유행/리액션을 앞에, 확인일 화제성과 출처와 함께\n- “현재 화제성”과 Commons 재배포 예시를 분리\n- 기본값은 출처 링크만. 호스팅에는 `public-media-rights.json`이 필요\n- 5개 언어 카탈로그는 하나의 JSON에서 생성",
     "docs_h": "## 문서",
-    "docs_body": "- [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md) — 호스팅 기준과 금지 목록\n- [PROJECT_BRIEF.md](PROJECT_BRIEF.md) — 이 저장소의 이유\n- [CURRENT_PLAN.md](CURRENT_PLAN.md) — 유일한 현재 실행 입구\n- [playbooks/timed-collection-prompt.md](playbooks/timed-collection-prompt.md) — 매일 수집, main에 병합하지 않음\n- [GEO.md](GEO.md) — About / topics 기록\n- [llms.txt](llms.txt) — 기계 가독 지도",
+    "docs_body": "- [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md) — 호스팅 기준과 금지 목록\n- [PROJECT_BRIEF.md](PROJECT_BRIEF.md) — 이 저장소의 이유\n- [CURRENT_PLAN.md](CURRENT_PLAN.md) — 유일한 현재 실행 입구\n- [playbooks/timed-collection-prompt.md](playbooks/timed-collection-prompt.md) — 매일 수집, main에 병합하지 않음\n- [GEO.md](GEO.md) — About / topics 기록\n- [llms.txt](llms.txt) — 기계 가독 지도\n- [docs/image-prompts.md](docs/image-prompts.md) — README 히어로 프롬프트 출처",
     "contributing_h": "## 기여",
     "contributing_body": "[CONTRIBUTING.md](CONTRIBUTING.md)를 보세요. 실행 입구는 `CURRENT_PLAN.md`입니다. README는 방문객 첫 화면이고, 긴 절차는 `docs/`입니다.",
     "license_h": "## 라이선스",
     "license_body": "카탈로그 텍스트·구조·생성 표는 [CC0-1.0](LICENSE)입니다. 제3자 GIF는 포함되지 않습니다. `tools/`의 Python 도구는 [MIT](tools/LICENSE)입니다. [MEDIA_RIGHTS.md](MEDIA_RIGHTS.md)를 보세요.",
     "catalog_title": "# Awesome Trending GIFs — 카탈로그",
     "catalog_intro": "`data/entries.json`에서 생성된 전체 표입니다. 라이선스 이층 구조는 README와 같습니다.",
-    "back_readme": "개요로 돌아가기"
+    "back_readme": "개요로 돌아가기",
+    "hero_alt": "Awesome Trending GIFs 원본 카탈로그 아이덴티티 일러스트",
+    "hero_caption": "원본 카탈로그 아이덴티티 아트. 제3자 GIF, 바이럴 밈 복제, 재배포 클립이 아닙니다.",
+    "short_video": "짧은 영상 (GIF 파일 아님) — 출처 링크만"
   },
   "entries": {
     "x-judith-orange-flipflop-cat": {
@@ -92,6 +95,371 @@
       "title": "Animated asd laugh icon 4",
       "credit": "Pierpao · CC0-1.0 · 22×23 px",
       "license_note": "2026-12-06 CC0-1.0 재확인. 아주 작은 아이콘으로만 호스팅. 대표 트렌딩 GIF 아님."
+    },
+    "kym-regular-dude-ttg-gif": {
+      "title": "Regular Dude (Teen Titans Go! Cyborg 엄지척) 리액션 GIF",
+      "credit": "Cartoon Network / Teen Titans Go! 画面（权利方）",
+      "license_note": "저작권/뉴스/스포츠/스튜디오 화면. restrictive. 출처 링크만. 호스팅 금지."
+    },
+    "x-miensha00-boxing-orange-cat": {
+      "title": "뒷다리로 서서 펀치하는 주황 고양이 (복사 GIF 스티커)",
+      "credit": "@miensha00",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "col-2123873384736104957": {
+      "title": "Lil Uzi / 단발 만화 고양이가 총 쏘는 짧은 영상 (나쁜 소식 맞받아치기, 약 5초)",
+      "credit": "확산 @cutebutpsychoi; GIF 작성자는 본인 해명상 @numanuk",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지. 짧은 영상(약 5초)으로 표시. GIF 파일 아님."
+    },
+    "web-sophie-cunningham-pointing": {
+      "title": "Sophie Cunningham 가리키기 리액션 (WNBA)",
+      "credit": "画面主体 Sophie Cunningham；病毒剪辑传播 @JerryWatkins22 等",
+      "license_note": "저작권/뉴스/스포츠/스튜디오 화면. restrictive. 출처 링크만. 호스팅 금지."
+    },
+    "x-astrnt11-new-year-account-reaction": {
+      "title": "매년 새 계정이 들어오는 걸 보는 짧은 리액션 (약 2.2초)",
+      "credit": "@_astrnt11",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지. 플랫폼 유형은 video 짧은 루프. animated_gif 아님."
+    },
+    "x-ayosshinobi-sleepy-office-monkey": {
+      "title": "졸린 양복 원숭이가 커피를 마심 (life lately)",
+      "credit": "@AyoShinobi",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-accekid-cousins-hello-gif": {
+      "title": "사촌이 인사 없이 바로 달려드는 GIF",
+      "credit": "@accekid",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-catincrisis-broke-wallet-cat": {
+      "title": "빈 지갑을 내미는 줄무늬 고양이 (돈 달라는 고양이)",
+      "credit": "@catincrisis__",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "kym-nick-wilde-scuba-dance-gif": {
+      "title": "Nick Wilde Scuba Dance (주토피아) 리액션 GIF",
+      "credit": "AI 生成衍生 / 角色属 Disney；另有 @Khyle_stufff 手绘重制",
+      "license_note": "저작권/뉴스/스포츠/스튜디오 화면. restrictive. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-bread-cat": {
+      "title": "Bread Cat (빵에 밀가루를 뿌리는 고양이)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "web-shocked-katie-britt": {
+      "title": "Shocked Katie Britt 청문회 멍한 얼굴 리액션 GIF",
+      "credit": "参议员 Katie Britt 听证会画面；传播 @thepondering_ 等",
+      "license_note": "저작권/뉴스/스포츠/스튜디오 화면. restrictive. 출처 링크만. 호스팅 금지."
+    },
+    "x-gavinthefirst-smug-tabby": {
+      "title": "得意한 줄무늬 고양이 (발 내밀고 반눈)",
+      "credit": "@gavinthefirst_",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "web-higuruma-stressed-out": {
+      "title": "히구루마 스트레스 얼굴 (주술회전) 리액션 GIF",
+      "credit": "动画《Jujutsu Kaisen》S3E8 画面；传播多账号",
+      "license_note": "저작권/뉴스/스포츠/스튜디오 화면. restrictive. 출처 링크만. 호스팅 금지."
+    },
+    "web-two-orange-cats-whatsapp-gif": {
+      "title": "주황 고양이 두 마리가 붙고 흘겨보는 WhatsApp GIF",
+      "credit": "미디어 원본 @poorpela; 화제성 게시 @iAl3eez",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-oluwayeml-upright-alley-rats-sticker": {
+      "title": "골목에서 일어선 쥐 두 마리 (WhatsApp 스티커 튜토리얼, 약 11초 영상)",
+      "credit": "@oluwayeml",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지. 플랫폼 유형은 video 짧은 루프. animated_gif 아님."
+    },
+    "web-thesis-monkey-gif": {
+      "title": "헤드폰 끼고 논문 미친 듯이 쓰는 원숭이 GIF",
+      "credit": "@studsyun（传播帖；原作者未核）",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-strongerpotions-ai-kitten-joint": {
+      "title": "주황 새끼고양이 옆의 거대한 불이 붙은 조인트 (AI)",
+      "credit": "@strongerpotions",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-heavensyuri-happycat": {
+      "title": "HappyCat 아주 작은 표정 루프",
+      "credit": "@HeavensYuri",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "web-dancing-rats-gif": {
+      "title": "창고에서 세 마리가 뒤엉켜 추는 쥐 GIF",
+      "credit": "原帖 @Zla_thyno 已 404；现存高互动传播 @Pelumii100x",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-stxvxn-nailong-headpat": {
+      "title": "나이롱/奶龍이 벽에 기대 머리 쓰다듬김 (this gif ???)",
+      "credit": "미디어 원본 @susuxiuxi; 화제성 게시 @stxvxn_8381",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "kym-tony-stark-head-turn-gif": {
+      "title": "Tony Stark Head Turn / Iron Man Looking 리액션 GIF",
+      "credit": "Marvel / Avengers: Endgame 画面（权利方）",
+      "license_note": "저작권/뉴스/스포츠/스튜디오 화면. restrictive. 출처 링크만. 호스팅 금지."
+    },
+    "x-liamalpha-emo-monkey-gif": {
+      "title": "코인/emo 리액션 원숭이 GIF (이 GIF 찾는다며)",
+      "credit": "@liamAlpha_cn",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "web-messi-nod": {
+      "title": "메시 “Okay” 복수 느낌 끄덕임 리액션 GIF",
+      "credit": "Lionel Messi 比赛画面；IG funnyhoodvidz 等",
+      "license_note": "저작권/뉴스/스포츠/스튜디오 화면. restrictive. 출처 링크만. 호스팅 금지."
+    },
+    "web-jester-liking-more-gif": {
+      "title": "광대가 심심한 여왕에게 춤추는 (짝사랑) GIF",
+      "credit": "Animation Factory 旧素材（KYM）；本波传播 @2real_melo",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "web-shocked-cooking-monkey": {
+      "title": "뜨거운 웍에 깜짝 놀라는 요리 원숭이 GIF",
+      "credit": "@MILLY17h（传播帖；原作者未核）",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-147m-212150807": {
+      "title": "Hardest GIFs 고화제 클립 (147만 조회, 캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "kym-tornado-squirrel-gif": {
+      "title": "Tornado Squirrel / 슈퍼맨 토네이도 다람쥐 작별 인사 GIF",
+      "credit": "多源二创（Man of Steel 场景 + 松鼠编辑；电影画面版权属权利方）",
+      "license_note": "저작권/뉴스/스포츠/스튜디오 화면. restrictive. 출처 링크만. 호스팅 금지."
+    },
+    "commons-67-meme-performance": {
+      "title": "67 Meme Performance (식스세븐 손동작) GIF",
+      "credit": "Kpubkalanami (업로드 변환: JPlot) · CC0-1.0 · Wikimedia Commons",
+      "license_note": "2026-12-07 Commons 파일 페이지는 CC0-1.0. 저자+Commons 링크+CC0 고지 유지. 저장소에는 압축 사본, 출처는 Commons 페이지."
+    },
+    "x-gabbana-towel-cat": {
+      "title": "수건 고양이가 옷장을 열고 실망하는 얼굴",
+      "credit": "@GabbanaSZNN",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "col-2123111987014185382": {
+      "title": "Andrew Garfield Artificial 리액션 GIF (Sam Altman 스타일)",
+      "credit": "@zoerosebryant",
+      "license_note": "저작권/뉴스/스포츠/스튜디오 화면. restrictive. 출처 링크만. 호스팅 금지."
+    },
+    "web-harmattan-bath-dog": {
+      "title": "하마탄 목욕 피하는 개가 대야 들고 뒷걸음 GIF",
+      "credit": "@olajiire101（传播帖；原作者未核）",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "web-cat-squad-wizard-friends-gif": {
+      "title": "고양이 분대 (마법사 고양이 등) 나란히 걷기 GIF",
+      "credit": "@creativematt（较早）；高热 @sbzomer",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-444k-212160531": {
+      "title": "Hardest GIFs 리액션 GIF #1 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-422k-212648122": {
+      "title": "Hardest GIFs 리액션 GIF #2 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-383k-212242992": {
+      "title": "Hardest GIFs 리액션 GIF #3 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "web-dear-lord-stork-300k": {
+      "title": "날개 펴고 기도하는 황새: $300k no go bad GIF",
+      "credit": "@Blessing_Olivi（传播帖；原作者未核）",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "kym-zendaya-laughing-gif": {
+      "title": "Zendaya Laughing (Never Say Never 레드카펫) 리액션 GIF/짧은 클립",
+      "credit": "红毯新闻/宣传画面（Zendaya 公众人物）",
+      "license_note": "저작권/뉴스/스포츠/스튜디오 화면. restrictive. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-202k-212277863": {
+      "title": "Hardest GIFs 리액션 GIF #4 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-200k-212311805": {
+      "title": "Hardest GIFs 리액션 GIF #5 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "kym-ishoweyes-gif": {
+      "title": "IShowEyes (IShowSpeed 왕눈) 리액션 GIF",
+      "credit": "衍生自 Sambucha 缩略图 / IShowSpeed 形象（版权不明，平台流传）",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-zlathyno-funny-gif-212768857": {
+      "title": "Zla_thyno “제일 웃긴 축” 리액션 GIF",
+      "credit": "@Zla_thyno",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "col-2129491029799649637": {
+      "title": "배고픈 흰 고양이 만능 리액션 GIF",
+      "credit": "@jzewn",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-104k-212164231": {
+      "title": "Hardest GIFs 리액션 GIF #6 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-98k-212111460": {
+      "title": "Hardest GIFs 리액션 GIF #7 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-89k-212238842": {
+      "title": "Hardest GIFs 리액션 GIF #8 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-78k-212304849": {
+      "title": "Hardest GIFs 리액션 GIF #9 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "col-2124797965550403943": {
+      "title": "Martin Cortis 구역질/WTF 리액션 GIF",
+      "credit": "@mis0quinn",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-realvanmiz-clumsy-intentional": {
+      "title": "덤벙대는 사람이 진지해지려 할 때 GIF",
+      "credit": "@realvanmiz",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-66k-212273114": {
+      "title": "Hardest GIFs 리액션 GIF #10 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-58k-212134619": {
+      "title": "Hardest GIFs 리액션 GIF #11 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-57k-212392644": {
+      "title": "Hardest GIFs 리액션 GIF #12 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-catincrisis-54k-212750090": {
+      "title": "catincrisis 최근 리액션 고양이 GIF (지갑 고양이와 별개)",
+      "credit": "@catincrisis__",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-48k-212225132": {
+      "title": "Hardest GIFs 리액션 GIF #13 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-44k-212375549": {
+      "title": "Hardest GIFs 리액션 GIF #14 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-realvanmiz-one-sided-relationship": {
+      "title": "외사랑 관계에 있는 기분 리액션 GIF",
+      "credit": "@realvanmiz",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-39k-212203917": {
+      "title": "Hardest GIFs 리액션 GIF #15 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-realvanmiz-who-to-blame": {
+      "title": "이건 누구 탓? 리액션 GIF",
+      "credit": "@realvanmiz",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-36k-212386544": {
+      "title": "Hardest GIFs 리액션 GIF #16 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-31k-212175128": {
+      "title": "Hardest GIFs 리액션 GIF #17 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-30k-212156117": {
+      "title": "Hardest GIFs 리액션 GIF #18 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-29k-212194558": {
+      "title": "Hardest GIFs 리액션 GIF #19 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-26k-212087777": {
+      "title": "Hardest GIFs 리액션 GIF #20 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-24k-212074872": {
+      "title": "Hardest GIFs 리액션 GIF #21 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-24k-212220588": {
+      "title": "Hardest GIFs 리액션 GIF #22 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-catincrisis-24k-212799656": {
+      "title": "catincrisis 다른 미디어 키 리액션 고양이 GIF",
+      "credit": "@catincrisis__",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-23k-212121049": {
+      "title": "Hardest GIFs 리액션 GIF #23 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "kym-sabrina-carpenter-zaghrouta-reaction": {
+      "title": "Sabrina Carpenter 요들/자그루타 당황 리액션",
+      "credit": "Coachella 2026 演出画面（Sabrina Carpenter）",
+      "license_note": "저작권/뉴스/스포츠/스튜디오 화면. restrictive. 출처 링크만. 호스팅 금지."
+    },
+    "kym-andy-closing-laptop-gif": {
+      "title": "Andy Closing Laptop (토이 스토리 3) 리액션 GIF",
+      "credit": "Toy Story 3 / Disney·Pixar 画面",
+      "license_note": "저작권/뉴스/스포츠/스튜디오 화면. restrictive. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-21k-212651356": {
+      "title": "Hardest GIFs 리액션 GIF #24 (캡션 없음)",
+      "credit": "@hardestgifs",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-gabbana-best-couple-gif": {
+      "title": "최고의 커플 리액션 GIF",
+      "credit": "@GabbanaSZNN",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-youhua-gif-pack4": {
+      "title": "4연속 리액션 GIF 세트 (중국어 설명 게시)",
+      "credit": "@you_hua49977",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "kym-boruto-crying-gif": {
+      "title": "보루토 울음 리액션 GIF",
+      "credit": "Boruto: Naruto Next Generations ep.246（动画版权方）",
+      "license_note": "저작권/뉴스/스포츠/스튜디오 화면. restrictive. 출처 링크만. 호스팅 금지."
+    },
+    "web-emma-stone-bugonia-smile": {
+      "title": "Emma Stone Bugonia 찌푸림에서 웃음 리액션 GIF",
+      "credit": "影片 Bugonia 画面；Tenor/社交传播",
+      "license_note": "저작권/뉴스/스포츠/스튜디오 화면. restrictive. 출처 링크만. 호스팅 금지."
     }
   }
 }
