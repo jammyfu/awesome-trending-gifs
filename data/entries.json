@@ -408,6 +408,41 @@
       "media_key": "16_2122245863871336448"
     },
     {
+      "id": "x-shinypotato-tempura-cat",
+      "title": "「About to lose my Tempura」天妇罗橘猫反应 GIF",
+      "source_url": "https://x.com/shinypotato____/status/2128919370856624501",
+      "author": "传播帖 @shinypotato____；成片原始作者未确认（本人文案写 “my new favourite gif”）",
+      "media_type": "animated_gif",
+      "categories": [
+        "reaction",
+        "2026",
+        "cat",
+        "pun"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/shinypotato____/status/2128919370856624501",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 11473970,
+        "likes": 253747,
+        "bookmarks": 35228,
+        "reposts": 28058,
+        "quotes": 510,
+        "replies": 328,
+        "source": "X public_metrics shinypotato____/2128919370856624501",
+        "observed_at": "2026-12-07T11:32+08:00"
+      },
+      "identified_as": "2026-12 起流行的「要失去我的天妇罗 / lose my tempura」反应 GIF（炸虾形橘猫）",
+      "verified_at": "2026-12-07",
+      "notes": "X 类型 animated_gif（MP4 循环），640×640，约 2.9 秒 / 53 帧（ffprobe tweet_video）。短循环，不是 10 秒以上视频。许可不明，只留出处，禁止托管。文案写 “my new favourite gif”，不得写成 @shinypotato____ 原作已核实。热度只记本帖 public_metrics，不要把转载帖或 Tenor 等播放量并入。画面有英文标题 About to lose my Tempura。本条只记录反应 GIF，不把任何 meme coin / 代币宣传写进目录主张。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 115,
+      "homepage_weight": "normal",
+      "work_family": null
+    },
+    {
       "id": "web-shocked-katie-britt",
       "title": "Shocked Katie Britt 听证会呆脸反应 GIF",
       "source_url": "https://knowyourmeme.com/memes/shocked-katie-britt-katie-britt-face-meme",
@@ -1473,6 +1508,39 @@
       "include": true,
       "section": "current-heat",
       "sort": 420,
+      "homepage_weight": "normal",
+      "work_family": null
+    },
+    {
+      "id": "x-fyillit-long-hair-stare-reaction",
+      "title": "长发女子对镜发呆/对镜头反应 GIF",
+      "source_url": "https://x.com/fyillit/status/2129618872206512585",
+      "author": "传播帖 @fyillit；出镜者与原始拍摄者未核",
+      "media_type": "animated_gif",
+      "categories": [
+        "reaction",
+        "2026"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/fyillit/status/2129618872206512585",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 112496,
+        "likes": 14845,
+        "bookmarks": 1709,
+        "reposts": 1591,
+        "quotes": 21,
+        "replies": 34,
+        "source": "X public_metrics fyillit/2129618872206512585",
+        "observed_at": "2026-12-07T11:32+08:00"
+      },
+      "identified_as": "2026-12-06 在 X 起量的对镜头短循环反应 GIF（画面自带其他平台约 120.9 万赞水印，不得当作本帖热度）",
+      "verified_at": "2026-12-07",
+      "notes": "X 类型 animated_gif（MP4 循环），720×720，约 4.0 秒 / 40 帧（ffprobe）。短循环，不是 10 秒以上视频。许可不明，只留出处，禁止托管。出镜者为真实人物，姓名未核实，不要编造名字。帖文为 “new reaction gif just dropped”。热度只记本帖 public_metrics。画面自带其他平台约 120.9 万赞水印，不得当作本帖热度。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 425,
       "homepage_weight": "normal",
       "work_family": null
     },
