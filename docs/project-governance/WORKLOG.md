@@ -2,6 +2,7 @@
 
 ## 2026-12-07（北京时间）
 
+- Daily intake: added `x-shinypotato-tempura-cat` (11,473,970 views, sort 115) and `x-fyillit-long-hair-stare-reaction` (112,496 views, sort 425). Both `source_link_only` / license unknown; no files hosted. Catalog now 84 include=true (5 hosted, 79 source_link_only). Do not merge until a human asks.
 - Merged parent-verified 73 includes into `data/entries.json` on PR #1 (`cursor/init-trending-gifs-catalog-bcd2`). Did not re-add denylist / seed / already-catalog rows.
 - Nailong source URL prefers `susuxiuxi/2126541847132880917` while keeping the heat post; two orange cats media origin is `poorpela/2124676619461931160`. Cat-squad views recorded as 467,234 (creativematt), not the unverified 5.84M.
 - Hosted Commons CC0 `67_Meme_Performance_(6-7,_6_7).gif` after live `{{Cc-zero}}` check; compressed 360×640 / 3.01 MB → 270×480 / 939 KB. Recorded hash in `data/public-media-rights.json`.
