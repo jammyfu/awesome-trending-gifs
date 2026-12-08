@@ -16,7 +16,7 @@ from common import NEVER_HOST_IDS, catalog_entries, load_entries, load_rights  #
 
 class CatalogTests(unittest.TestCase):
     def test_included_row_count(self) -> None:
-        self.assertEqual(len(catalog_entries()), 84)
+        self.assertEqual(len(catalog_entries()), 85)
 
     def test_oluwayeml_11s_video_is_excluded(self) -> None:
         ids = {e["id"] for e in catalog_entries()}
