@@ -1,5 +1,9 @@
 # WORKLOG.md
 
+## 2026-12-09（北京时间）
+
+- Daily intake: added `x-naipowapepe-naiwa-middle-finger` (339,669 views, sort 354) and `x-handz18-christmas-yellow-chick-pack3` (318,826 views, whole-post heat for 3 GIFs, sort 356). Both `source_link_only` / license unknown; no files hosted. Catalog now 86 include=true (5 hosted, 81 source_link_only). Do not merge until a human asks.
+
 ## 2026-12-07（北京时间）
 
 - Daily intake: added `x-shinypotato-tempura-cat` (11,473,970 views, sort 115) and `x-fyillit-long-hair-stare-reaction` (112,496 views, sort 425). Both `source_link_only` / license unknown; no files hosted. Catalog now 84 include=true (5 hosted, 79 source_link_only). Do not merge until a human asks.
