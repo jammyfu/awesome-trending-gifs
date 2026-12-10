@@ -1512,6 +1512,41 @@
       "work_family": null
     },
     {
+      "id": "x-hardestgifs-meshbag-cat-213040535",
+      "title": "网袋套头虎斑猫反应 GIF（吊零食后网袋滑落）",
+      "source_url": "https://x.com/hardestgifs/status/2130405350763638903",
+      "author": "传播帖 @hardestgifs（账号无文案发图；原始作者未核）",
+      "media_type": "animated_gif",
+      "categories": [
+        "reaction",
+        "2026",
+        "cat"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/hardestgifs/status/2130405350763638903",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 113393,
+        "likes": 6586,
+        "bookmarks": 719,
+        "reposts": 587,
+        "quotes": 5,
+        "replies": 9,
+        "source": "X public_metrics hardestgifs/2130405350763638903",
+        "observed_at": "2026-12-10T11:32+08:00"
+      },
+      "identified_as": "金棕色胖虎斑猫坐在木地板上，白色网袋套住头/身；一只手在上方晃零食；猫眯眼后网袋滑落到罩住全身",
+      "verified_at": "2026-12-10",
+      "notes": "X 类型 animated_gif（MP4 循环），720×1280，约 3.2 秒 / 96 帧（ffprobe）。短循环，不是 10 秒以上视频。许可不明，只留出处，禁止托管。账号无文案发图；原始作者未核。热度只记本帖 public_metrics。posted 2026-12-08T20:53Z。媒体键 16_2130405264675446784。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 422,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "media_key": "16_2130405264675446784"
+    },
+    {
       "id": "x-fyillit-long-hair-stare-reaction",
       "title": "长发女子对镜发呆/对镜头反应 GIF",
       "source_url": "https://x.com/fyillit/status/2129618872206512585",
@@ -1680,6 +1715,42 @@
       "homepage_weight": "normal",
       "work_family": null,
       "media_key": "16_2122388365462958080"
+    },
+    {
+      "id": "x-ddjnb666-potato-character-pack4",
+      "title": "土豆角色四连短循环（竹匾坐姿 / 拿棒 / 包扎 / 爱心）",
+      "source_url": "https://x.com/ddj_nb666/status/2130578948488876505",
+      "author": "传播帖 @ddj_nb666（文案「最近很火的GIF，送给你了」；原始作者未核）",
+      "media_type": "video",
+      "categories": [
+        "reaction",
+        "2026",
+        "pack",
+        "chinese"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/ddj_nb666/status/2130578948488876505",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 82045,
+        "likes": 5802,
+        "bookmarks": 1114,
+        "reposts": 435,
+        "quotes": 23,
+        "replies": 15,
+        "source": "X public_metrics ddj_nb666/2130578948488876505（帖含 4 个短循环 video，热度整帖）",
+        "observed_at": "2026-12-10T11:32+08:00"
+      },
+      "identified_as": "一帖 4 个短循环：低面数 3D 土豆脸角色——(a) 笑着坐在圆形竹匾；(b) 生气拿大木棒；(c) 头缠绷带坐报纸上；(d) 开心/脸红挨着红心",
+      "verified_at": "2026-12-10",
+      "notes": "一帖 4 个短循环 video；整帖热度，不拆条（同 x-youhua-gif-pack4 口径）。平台类型为 video，不是 X animated_gif。4 × X video（MP4 短循环），各 360×360；X duration_ms 1920 / 2880 / 3840 / 1440（ffprobe 约 1.92 秒/24 帧、2.71 秒/27 帧、3.84 秒/24 帧、1.44 秒/24 帧）。都在 5 秒以内。许可未知；仅链出处，禁止托管。传播帖文案「最近很火的GIF，送给你了」，原始作者未核。posted 2026-12-09T08:23Z。媒体键 13_2130566993149673472、13_2130566993149673474、13_2130566993128611840、13_2130566993174831104。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 465,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "media_key": "13_2130566993149673472"
     },
     {
       "id": "x-hardestgifs-78k-212304849",

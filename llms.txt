@@ -6,7 +6,7 @@
 
 This is a catalog of internet reaction / meme GIFs. It is not an AI model-output gallery (`awesome-ai-model-showcases`) and not a game-asset pack list (`awesome-game-assets`). Default storage is source-link only. Hosted files exist only when the live license page allows redistribution and `data/public-media-rights.json` records path, hash, license and source.
 
-Current snapshot: 84 catalog entries (79 source_link_only, 5 hosted). License check date: 2026-12-07.
+Current snapshot: 86 catalog entries (81 source_link_only, 5 hosted). License check date: 2026-12-07.
 
 ## Language entry points
 

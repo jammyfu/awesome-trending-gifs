@@ -16,3 +16,4 @@
 - 新增 hosted 文件均有 `public-media-rights.json` 证据
 - 2026-12-07 加量后剔除 11 秒视频：`include=true` 合计 82（原 10 + 72 新收录；5 hosted + 77 source_link_only）；头图已接入；仍不合 main
 - 2026-12-07 日更 +2 条 `source_link_only`（天妇罗橘猫、长发对镜头反应 GIF）：`include=true` 合计 84（5 hosted + 79 source_link_only）；未托管成片；开 PR 不合 main
+- 2026-12-10 日更 +2 条 `source_link_only`（网袋虎斑猫、土豆角色四连短循环）：`include=true` 合计 86（5 hosted + 81 source_link_only）；未托管成片；开 PR 不合 main
