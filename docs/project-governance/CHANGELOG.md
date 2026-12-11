@@ -1,5 +1,9 @@
 # CHANGELOG.md
 
+## 2026-12-11
+
+- 日更收录 2 条只留出处：`x-tloffice-pink-drunk-maid-pack4`、`x-handz18-naiwa-reaction-pack5`；`include=true` 合计 86（5 hosted + 81 source_link_only）；未托管成片；未改开放中的 PR #4/#5/#6
+
 ## 2026-12-07
 
 - 日更收录 2 条只留出处：`x-shinypotato-tempura-cat`、`x-fyillit-long-hair-stare-reaction`；`include=true` 合计 84（5 hosted + 79 source_link_only）；未托管成片
