@@ -9,7 +9,7 @@
     "contents_h": "## 目录",
     "contents_body": "- [版权与收录声明](#版权与收录声明)\n- [当前热度（只留出处）](#当前热度只留出处)\n- [许可清楚的可再分发样板](#许可清楚的可再分发样板)\n- [完整目录](docs/catalog.zh-CN.md) · [贡献](CONTRIBUTING.md) · [警告](WARNING.zh-CN.md)\n\n手机上可横向滑动表格。",
     "heat_h": "## 当前热度，只留出处",
-    "heat_note": "这些是 **本窗口** 高传播反应剪辑（核实至 2026-12-07，北京时间）。本栏成片 **不在** 本仓。热度是链接帖或引用页的带日期快照，不是全球排名。两条黄仁勋听证 GIF 同属一个作品簇，热度更高的帖排前。源不是 GIF 文件的短视频会单独标注。",
+    "heat_note": "这些是 **本窗口** 高传播反应剪辑（核实至 2026-12-12，北京时间）。本栏成片 **不在** 本仓。热度是链接帖或引用页的带日期快照，不是全球排名。两条黄仁勋听证 GIF 同属一个作品簇，热度更高的帖排前。源不是 GIF 文件的短视频会单独标注。",
     "examples_h": "## 许可清楚的可再分发样板",
     "examples_note": "Wikimedia Commons 上现场可核、允许再分发的文件。它们是 **托管路径样板**，不是本周 X 排行——唯一例外是 2026 年「六七」手势 GIF：现场文件页为 CC0，故可托管。不要把更早的 Commons 样板写成正在爆红。",
     "deemphasized_h": "### 极小图标（不是精选热门 GIF）",
@@ -471,6 +471,16 @@
     "x-fyillit-long-hair-stare-reaction": {
       "title": "长发女子对镜发呆/对镜头反应 GIF",
       "credit": "传播帖 @fyillit；出镜者与原始拍摄者未核",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-favorite-notification-cats": {
+      "title": "双猫贴贴「YOU ARE MY FAVORITE NOTIFICATION」反应 GIF",
+      "credit": "传播帖 @hardestgifs；成片原始作者未确认（无文案帖）",
+      "license_note": "许可未声明。只留出处，禁止托管成片。"
+    },
+    "x-hardestgifs-kitten-paw-boxing-213107853": {
+      "title": "双手托举两只幼猫对拳反应 GIF",
+      "credit": "传播帖 @hardestgifs；成片原始作者未确认（无文案帖）",
       "license_note": "许可未声明。只留出处，禁止托管成片。"
     }
   }

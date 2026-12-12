@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-12-07",
+  "verified_on": "2026-12-12",
   "timezone_label": "北京时间",
   "repository": "jammyfu/awesome-trending-gifs",
   "seed_post": "https://x.com/Passenger0522/status/2129551075770548240",
@@ -1377,6 +1377,41 @@
       "media_key": "16_2122778440294178816"
     },
     {
+      "id": "x-hardestgifs-favorite-notification-cats",
+      "title": "双猫贴贴「YOU ARE MY FAVORITE NOTIFICATION」反应 GIF",
+      "source_url": "https://x.com/hardestgifs/status/2131440887440060625",
+      "author": "传播帖 @hardestgifs；成片原始作者未确认（无文案帖）",
+      "media_type": "animated_gif",
+      "categories": [
+        "reaction",
+        "cat",
+        "viral"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/hardestgifs/status/2131440887440060625",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 202523,
+        "likes": 13253,
+        "bookmarks": 2068,
+        "reposts": 881,
+        "quotes": 47,
+        "replies": 39,
+        "source": "X public_metrics hardestgifs/2131440887440060625",
+        "observed_at": "2026-12-12T11:35+08:00"
+      },
+      "identified_as": "两只闭眼贴贴的猫（深灰+浅褐）叠英文标题 YOU ARE MY FAVORITE NOTIFICATION；2026-12-11 hardestgifs 无文案传播帖",
+      "verified_at": "2026-12-12",
+      "notes": "X 类型 animated_gif（MP4 循环），800×534，约 3.43 秒 / 103 帧（ffprobe tweet_video/HZRmJjcaoAAlMCm.mp4）。短循环，不是 10 秒以上视频。许可不明，只留出处，禁止托管。无文案帖，不得写成 @hardestgifs 原作已核实。热度只记本帖 public_metrics（观测 2026-12-12T11:35+08:00），不要把相邻 hardestgifs 帖播放量并入。媒体键 16_2131440837972369408，与 main 及未合入 PR #4/#5/#6/#7 的媒体键均不同。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 385,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "media_key": "16_2131440837972369408"
+    },
+    {
       "id": "x-hardestgifs-200k-212311805",
       "title": "Hardest GIFs 反应动图 #5",
       "source_url": "https://x.com/hardestgifs/status/2123118058944508305",
@@ -1809,6 +1844,41 @@
       "homepage_weight": "normal",
       "work_family": null,
       "media_key": "16_2122730683365736448"
+    },
+    {
+      "id": "x-hardestgifs-kitten-paw-boxing-213107853",
+      "title": "双手托举两只幼猫对拳反应 GIF",
+      "source_url": "https://x.com/hardestgifs/status/2131078530238935380",
+      "author": "传播帖 @hardestgifs；成片原始作者未确认（无文案帖）",
+      "media_type": "animated_gif",
+      "categories": [
+        "reaction",
+        "cat",
+        "viral"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/hardestgifs/status/2131078530238935380",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 59803,
+        "likes": 5365,
+        "bookmarks": 557,
+        "reposts": 565,
+        "quotes": 37,
+        "replies": 6,
+        "source": "X public_metrics hardestgifs/2131078530238935380",
+        "observed_at": "2026-12-12T11:35+08:00"
+      },
+      "identified_as": "双手分别托起一只白幼猫和一只灰褐幼猫，两猫对拳/互拍；2026-12-10 hardestgifs 无文案传播帖。与站立挥拳橘猫（miensha00）不是同一作品。",
+      "verified_at": "2026-12-12",
+      "notes": "X 类型 animated_gif（MP4 循环），720×790，约 2.89 秒 / 78 帧（ffprobe tweet_video/HZMcnLebQAAJCKY.mp4）。短循环，不是 10 秒以上视频。许可不明，只留出处，禁止托管。无文案帖，不得写成 @hardestgifs 原作已核实。热度只记本帖 public_metrics（观测 2026-12-12T11:35+08:00），不要把相邻 hardestgifs 帖播放量并入。媒体键 16_2131078508097257472，与 main、PR #4 的 6767 猫、PR #6 的网袋猫均不同。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 505,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "media_key": "16_2131078508097257472"
     },
     {
       "id": "x-hardestgifs-58k-212134619",
