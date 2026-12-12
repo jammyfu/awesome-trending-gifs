@@ -9,7 +9,7 @@
     "contents_h": "## 目錄",
     "contents_body": "- [著作權與收錄聲明](#著作權與收錄聲明)\n- [目前熱度（只保留出處）](#目前熱度只保留出處)\n- [授權清楚的可再散布範例](#授權清楚的可再散布範例)\n- [完整目錄](docs/catalog.zh-TW.md) · [貢獻](CONTRIBUTING.md) · [警告](WARNING.md)\n\n手機上可橫向滑動表格。",
     "heat_h": "## 目前熱度，只保留出處",
-    "heat_note": "這些是 **本時段** 高流通反應剪輯（核實至 2026-12-07，北京時間）。本欄成片 **不在** 本儲存庫。熱度是連結貼文或引用頁的日期快照，不是全球排名。兩則黃仁勳聽證 GIF 同屬一個作品簇，熱度較高者列前。來源不是 GIF 檔的短影片會另外標註。",
+    "heat_note": "這些是 **本時段** 高流通反應剪輯（核實至 2026-12-12，北京時間）。本欄成片 **不在** 本儲存庫。熱度是連結貼文或引用頁的日期快照，不是全球排名。兩則黃仁勳聽證 GIF 同屬一個作品簇，熱度較高者列前。來源不是 GIF 檔的短影片會另外標註。",
     "examples_h": "## 授權清楚的可再散布範例",
     "examples_note": "Wikimedia Commons 上可現場核對、允許再散布的檔案。它們是 **託管路徑範本**，不是本週 X 排行——唯一例外是 2026 年「六七」手勢 GIF：現場檔案頁為 CC0，故可託管。不要把更早的 Commons 範本寫成正在爆紅。",
     "deemphasized_h": "### 極小圖示（不是精選熱門 GIF）",
@@ -471,6 +471,16 @@
     "x-fyillit-long-hair-stare-reaction": {
       "title": "長髮女子對鏡發呆／對鏡頭反應 GIF",
       "credit": "傳播貼文 @fyillit；出鏡者與原始拍攝者未核實",
+      "license_note": "授權未聲明。只保留出處，禁止託管成片。"
+    },
+    "x-hardestgifs-favorite-notification-cats": {
+      "title": "雙貓貼貼「YOU ARE MY FAVORITE NOTIFICATION」反應 GIF",
+      "credit": "傳播貼文 @hardestgifs；成片原始作者未確認（無文案貼）",
+      "license_note": "授權未聲明。只保留出處，禁止託管成片。"
+    },
+    "x-hardestgifs-kitten-paw-boxing-213107853": {
+      "title": "雙手托舉兩隻幼貓對拳反應 GIF",
+      "credit": "傳播貼文 @hardestgifs；成片原始作者未確認（無文案貼）",
       "license_note": "授權未聲明。只保留出處，禁止託管成片。"
     }
   }

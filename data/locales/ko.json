@@ -9,7 +9,7 @@
     "contents_h": "## 목차",
     "contents_body": "- [저작권 및 수록 고지](#저작권-및-수록-고지)\n- [현재 화제성 (출처 링크만)](#현재-화제성-출처-링크만)\n- [재배포 가능한 라이선스 명확 예시](#재배포-가능한-라이선스-명확-예시)\n- [전체 카탈로그](docs/catalog.ko.md) · [기여](CONTRIBUTING.md) · [경고](WARNING.md)\n\n휴대폰에서는 표를 옆으로 미세요.",
     "heat_h": "## 현재 화제성, 출처 링크만",
-    "heat_note": "이번 **시간창**의 고순환 리액션입니다 (확인은 2026-12-07, 베이징 시간까지). 이 칸의 파일 본문은 저장소에 없습니다. 화제성은 링크된 게시물 또는 인용 페이지의 날짜 스냅샷이며 세계 순위가 아닙니다. Jensen Huang 청문회 GIF 두 행은 한 작품 가족이며 화제성이 높은 게시물을 앞에 둡니다. GIF 파일이 아닌 짧은 영상은 따로 표시합니다.",
+    "heat_note": "이번 **시간창**의 고순환 리액션입니다 (확인은 2026-12-12, 베이징 시간까지). 이 칸의 파일 본문은 저장소에 없습니다. 화제성은 링크된 게시물 또는 인용 페이지의 날짜 스냅샷이며 세계 순위가 아닙니다. Jensen Huang 청문회 GIF 두 행은 한 작품 가족이며 화제성이 높은 게시물을 앞에 둡니다. GIF 파일이 아닌 짧은 영상은 따로 표시합니다.",
     "examples_h": "## 재배포 가능한 라이선스 명확 예시",
     "examples_note": "Wikimedia Commons에서 재배포 라이선스를 현장에서 확인한 파일입니다. **호스팅 경로 템플릿**이며 이번 주 X 순위가 아닙니다. 예외는 2026년 67 손동작 GIF로, Commons 페이지가 CC0이어서 호스팅합니다. 더 오래된 Commons 예시를 지금 유행 중이라고 쓰지 마세요.",
     "deemphasized_h": "### 아주 작은 아이콘 (대표 트렌딩 GIF 아님)",
@@ -471,6 +471,16 @@
     "x-fyillit-long-hair-stare-reaction": {
       "title": "긴 머리 여성이 카메라를 응시하는 리액션 GIF",
       "credit": "확산 게시 @fyillit; 출연자와 원촬영자 미확인",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-favorite-notification-cats": {
+      "title": "달라붙은 고양이 두 마리 「YOU ARE MY FAVORITE NOTIFICATION」 리액션 GIF",
+      "credit": "확산 게시 @hardestgifs; 원작자 미확인 (캡션 없음)",
+      "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
+    },
+    "x-hardestgifs-kitten-paw-boxing-213107853": {
+      "title": "두 손으로 들어 올린 새끼고양이들이 주먹질하는 리액션 GIF",
+      "credit": "확산 게시 @hardestgifs; 원작자 미확인 (캡션 없음)",
       "license_note": "라이선스 미선언. 출처 링크만. 호스팅 금지."
     }
   }
