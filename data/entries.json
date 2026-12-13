@@ -1133,6 +1133,78 @@
       "work_family": null
     },
     {
+      "id": "x-chippynate-patrick-star-run-gif",
+      "title": "派大星裸体奔跑循环反应 GIF（苍蝇梗）",
+      "source_url": "https://x.com/chippynate/status/2131460827295408435",
+      "author": "传播帖 @chippynate；画面为 Nickelodeon《海绵宝宝》派大星",
+      "media_type": "animated_gif",
+      "categories": [
+        "reaction",
+        "2026",
+        "cartoon",
+        "spongebob"
+      ],
+      "license": "Nickelodeon / Paramount SpongeBob SquarePants footage (unstated by poster)",
+      "license_status": "restrictive",
+      "license_source": "https://x.com/chippynate/status/2131460827295408435",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 584581,
+        "likes": 29449,
+        "bookmarks": 2506,
+        "reposts": 2928,
+        "quotes": 143,
+        "replies": 80,
+        "source": "Independent live snapshot of this exact post chippynate/2131460827295408435 via api.fxtwitter.com (views/likes/bookmarks/retweets/quotes/replies). Not a neighboring post.",
+        "observed_at": "2026-12-13T11:31:11+08:00"
+      },
+      "identified_as": "Naked Patrick Star looping reaction GIF / infinite-runner gag (fly on rear); 2026-12-11 X spike",
+      "verified_at": "2026-12-13",
+      "notes": "X 类型 animated_gif（tweet_video MP4 循环），498×498，ffprobe 约 0.23 秒 / 7 帧。不是 10 秒以上视频。许可为动画版权，restrictive，只留出处。媒体键 16_2131460818818797568。未与 main 或未合入 PR #4–#8 的 id/source_url/media_key 重复。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 312,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "media_key": "16_2131460818818797568"
+    },
+    {
+      "id": "x-gifsbut-minion-spring-rider",
+      "title": "小黄人弹簧摇摇乐反应 GIF",
+      "source_url": "https://x.com/gifsbut/status/2131523938869998025",
+      "author": "传播帖 @gifsbut（无文案发图）；画面为 Minions / Illumination 角色游乐设施",
+      "media_type": "animated_gif",
+      "categories": [
+        "reaction",
+        "2026",
+        "cartoon",
+        "minion"
+      ],
+      "license": "Illumination / Universal Minions character (unstated by poster)",
+      "license_status": "restrictive",
+      "license_source": "https://x.com/gifsbut/status/2131523938869998025",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 537330,
+        "likes": 47309,
+        "bookmarks": 4946,
+        "reposts": 5507,
+        "quotes": 119,
+        "replies": 42,
+        "source": "Independent live snapshot of this exact post gifsbut/2131523938869998025 via api.fxtwitter.com (views/likes/bookmarks/retweets/quotes/replies). Not a neighboring post.",
+        "observed_at": "2026-12-13T11:31:11+08:00"
+      },
+      "identified_as": "Minion playground spring-rider looping reaction GIF; captionless @gifsbut post",
+      "verified_at": "2026-12-13",
+      "notes": "X 类型 animated_gif（tweet_video MP4 循环），480×480，ffprobe 约 0.51 秒 / 15 帧。不是 10 秒以上视频。角色版权 restrictive，只留出处。媒体键 16_2131523931030835200。未与 main 或未合入 PR #4–#8 的 id/source_url/media_key 重复。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 315,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "media_key": "16_2131523931030835200"
+    },
+    {
       "id": "web-cat-squad-wizard-friends-gif",
       "title": "猫小队（巫师猫等）并排走路 GIF",
       "source_url": "https://x.com/creativematt/status/2124795292654407845",

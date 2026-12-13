@@ -1,5 +1,9 @@
 # WORKLOG.md
 
+## 2026-12-13（北京时间）
+
+- Daily intake: added `x-chippynate-patrick-star-run-gif` (584,581 views, sort 312) and `x-gifsbut-minion-spring-rider` (537,330 views, sort 315). Both `source_link_only` / license restrictive (studio cartoon IP); no files hosted. Deduped against main and open PRs #4–#8. Catalog now 86 include=true (5 hosted, 81 source_link_only). Do not merge until a human asks.
+
 ## 2026-12-07（北京时间）
 
 - Daily intake: added `x-shinypotato-tempura-cat` (11,473,970 views, sort 115) and `x-fyillit-long-hair-stare-reaction` (112,496 views, sort 425). Both `source_link_only` / license unknown; no files hosted. Catalog now 84 include=true (5 hosted, 79 source_link_only). Do not merge until a human asks.
