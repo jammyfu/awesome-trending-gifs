@@ -1343,6 +1343,41 @@
       "work_family": null
     },
     {
+      "id": "x-hardestgifs-icecream-machine-cat",
+      "title": "「mmmmmmmm」橘猫舔冰淇淋机反应 GIF",
+      "source_url": "https://x.com/hardestgifs/status/2132074747378925579",
+      "author": "传播帖 @hardestgifs（无文案发图）；成片原始拍摄者未确认",
+      "media_type": "animated_gif",
+      "categories": [
+        "reaction",
+        "2026",
+        "cat"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/hardestgifs/status/2132074747378925579",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 215924,
+        "likes": 13036,
+        "bookmarks": 1476,
+        "reposts": 1198,
+        "quotes": 54,
+        "replies": 11,
+        "source": "Independent live snapshot of this exact post hardestgifs/2132074747378925579 via api.fxtwitter.com (views/likes/bookmarks/retweets/quotes/replies). Not a neighboring post.",
+        "observed_at": "2026-12-14T11:25:46+08:00"
+      },
+      "identified_as": "Orange cat licking a soft-serve machine with overlay text mmmmmmmm; captionless @hardestgifs post",
+      "verified_at": "2026-12-14",
+      "notes": "X 类型 animated_gif（tweet_video MP4 循环），324×374，ffprobe 约 3.35 秒 / 67 帧。短循环，不是 10 秒以上视频。许可不明，只留出处，禁止托管。媒体键 16_2132074725018869760。热度只记本帖独立快照，不要把相邻帖播放量并入。未与 main 或未合入 PR #4–#9 的 id/source_url/media_key 重复。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 375,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "media_key": "16_2132074725018869760"
+    },
+    {
       "id": "x-hardestgifs-202k-212277863",
       "title": "Hardest GIFs 反应动图 #4",
       "source_url": "https://x.com/hardestgifs/status/2122778634813612146",
@@ -1449,6 +1484,42 @@
       "sort": 400,
       "homepage_weight": "normal",
       "work_family": null
+    },
+    {
+      "id": "x-gifsbut-pet-shop-hopping-rabbits",
+      "title": "宠物店玻璃柜蹦跳兔反应 GIF",
+      "source_url": "https://x.com/gifsbut/status/2131830999243698442",
+      "author": "传播帖 @gifsbut（无文案发图）；原始拍摄者未确认",
+      "media_type": "animated_gif",
+      "categories": [
+        "reaction",
+        "2026",
+        "animal",
+        "rabbit"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/gifsbut/status/2131830999243698442",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 146985,
+        "likes": 9361,
+        "bookmarks": 1101,
+        "reposts": 1259,
+        "quotes": 39,
+        "replies": 7,
+        "source": "Independent live snapshot of this exact post gifsbut/2131830999243698442 via api.fxtwitter.com (views/likes/bookmarks/retweets/quotes/replies). Not a neighboring post.",
+        "observed_at": "2026-12-14T11:25:46+08:00"
+      },
+      "identified_as": "Pet-shop glass-pen rabbits hopping looping reaction GIF; captionless @gifsbut post",
+      "verified_at": "2026-12-14",
+      "notes": "X 类型 animated_gif（tweet_video MP4 循环），648×366，ffprobe 约 4.37 秒 / 105 帧。短循环，不是 10 秒以上视频。许可不明，只留出处，禁止托管。媒体键 16_2131830981204025344。与未合入 PR #9 的 `x-gifsbut-minion-spring-rider` 同账号不同媒体键。未与 main 或未合入 PR #4–#9 的 id/source_url/media_key 重复。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 402,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "media_key": "16_2131830981204025344"
     },
     {
       "id": "x-zlathyno-funny-gif-212768857",

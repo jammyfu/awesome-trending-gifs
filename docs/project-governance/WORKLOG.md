@@ -1,5 +1,9 @@
 # WORKLOG.md
 
+## 2026-12-14（北京时间）
+
+- Daily intake: added `x-hardestgifs-icecream-machine-cat` (215,924 views, sort 375) and `x-gifsbut-pet-shop-hopping-rabbits` (146,985 views, sort 402). Both `source_link_only` / license unknown; no files hosted. Deduped against main and open PRs #4–#9. Catalog now 86 include=true (5 hosted, 81 source_link_only). Do not merge until a human asks.
+
 ## 2026-12-07（北京时间）
 
 - Daily intake: added `x-shinypotato-tempura-cat` (11,473,970 views, sort 115) and `x-fyillit-long-hair-stare-reaction` (112,496 views, sort 425). Both `source_link_only` / license unknown; no files hosted. Catalog now 84 include=true (5 hosted, 79 source_link_only). Do not merge until a human asks.
