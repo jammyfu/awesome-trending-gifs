@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-12-07",
+  "verified_on": "2026-12-15",
   "timezone_label": "北京时间",
   "repository": "jammyfu/awesome-trending-gifs",
   "seed_post": "https://x.com/Passenger0522/status/2129551075770548240",
@@ -1343,6 +1343,41 @@
       "work_family": null
     },
     {
+      "id": "x-hardestgifs-mind-control-kitten",
+      "title": "「MIND CONTROL」幼猫骑虎斑猫头反应 GIF",
+      "source_url": "https://x.com/hardestgifs/status/2132308678346957266",
+      "author": "传播帖 @hardestgifs（无文案发图）；成片原始拍摄者未确认",
+      "media_type": "animated_gif",
+      "categories": [
+        "reaction",
+        "2026",
+        "cat"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/hardestgifs/status/2132308678346957266",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 208015,
+        "likes": 29162,
+        "bookmarks": 2447,
+        "reposts": 2272,
+        "quotes": 42,
+        "replies": 16,
+        "source": "Independent live snapshot of this exact post hardestgifs/2132308678346957266 via api.fxtwitter.com (views/likes/bookmarks/retweets/quotes/replies). Corroborated on the same post by X get_users_posts public_metrics. Not a neighboring post.",
+        "observed_at": "2026-12-15T11:29:11+08:00"
+      },
+      "identified_as": "MIND CONTROL overlay: calico kitten perched on a tabby cat's head; captionless @hardestgifs post",
+      "verified_at": "2026-12-15",
+      "notes": "X 类型 animated_gif（tweet_video MP4 循环），720×978，ffprobe 约 2.53 秒 / 76 帧。短循环，不是 10 秒以上视频。许可不明，只留出处，禁止托管。媒体键 16_2132306850901049345。热度只记本帖独立快照，不要把相邻帖播放量并入。未与 main 或未合入 PR #4–#10 的 id/source_url/media_key 重复。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 377,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "media_key": "16_2132306850901049345"
+    },
+    {
       "id": "x-hardestgifs-202k-212277863",
       "title": "Hardest GIFs 反应动图 #4",
       "source_url": "https://x.com/hardestgifs/status/2122778634813612146",
@@ -1449,6 +1484,41 @@
       "sort": 400,
       "homepage_weight": "normal",
       "work_family": null
+    },
+    {
+      "id": "x-catincrisis-chair-bow-cat",
+      "title": "白椅上戴粉蝴蝶结站立猫反应 GIF",
+      "source_url": "https://x.com/catincrisis__/status/2132331249901482468",
+      "author": "传播帖 @catincrisis__（无文案发图）；成片原始拍摄者未确认",
+      "media_type": "animated_gif",
+      "categories": [
+        "reaction",
+        "2026",
+        "cat"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/catincrisis__/status/2132331249901482468",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 135535,
+        "likes": 4720,
+        "bookmarks": 864,
+        "reposts": 446,
+        "quotes": 55,
+        "replies": 9,
+        "source": "Independent live snapshot of this exact post catincrisis__/2132331249901482468 via api.fxtwitter.com (views/likes/bookmarks/retweets/quotes/replies). Corroborated on the same post by X get_users_posts public_metrics. Not a neighboring post.",
+        "observed_at": "2026-12-15T11:29:11+08:00"
+      },
+      "identified_as": "Fluffy cat with a pink bow standing on a white plastic street chair; captionless @catincrisis__ post",
+      "verified_at": "2026-12-15",
+      "notes": "X 类型 animated_gif（tweet_video MP4 循环），164×164，ffprobe 约 7.00 秒 / 70 帧。仍低于 10 秒硬门槛，按短循环标注格式，不是 10 秒以上视频。许可不明，只留出处，禁止托管。媒体键 16_2132331233887531008。热度只记本帖独立快照，不要把相邻帖播放量并入。未与 main 或未合入 PR #4–#10 的 id/source_url/media_key 重复。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 403,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "media_key": "16_2132331233887531008"
     },
     {
       "id": "x-zlathyno-funny-gif-212768857",

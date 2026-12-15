@@ -1,5 +1,10 @@
 # WORKLOG.md
 
+## 2026-12-15（北京时间）
+
+- Daily intake: added `x-hardestgifs-mind-control-kitten` (208,015 views, sort 377) and `x-catincrisis-chair-bow-cat` (135,535 views, sort 403). Both `source_link_only` / license unknown; no files hosted. Catalog now 86 include=true (5 hosted, 81 source_link_only). Deduped against main and open PRs #4–#10. Do not merge until a human asks.
+- Commons hosted file pages re-checked live (`{{Cc-zero}}` / `{{cc-zero}}` / `{{self|cc-by-sa-4.0}}` / `{{self|cc-zero}}`); Asanagi stays source_link_only. No dead-link or mis-hosting corrections.
+
 ## 2026-12-07（北京时间）
 
 - Daily intake: added `x-shinypotato-tempura-cat` (11,473,970 views, sort 115) and `x-fyillit-long-hair-stare-reaction` (112,496 views, sort 425). Both `source_link_only` / license unknown; no files hosted. Catalog now 84 include=true (5 hosted, 79 source_link_only). Do not merge until a human asks.

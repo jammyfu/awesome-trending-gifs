@@ -1,5 +1,9 @@
 # CHANGELOG.md
 
+## 2026-12-15
+
+- 日更收录 2 条只留出处：`x-hardestgifs-mind-control-kitten`、`x-catincrisis-chair-bow-cat`；`include=true` 合计 86（5 hosted + 81 source_link_only）；未托管成片；开 PR 不合 main
+
 ## 2026-12-07
 
 - 日更收录 2 条只留出处：`x-shinypotato-tempura-cat`、`x-fyillit-long-hair-stare-reaction`；`include=true` 合计 84（5 hosted + 79 source_link_only）；未托管成片
