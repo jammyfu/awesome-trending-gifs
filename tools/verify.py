@@ -70,7 +70,7 @@ REQUIRED = [
     ".github/workflows/ci.yml",
 ]
 
-EXPECTED_INCLUDE_COUNT = 84
+EXPECTED_INCLUDE_COUNT = 86
 
 
 def sha256_file(path: Path) -> str:

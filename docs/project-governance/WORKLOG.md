@@ -1,5 +1,10 @@
 # WORKLOG.md
 
+## 2026-12-19（北京时间）
+
+- Daily intake: added `x-hardestgifs-mogging-for-food` (136,444 views, sort 404) and `x-hardestgifs-white-cat-wire-basket` (49,773 views, sort 565). Both `source_link_only` / license unknown; no files hosted. Catalog now 86 include=true (5 hosted, 81 source_link_only). Deduped against main and open PRs #4–#11. Do not merge until a human asks.
+- Skipped gifsbut hamster-balloon (52k, gifbin/MEMECENTER watermarks, 306×222 recirculation) in favor of the cleaner basket-cat clip; catincrisis treat-tube GIF (27k) not needed. Commons hosted file pages not re-hosted; no dead-link or mis-hosting corrections.
+
 ## 2026-12-07（北京时间）
 
 - Daily intake: added `x-shinypotato-tempura-cat` (11,473,970 views, sort 115) and `x-fyillit-long-hair-stare-reaction` (112,496 views, sort 425). Both `source_link_only` / license unknown; no files hosted. Catalog now 84 include=true (5 hosted, 79 source_link_only). Do not merge until a human asks.
