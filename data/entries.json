@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-12-07",
+  "verified_on": "2026-12-19",
   "timezone_label": "北京时间",
   "repository": "jammyfu/awesome-trending-gifs",
   "seed_post": "https://x.com/Passenger0522/status/2129551075770548240",
@@ -1451,6 +1451,41 @@
       "work_family": null
     },
     {
+      "id": "x-hardestgifs-mogging-for-food",
+      "title": "「MOGGING FOR FOOD」盯镜头讨饭猫反应 GIF",
+      "source_url": "https://x.com/hardestgifs/status/2133878289684971688",
+      "author": "传播帖 @hardestgifs（无文案发图）；成片原始拍摄者未确认",
+      "media_type": "animated_gif",
+      "categories": [
+        "reaction",
+        "2026",
+        "cat"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/hardestgifs/status/2133878289684971688",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 136444,
+        "likes": 16614,
+        "bookmarks": 1232,
+        "reposts": 994,
+        "quotes": 7,
+        "replies": 3,
+        "source": "Independent live snapshot of this exact post hardestgifs/2133878289684971688 via api.fxtwitter.com (views/likes/bookmarks/retweets/quotes/replies). Corroborated on the same post by X get_users_posts public_metrics. Not a neighboring post.",
+        "observed_at": "2026-12-19T11:25:09+08:00"
+      },
+      "identified_as": "MOGGING FOR FOOD overlay: tabby-and-white cat stares at a pet camera above a kibble bowl then turns to eat; captionless @hardestgifs post",
+      "verified_at": "2026-12-19",
+      "notes": "X 类型 animated_gif（tweet_video MP4 循环），800×710，ffprobe 约 3.20 秒 / 96 帧。短循环，不是 10 秒以上视频。画面为宠物摄像头（时间戳 2026-09-07、LOVE 水印）白底虎斑猫先对镜头「mog」再低头吃饭。许可不明，只留出处，禁止托管。媒体键 16_2133878240053743616。热度只记本帖独立快照，不要把相邻帖播放量并入。未与 main 或未合入 PR #4–#11 的 id/source_url/media_key 重复。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 404,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "media_key": "16_2133878240053743616"
+    },
+    {
       "id": "x-zlathyno-funny-gif-212768857",
       "title": "Zla_thyno「最搞笑之一」反应 GIF",
       "source_url": "https://x.com/Zla_thyno/status/2127688573495189934",
@@ -2013,6 +2048,41 @@
       "homepage_weight": "normal",
       "work_family": null,
       "media_key": "16_2127500882610728960"
+    },
+    {
+      "id": "x-hardestgifs-white-cat-wire-basket",
+      "title": "白猫塞满铁丝篮反应 GIF",
+      "source_url": "https://x.com/hardestgifs/status/2133611879696384188",
+      "author": "传播帖 @hardestgifs（无文案发图）；成片原始拍摄者未确认",
+      "media_type": "animated_gif",
+      "categories": [
+        "reaction",
+        "2026",
+        "cat"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/hardestgifs/status/2133611879696384188",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 49773,
+        "likes": 5219,
+        "bookmarks": 324,
+        "reposts": 383,
+        "quotes": 11,
+        "replies": 1,
+        "source": "Independent live snapshot of this exact post hardestgifs/2133611879696384188 via api.fxtwitter.com (views/likes/bookmarks/retweets/quotes/replies). Corroborated on the same post by X get_users_posts public_metrics. Not a neighboring post.",
+        "observed_at": "2026-12-19T11:25:09+08:00"
+      },
+      "identified_as": "Fluffy white cat filling a geometric wire basket and turning its head; captionless @hardestgifs post",
+      "verified_at": "2026-12-19",
+      "notes": "X 类型 animated_gif（tweet_video MP4 循环），480×528，ffprobe 约 2.37 秒 / 71 帧。短循环，不是 10 秒以上视频。长毛白猫把自己塞进几何铁丝篮，篮壁被毛撑满。许可不明，只留出处，禁止托管。媒体键 16_2133611864252710912。热度只记本帖独立快照，不要把相邻帖播放量并入。未与 main 或未合入 PR #4–#11 的 id/source_url/media_key 重复。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 565,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "media_key": "16_2133611864252710912"
     },
     {
       "id": "x-hardestgifs-48k-212225132",
