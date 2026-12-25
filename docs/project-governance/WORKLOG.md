@@ -1,5 +1,10 @@
 # WORKLOG.md
 
+## 2026-12-25（北京时间）
+
+- Daily intake: added `x-hardestgifs-cherry-box-kitten` (209,696 views, sort 375, posted 2026-12-21 extreme-heat supplement), `x-hardestgifs-fwomp-cat` (22,185 views, sort 725, 2026-12-24), and `x-spagetlour-puppy-shadow-water` (20,035 views, sort 735, 2026-12-24, short_video ~1.1s). All `source_link_only` / license unknown; no files hosted. Catalog now 87 include=true (5 hosted, 82 source_link_only). Deduped against main and open PRs #4–#12. Do not merge until a human asks.
+- Heat from independent api.fxtwitter.com snapshots of each exact post (Beijing 2026-12-25T11:26+08:00). ffprobe: FWOMP cat 2.00s/60f/720×1010 animated_gif; puppy shadow 1.088s/31f/720×720 short_video; cherry-box kitten 1.40s/42f/720×1280 animated_gif. X API get_posts_by_ids unavailable (credits depleted). No dead-link or mis-hosting corrections this round.
+
 ## 2026-12-07（北京时间）
 
 - Daily intake: added `x-shinypotato-tempura-cat` (11,473,970 views, sort 115) and `x-fyillit-long-hair-stare-reaction` (112,496 views, sort 425). Both `source_link_only` / license unknown; no files hosted. Catalog now 84 include=true (5 hosted, 79 source_link_only). Do not merge until a human asks.

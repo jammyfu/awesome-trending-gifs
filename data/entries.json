@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-12-07",
+  "verified_on": "2026-12-25",
   "timezone_label": "北京时间",
   "repository": "jammyfu/awesome-trending-gifs",
   "seed_post": "https://x.com/Passenger0522/status/2129551075770548240",
@@ -1343,6 +1343,41 @@
       "work_family": null
     },
     {
+      "id": "x-hardestgifs-cherry-box-kitten",
+      "title": "樱桃盒弹出小猫反应 GIF（2026-12-21 高热补录）",
+      "source_url": "https://x.com/hardestgifs/status/2135041248830341260",
+      "author": "传播帖 @hardestgifs（无文案发图）；成片原始拍摄者未确认",
+      "media_type": "animated_gif",
+      "categories": [
+        "reaction",
+        "2026",
+        "cat"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/hardestgifs/status/2135041248830341260",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 209696,
+        "likes": 20426,
+        "bookmarks": 2192,
+        "reposts": 2127,
+        "quotes": 39,
+        "replies": 26,
+        "source": "Independent live snapshot of this exact post hardestgifs/2135041248830341260 via api.fxtwitter.com (views/likes/bookmarks/retweets/quotes/replies). Not a neighboring post.",
+        "observed_at": "2026-12-25T11:26:00+08:00"
+      },
+      "identified_as": "Tabby-and-white kitten bursting from a cherry fruit box (sepehman.com packaging); captionless @hardestgifs post. Posted 2026-12-21T15:54:35Z, after PR #12 window; included as extreme-heat supplement.",
+      "verified_at": "2026-12-25",
+      "notes": "发布于 2026-12-21（上次 PR #12 之后、近 48 小时窗口之前）。X 类型 animated_gif（tweet_video MP4 循环），720×1280，ffprobe 约 1.40 秒 / 42 帧。短循环，不是 10 秒以上视频。抽帧：人手打开印樱桃的水果盒，虎斑白猫从盒口钻出。许可不明，只留出处，禁止托管。媒体键 16_2135041217725345792。热度只记本帖独立快照，不要把相邻帖播放量并入。未与 main 或未合入 PR #4–#12 的 id/source_url/media_key/work_family 重复。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 375,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "media_key": "16_2135041217725345792"
+    },
+    {
       "id": "x-hardestgifs-202k-212277863",
       "title": "Hardest GIFs 反应动图 #4",
       "source_url": "https://x.com/hardestgifs/status/2122778634813612146",
@@ -2563,6 +2598,41 @@
       "work_family": null
     },
     {
+      "id": "x-hardestgifs-fwomp-cat",
+      "title": "「FWOMP FWOMP FWOMP」大眼猫踩铝箔垫反应 GIF",
+      "source_url": "https://x.com/hardestgifs/status/2135940672435765303",
+      "author": "传播帖 @hardestgifs（无文案发图）；成片原始拍摄者未确认",
+      "media_type": "animated_gif",
+      "categories": [
+        "reaction",
+        "2026",
+        "cat"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/hardestgifs/status/2135940672435765303",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 22185,
+        "likes": 3107,
+        "bookmarks": 273,
+        "reposts": 210,
+        "quotes": 1,
+        "replies": 0,
+        "source": "Independent live snapshot of this exact post hardestgifs/2135940672435765303 via api.fxtwitter.com (views/likes/bookmarks/retweets/quotes/replies). Not a neighboring post.",
+        "observed_at": "2026-12-25T11:26:00+08:00"
+      },
+      "identified_as": "FWOMP FWOMP FWOMP overlay: grey-and-white cat with enlarged eyes on a crinkly foil blanket then walks off; captionless @hardestgifs post. Posted 2026-12-24T03:28:34Z.",
+      "verified_at": "2026-12-25",
+      "notes": "近 48 小时窗口（2026-12-24）。X 类型 animated_gif（tweet_video MP4 循环），720×1010，ffprobe 约 2.00 秒 / 60 帧。短循环，不是 10 秒以上视频。抽帧：顶部黑字 FWOMP FWOMP FWOMP，灰白猫大眼站在铝箔垫上再走开。许可不明，只留出处，禁止托管。媒体键 16_2135940585391349760。热度只记本帖独立快照，不要把相邻帖播放量并入。未与 main 或未合入 PR #4–#12 的 id/source_url/media_key/work_family 重复。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 725,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "media_key": "16_2135940585391349760"
+    },
+    {
       "id": "x-hardestgifs-21k-212651356",
       "title": "Hardest GIFs 反应动图 #24",
       "source_url": "https://x.com/hardestgifs/status/2126513560352387347",
@@ -2595,6 +2665,42 @@
       "homepage_weight": "normal",
       "work_family": null,
       "media_key": "16_2126513542643830784"
+    },
+    {
+      "id": "x-spagetlour-puppy-shadow-water",
+      "title": "小狗喝水却去舔墙上影子的超短循环（约 1.1 秒）",
+      "source_url": "https://x.com/spagetlour/status/2136045693819068509",
+      "author": "@spagetlour",
+      "media_type": "short_video",
+      "categories": [
+        "reaction",
+        "2026",
+        "dog",
+        "short-video"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/spagetlour/status/2136045693819068509",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 20035,
+        "likes": 1441,
+        "bookmarks": 313,
+        "reposts": 311,
+        "quotes": 4,
+        "replies": 5,
+        "source": "Independent live snapshot of this exact post spagetlour/2136045693819068509 via api.fxtwitter.com (views/likes/bookmarks/retweets/quotes/replies). Not a neighboring post.",
+        "observed_at": "2026-12-25T11:26:00+08:00"
+      },
+      "identified_as": "Pug-like puppy at an outdoor fountain tries to drink the water-stream shadow on the brick wall; overlay “My dumb ahh dog bruh”. Posted 2026-12-24T10:25:53Z.",
+      "verified_at": "2026-12-25",
+      "notes": "近 48 小时窗口（2026-12-24）。X 类型 video / short_video（amplify mp4），720×720，ffprobe 约 1.088 秒 / 31 帧。极短循环，不是 10 秒以上视频。抽帧：砖墙喷泉，浅色哈巴狗去舔墙上的水流影子，文案与叠字一致。许可不明，只留出处，禁止托管。媒体键 13_2136045683920502784。热度只记本帖独立快照，不要把相邻帖播放量并入。未与 main 或未合入 PR #4–#12 的 id/source_url/media_key/work_family 重复。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 735,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "media_key": "13_2136045683920502784"
     },
     {
       "id": "x-gabbana-best-couple-gif",
