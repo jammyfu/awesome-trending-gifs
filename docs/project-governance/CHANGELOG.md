@@ -1,5 +1,9 @@
 # CHANGELOG.md
 
+## 2026-12-25
+
+- 日更收录 3 条只留出处：`x-hardestgifs-fwomp-cat`、`x-spagetlour-puppy-shadow-water`（近 48h）、`x-hardestgifs-cherry-box-kitten`（2026-12-21 极高热补录）；`include=true` 合计 87（5 hosted + 82 source_link_only）；未托管成片；开 PR 不合 main
+
 ## 2026-12-07
 
 - 日更收录 2 条只留出处：`x-shinypotato-tempura-cat`、`x-fyillit-long-hair-stare-reaction`；`include=true` 合计 84（5 hosted + 79 source_link_only）；未托管成片
