@@ -9,7 +9,7 @@
     "contents_h": "## Contents",
     "contents_body": "- [Copyright and collection notice](#copyright-and-collection-notice)\n- [Current heat (source link only)](#current-heat-source-link-only)\n- [Clear-license redistributable examples](#clear-license-redistributable-examples)\n- [Full catalog](docs/catalog.md) · [Contribute](CONTRIBUTING.md) · [Warnings](WARNING.md)\n\nOn phones, swipe tables sideways.",
     "heat_h": "## Current heat, source link only",
-    "heat_note": "These are **this window's** high-circulation reaction clips (verified through 2026-12-07, Beijing time). Bytes for this section are **not** in this repo. Heat is a dated snapshot from the linked post or cited page, not a global ranking. The two Jensen Huang hearing rows are one work family; the higher-heat post is listed first. Short-video rows are labeled when the source is not a GIF file.",
+    "heat_note": "These are **this window's** high-circulation reaction clips (verified through 2026-12-31, Beijing time). Bytes for this section are **not** in this repo. Heat is a dated snapshot from the linked post or cited page, not a global ranking. The two Jensen Huang hearing rows are one work family; the higher-heat post is listed first. Short-video rows are labeled when the source is not a GIF file.",
     "examples_h": "## Clear-license redistributable examples",
     "examples_note": "Wikimedia Commons files with a live redistribution license. They are **templates for the hosted path**, not this week's viral X ranking — except the 67-meme performance GIF, which is a 2026 CC0 gesture clip hosted because the live file page is CC0. Do not present the older Commons templates as currently trending.",
     "deemphasized_h": "### Tiny icon (not a featured trending GIF)",
@@ -471,6 +471,26 @@
     "x-fyillit-long-hair-stare-reaction": {
       "title": "Long-hair camera-stare reaction GIF (“new reaction gif just dropped”)",
       "credit": "Spreader @fyillit; subject and original uploader unverified",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-spiderman-gym-train": {
+      "title": "Gym Spider-Man wipeout: “Bro is NOT saving that train” reaction GIF",
+      "credit": "Spreader @hardestgifs (captionless); original photographer unverified",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-hardestgifs-kitchen-counter-cats": {
+      "title": "Kitchen-counter cats: calico stares, tuxedo sits (reaction GIF)",
+      "credit": "Spreader @hardestgifs (captionless); original photographer unverified",
+      "license_note": "Unknown / unstated license. Source link only. Do not host."
+    },
+    "x-tmurkem-jhene-aiko-he-belongs": {
+      "title": "Jhené Aiko “He Belongs” phone-check / side-eye reaction GIF",
+      "credit": "Spreader @TMurkem; footage from Jhené Aiko “He Belongs” music video (rights holder)",
+      "license_note": "Music-video clip. Restrictive. Source link only. Do not host."
+    },
+    "x-hardestgifs-pear-box-kitten": {
+      "title": "Kitten jumping out of a Yulu-pear cardboard box",
+      "credit": "Spreader @hardestgifs (captionless); original photographer unverified",
       "license_note": "Unknown / unstated license. Source link only. Do not host."
     }
   }

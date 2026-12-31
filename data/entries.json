@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-12-07",
+  "verified_on": "2026-12-31",
   "timezone_label": "北京时间",
   "repository": "jammyfu/awesome-trending-gifs",
   "seed_post": "https://x.com/Passenger0522/status/2129551075770548240",
@@ -1411,6 +1411,41 @@
       "media_key": "16_2123118019639447552"
     },
     {
+      "id": "x-hardestgifs-spiderman-gym-train",
+      "title": "健身房蜘蛛侠摔倒：「Bro is NOT saving that train」反应 GIF",
+      "source_url": "https://x.com/hardestgifs/status/2138356907253653662",
+      "author": "传播帖 @hardestgifs（无文案发图）；成片原始拍摄者未确认",
+      "media_type": "animated_gif",
+      "categories": [
+        "reaction",
+        "2026",
+        "meme"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/hardestgifs/status/2138356907253653662",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 191108,
+        "likes": 19935,
+        "bookmarks": 2063,
+        "reposts": 2370,
+        "quotes": 17,
+        "replies": 20,
+        "source": "Independent live snapshot of this exact post hardestgifs/2138356907253653662 via api.fxtwitter.com (views/likes/bookmarks/retweets/quotes/replies). Not a neighboring post.",
+        "observed_at": "2026-12-31T11:35:00+08:00"
+      },
+      "identified_as": "Gym CCTV-style clip of a person in a Spider-Man costume flailing then falling; overlay “Bro is NOT saving that train” plus crying/pray/broken-heart/wilted-rose emoji. Captionless @hardestgifs post. Posted 2026-12-30T19:29:50Z.",
+      "verified_at": "2026-12-31",
+      "notes": "近 24 小时窗口（2026-12-30）。X 类型 animated_gif（tweet_video MP4 循环），720×974，ffprobe 约 6.30 秒 / 63 帧 / 10 fps。短循环 GIF，不是 10 秒以上视频（约 5 秒软门槛略超，硬门槛 10 秒以上已排除）。抽帧：健身房通道，红蓝蜘蛛侠装束人物张开双臂摔倒，前景折叠桌与叠字一致。非漫威电影成片、非 NSFW、非 AI 模型展示。许可不明，只留出处，禁止托管。媒体键 16_2138356862961778688。热度只记本帖独立快照，不要把相邻帖播放量并入。未与 main 或未合入 PR #4–#13 的 id/source_url/media_key/work_family 重复。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 395,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "media_key": "16_2138356862961778688"
+    },
+    {
       "id": "kym-ishoweyes-gif",
       "title": "IShowEyes（IShowSpeed 大眼睛）反应 GIF",
       "source_url": "https://knowyourmeme.com/memes/ishoweyes",
@@ -1451,6 +1486,41 @@
       "work_family": null
     },
     {
+      "id": "x-hardestgifs-kitchen-counter-cats",
+      "title": "厨房台面三猫：三花猫对镜头、黑白猫坐下反应 GIF",
+      "source_url": "https://x.com/hardestgifs/status/2137770376344281355",
+      "author": "传播帖 @hardestgifs（无文案发图）；成片原始拍摄者未确认",
+      "media_type": "animated_gif",
+      "categories": [
+        "reaction",
+        "2026",
+        "cat"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/hardestgifs/status/2137770376344281355",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 130955,
+        "likes": 12785,
+        "bookmarks": 1153,
+        "reposts": 1280,
+        "quotes": 58,
+        "replies": 15,
+        "source": "Independent live snapshot of this exact post hardestgifs/2137770376344281355 via api.fxtwitter.com (views/likes/bookmarks/retweets/quotes/replies). Not a neighboring post.",
+        "observed_at": "2026-12-31T11:35:00+08:00"
+      },
+      "identified_as": "Kitchen-counter cats: calico stares into camera then drops out of frame; white cat and tuxedo cat remain on the counter, tuxedo sits and looks at camera. Captionless @hardestgifs post. Posted 2026-12-29T04:39:10Z.",
+      "verified_at": "2026-12-31",
+      "notes": "近 48 小时窗口（2026-12-29）。X 类型 animated_gif（tweet_video MP4 循环），720×1280，ffprobe 约 2.17 秒 / 65 帧。短循环，不是 10 秒以上视频。抽帧：厨房窗边台面，三花猫对镜头、白猫走过、黑白猫坐下看镜头；与仓内拖鞋猫/天妇罗猫不是同画面。许可不明，只留出处，禁止托管。媒体键 16_2137770320400384000。热度只记本帖独立快照，不要把相邻帖播放量并入。未与 main 或未合入 PR #4–#13 的 id/source_url/media_key/work_family 重复。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 405,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "media_key": "16_2137770320400384000"
+    },
+    {
       "id": "x-zlathyno-funny-gif-212768857",
       "title": "Zla_thyno「最搞笑之一」反应 GIF",
       "source_url": "https://x.com/Zla_thyno/status/2127688573495189934",
@@ -1482,6 +1552,41 @@
       "homepage_weight": "normal",
       "work_family": null,
       "media_key": "16_2127688530927243264"
+    },
+    {
+      "id": "x-tmurkem-jhene-aiko-he-belongs",
+      "title": "Jhené Aiko《He Belongs》看手机侧目反应 GIF",
+      "source_url": "https://x.com/TMurkem/status/2137996023997796753",
+      "author": "传播帖 @TMurkem；画面来自 Jhené Aiko 歌曲 “He Belongs” 音乐录影带（权利方）",
+      "media_type": "animated_gif",
+      "categories": [
+        "reaction",
+        "2026",
+        "music-video"
+      ],
+      "license": "Unstated (music video clip)",
+      "license_status": "restrictive",
+      "license_source": "https://x.com/TMurkem/status/2137996023997796753",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 124301,
+        "likes": 5900,
+        "bookmarks": 1019,
+        "reposts": 1184,
+        "quotes": 60,
+        "replies": 10,
+        "source": "Independent live snapshot of this exact post TMurkem/2137996023997796753 via api.fxtwitter.com (views/likes/bookmarks/retweets/quotes/replies). Not a neighboring post.",
+        "observed_at": "2026-12-31T11:35:00+08:00"
+      },
+      "identified_as": "Jhené Aiko “He Belongs” MV reaction: woman in a denim jacket at night beside a car, looking down at a phone then glancing up/sideways. Spreader caption “New reaction gif 😂 From Jhené Aiko- “He Belongs””. Posted 2026-12-29T19:35:48Z.",
+      "verified_at": "2026-12-31",
+      "notes": "近 48 小时窗口（2026-12-29）。X 类型 animated_gif（tweet_video MP4 循环），800×800，ffprobe 约 1.68 秒 / 24 帧。短循环，不是 10 秒以上视频。抽帧：夜间、牛仔外套、手持手机、侧目/回看屏幕。音乐 MV 片段，restrictive，只留出处，禁止托管。媒体键 16_2137996006847332352。热度只记本帖独立快照，不要把相邻帖播放量并入。未与 main 或未合入 PR #4–#13 的 id/source_url/media_key/work_family 重复。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 415,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "media_key": "16_2137996006847332352"
     },
     {
       "id": "col-2129491029799649637",
@@ -2250,6 +2355,41 @@
       "homepage_weight": "normal",
       "work_family": null,
       "media_key": "16_2121677942258368514"
+    },
+    {
+      "id": "x-hardestgifs-pear-box-kitten",
+      "title": "玉露香梨纸箱里小猫往外跳反应 GIF",
+      "source_url": "https://x.com/hardestgifs/status/2138289997770014821",
+      "author": "传播帖 @hardestgifs（无文案发图）；成片原始拍摄者未确认",
+      "media_type": "animated_gif",
+      "categories": [
+        "reaction",
+        "2026",
+        "cat"
+      ],
+      "license": "Unstated",
+      "license_status": "unknown",
+      "license_source": "https://x.com/hardestgifs/status/2138289997770014821",
+      "media_storage": "source_link_only",
+      "heat": {
+        "views": 30438,
+        "likes": 2943,
+        "bookmarks": 334,
+        "reposts": 268,
+        "quotes": 7,
+        "replies": 4,
+        "source": "Independent live snapshot of this exact post hardestgifs/2138289997770014821 via api.fxtwitter.com (views/likes/bookmarks/retweets/quotes/replies). Not a neighboring post.",
+        "observed_at": "2026-12-31T11:35:00+08:00"
+      },
+      "identified_as": "Tabby-and-white kitten standing in a green 玉露香梨 (Yulu pear) cardboard box on a white blanket, jumps/climbs out; a second cat watches from the floor. Captionless @hardestgifs post. Posted 2026-12-30T15:03:57Z. Distinct from PR #13 cherry-box kitten (different packaging, media_key, aspect).",
+      "verified_at": "2026-12-31",
+      "notes": "近 24 小时窗口（2026-12-30）。X 类型 animated_gif（tweet_video MP4 循环），720×720，ffprobe 约 2.79 秒 / 67 帧。短循环，不是 10 秒以上视频。抽帧：绿边纸箱印「玉露香梨」，虎斑白小猫从盒内白毯往外跳，另一只猫在旁观看。与未合入 PR #13 的樱桃盒弹出小猫不是同作品（不同包装、不同 media_key、720×720 vs 720×1280）。许可不明，只留出处，禁止托管。媒体键 16_2138289947056689153。热度只记本帖独立快照，不要把相邻帖播放量并入。未与 main 或未合入 PR #4–#13 的 id/source_url/media_key/work_family 重复。",
+      "include": true,
+      "section": "current-heat",
+      "sort": 635,
+      "homepage_weight": "normal",
+      "work_family": null,
+      "media_key": "16_2138289947056689153"
     },
     {
       "id": "x-hardestgifs-30k-212156117",
