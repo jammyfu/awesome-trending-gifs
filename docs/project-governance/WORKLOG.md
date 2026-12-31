@@ -1,5 +1,10 @@
 # WORKLOG.md
 
+## 2026-12-31（北京时间）
+
+- Daily intake: added `x-hardestgifs-spiderman-gym-train` (191,108 views, sort 395, 2026-12-30, animated_gif ~6.30s), `x-hardestgifs-kitchen-counter-cats` (130,955 views, sort 405, 2026-12-29), `x-tmurkem-jhene-aiko-he-belongs` (124,301 views, sort 415, 2026-12-29, music-video clip, restrictive), and `x-hardestgifs-pear-box-kitten` (30,438 views, sort 635, 2026-12-30). Three unknown + one restrictive; all `source_link_only`; no files hosted. Catalog now 88 include=true (5 hosted, 83 source_link_only). Deduped against main and open PRs #4–#13. Do not merge until a human asks.
+- Heat from independent api.fxtwitter.com snapshots of each exact post (Beijing 2026-12-31T11:35+08:00). ffprobe: gym Spider-Man 6.30s/63f/720×974; kitchen cats 2.17s/65f/720×1280; Jhené Aiko MV 1.68s/24f/800×800; pear-box kitten 2.79s/67f/720×720. All under the 10s hard reject. X API get_posts_by_ids unavailable (credits depleted). No dead-link or mis-hosting corrections this round.
+
 ## 2026-12-07（北京时间）
 
 - Daily intake: added `x-shinypotato-tempura-cat` (11,473,970 views, sort 115) and `x-fyillit-long-hair-stare-reaction` (112,496 views, sort 425). Both `source_link_only` / license unknown; no files hosted. Catalog now 84 include=true (5 hosted, 79 source_link_only). Do not merge until a human asks.

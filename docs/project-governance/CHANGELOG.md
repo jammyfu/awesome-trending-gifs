@@ -1,5 +1,9 @@
 # CHANGELOG.md
 
+## 2026-12-31
+
+- 日更收录 4 条只留出处：`x-hardestgifs-spiderman-gym-train`、`x-hardestgifs-kitchen-counter-cats`、`x-tmurkem-jhene-aiko-he-belongs`（音乐 MV 片段，restrictive）、`x-hardestgifs-pear-box-kitten`；`include=true` 合计 88（5 hosted + 83 source_link_only）；未托管成片；开 PR 不合 main
+
 ## 2026-12-07
 
 - 日更收录 2 条只留出处：`x-shinypotato-tempura-cat`、`x-fyillit-long-hair-stare-reaction`；`include=true` 合计 84（5 hosted + 79 source_link_only）；未托管成片
